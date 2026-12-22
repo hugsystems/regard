@@ -1,0 +1,91 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <RootNamespace>Regard.App</RootNamespace>
+    <!-- The program is called Regard.exe; the project keeps the name Regard.App. -->
+    <AssemblyName>Regard</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\regard.ico</ApplicationIcon>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <SelfContained>true</SelfContained>
+    <UseRidGraph>true</UseRidGraph>
+    <!-- Own Program.Main: single instance with activation redirection (Program.cs). -->
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <DefaultLanguage>en-US</DefaultLanguage>
+    <!-- The console companion (Regard.com) is built before the app and copied next to it, not referenced as assembly. -->
+    <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Windows App SDK 2.7.2 split packages (same versions as Mailgrove): WinUI 3, windowing, runtime base. No meta package, no AI/ML, Search, Widgets. -->
+    <PackageReference Include="Microsoft.WindowsAppSDK.Base" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Foundation" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.InteractiveExperiences" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <PackageReference Include="WinUIEx" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Brand sign (docs/branding): the ico is read at run time for the window/taskbar icon, the png is shown in the title bar. -->
+    <Content Include="Assets\regard.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Assets\regard.svg" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Assets\regard-256.png" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Assets\regard-32.png" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Licence and third-party notices ship next to the program (Settings > About opens them). -->
+    <Content Include="..\..\LICENSE" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\THIRD-PARTY-NOTICES.md" Link="THIRD-PARTY-NOTICES.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Regard.Core\Regard.Core.csproj" />
+    <ProjectReference Include="..\Regard.Cli\Regard.Cli.csproj" />
+    <ProjectReference Include="..\Regard.Updates\Regard.Updates.csproj" />
+    <!-- Regard.com (console program for terminals) is built before the app; its files are copied next to the app, see below. -->
+    <ProjectReference Include="..\Regard.Cli.Host\Regard.Cli.Host.csproj" ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" />
+  </ItemGroup>
+
+  <!--
+    Companion: the host output folder comes from the resolved project reference (works with UseArtifactsOutput). Only Regard.com and the
+    three Regard.Console.* files are copied (Regard.Console.exe is not): dlls and runtime are the app's own, so there is one set.
+    Copied next to the app after Build and again into the publish folder after Publish.
+  -->
+  <Target Name="ResolveConsoleCompanion" DependsOnTargets="ResolveProjectReferences">
+    <!-- Platform is removed like the project reference does (the host is AnyCPU/win-x64); otherwise a build without UseArtifactsOutput asks for bin\x64\... while the host was built to bin\... -->
+    <MSBuild Projects="..\Regard.Cli.Host\Regard.Cli.Host.csproj" Targets="GetTargetPath" RemoveProperties="Platform;PlatformTarget">
+      <Output TaskParameter="TargetOutputs" ItemName="_HostTarget" />
+    </MSBuild>
+    <PropertyGroup>
+      <_HostDir>@(_HostTarget->'%(RootDir)%(Directory)')</_HostDir>
+    </PropertyGroup>
+    <ItemGroup Condition="'$(_HostDir)' != ''">
+      <ConsoleFiles Include="$(_HostDir)Regard.com;$(_HostDir)Regard.Console.dll;$(_HostDir)Regard.Console.runtimeconfig.json;$(_HostDir)Regard.Console.deps.json" />
+    </ItemGroup>
+    <Error Condition="'$(_HostDir)' == ''" Text="Could not resolve the output folder of Regard.Cli.Host." />
+  </Target>
+
+  <Target Name="CopyConsoleNextToApp" AfterTargets="Build" DependsOnTargets="ResolveConsoleCompanion">
+    <Copy SourceFiles="@(ConsoleFiles)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+    <!-- The SDK copies the referenced exe's apphost too; Regard.com is that apphost, so the second name is removed. -->
+    <Delete Files="$(OutDir)Regard.Console.exe" />
+  </Target>
+
+  <Target Name="CopyConsoleIntoPublish" AfterTargets="Publish" DependsOnTargets="ResolveConsoleCompanion">
+    <Copy SourceFiles="@(ConsoleFiles)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+    <Delete Files="$(PublishDir)Regard.Console.exe" />
+  </Target>
+  <!-- Strings: MRT Core resources for XAML (x:Uid). The same file is embedded so that code (L10n) and the tests can read it without WinUI. -->
+  <ItemGroup>
+    <EmbeddedResource Include="Strings\en-US\Resources.resw" LogicalName="Strings.en-US.Resources.resw" WithCulture="false" />
+    <EmbeddedResource Include="Strings\de-DE\Resources.resw" LogicalName="Strings.de-DE.Resources.resw" WithCulture="false" />
+  </ItemGroup>
+</Project>

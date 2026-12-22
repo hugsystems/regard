@@ -1,0 +1,97 @@
+﻿<winex:WindowEx
+    x:Class="Regard.App.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:winex="using:WinUIEx"
+    xmlns:helpers="using:Regard.App.Helpers"
+    Width="1360" Height="840" MinWidth="1000" MinHeight="650"
+    PersistenceId="MainWindow">
+
+  <Grid x:Name="RootGrid">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+
+    <!-- Custom title bar: logo (32 px picture shown at 20 px), app name, "Demo" badge in the demo mode.
+         The content is centred in the 48 px row (at least 10 px free above and below), so it does not depend on a top margin. The badge is a caution-colored label, not an accent button. -->
+    <Grid x:Name="TitleBarGrid" Grid.Row="0" Height="48">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="*" />
+        <ColumnDefinition x:Name="RightInsetColumn" Width="140" />
+      </Grid.ColumnDefinitions>
+      <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="10" Margin="16,0,0,0" VerticalAlignment="Center">
+        <Image Source="ms-appx:///Assets/regard-32.png" Width="20" Height="20" VerticalAlignment="Center" />
+        <TextBlock x:Name="TitleText" Text="Regard" Style="{StaticResource CaptionTextBlockStyle}" VerticalAlignment="Center" />
+        <Border x:Name="DemoBadge" Visibility="Collapsed" CornerRadius="4" Padding="7,2" VerticalAlignment="Center" BorderThickness="1"
+                Background="{ThemeResource SystemFillColorCautionBackgroundBrush}" BorderBrush="{ThemeResource SystemFillColorCautionBrush}">
+          <TextBlock x:Uid="Main_DemoBadge" Style="{StaticResource CaptionTextBlockStyle}" FontWeight="SemiBold"
+                     Foreground="{ThemeResource TextFillColorPrimaryBrush}" />
+        </Border>
+      </StackPanel>
+    </Grid>
+
+    <!-- Below 1200 px the navigation shows only its icons (the pages need the room, see the 1000 x 650 minimum). -->
+    <NavigationView x:Name="Nav" Grid.Row="1" PaneDisplayMode="Auto" IsPaneOpen="True" OpenPaneLength="244"
+                    CompactModeThresholdWidth="900" ExpandedModeThresholdWidth="1200" CompactPaneLength="48"
+                    IsBackButtonVisible="Collapsed" IsPaneToggleButtonVisible="False" IsSettingsVisible="True"
+                    SelectionChanged="Nav_SelectionChanged" Loaded="Nav_Loaded">
+      <NavigationView.MenuItems>
+        <NavigationViewItem x:Uid="Nav_Contacts" Tag="contacts">
+          <NavigationViewItem.Icon><FontIcon Glyph="&#xE716;" /></NavigationViewItem.Icon>
+        </NavigationViewItem>
+        <NavigationViewItem x:Uid="Nav_Calendar" Tag="calendar">
+          <NavigationViewItem.Icon><FontIcon Glyph="&#xE787;" /></NavigationViewItem.Icon>
+        </NavigationViewItem>
+        <NavigationViewItem x:Uid="Nav_Tasks" Tag="tasks">
+          <NavigationViewItem.Icon><FontIcon Glyph="&#xE73A;" /></NavigationViewItem.Icon>
+        </NavigationViewItem>
+        <NavigationViewItem x:Uid="Nav_Quality" Tag="quality">
+          <NavigationViewItem.Icon><FontIcon Glyph="&#xE9D5;" /></NavigationViewItem.Icon>
+        </NavigationViewItem>
+      </NavigationView.MenuItems>
+
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="Auto" />
+          <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- One-line welcome (contacts page, first start only, gone for good once closed) and, only when it went wrong, the automatic backup problem. -->
+        <StackPanel Grid.Row="0" Spacing="6" Margin="16,0,16,6">
+          <Border x:Name="FirstStartBar" CornerRadius="6" BorderThickness="1" Padding="12,2,4,2"
+                  BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" Background="{ThemeResource CardBackgroundFillColorSecondaryBrush}"
+                  Visibility="{x:Bind helpers:Ui.Show(Notices.ShowFirstStartBar), Mode=OneWay}">
+            <Grid ColumnSpacing="10">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <FontIcon Glyph="&#xE946;" FontSize="16" VerticalAlignment="Center" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+              <TextBlock Grid.Column="1" Text="{x:Bind Notices.FirstStartMessage, Mode=OneWay}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
+                         ToolTipService.ToolTip="{x:Bind Notices.FirstStartMessage, Mode=OneWay}" />
+              <Button Grid.Column="2" x:Uid="Notice_OpenFolder" Click="NoticeOpenFolder_Click" VerticalAlignment="Center"
+                      ToolTipService.ToolTip="{x:Bind Notices.FirstStartTooltip, Mode=OneWay}" />
+              <Button Grid.Column="3" x:Uid="Notice_OpenBackups" Click="NoticeOpenSettings_Click" VerticalAlignment="Center" />
+              <Button Grid.Column="4" x:Uid="Notice_FirstStartClose" Style="{StaticResource SubtleButtonStyle}" Click="FirstStartClose_Click" VerticalAlignment="Center" Padding="8,6">
+                <FontIcon Glyph="&#xE711;" FontSize="12" />
+              </Button>
+            </Grid>
+          </Border>
+          <InfoBar x:Name="BackupProblemBar" Severity="Warning" IsClosable="False"
+                   IsOpen="{x:Bind Notices.ShowBackupProblem, Mode=OneWay}" Message="{x:Bind Notices.BackupProblemMessage, Mode=OneWay}">
+            <InfoBar.ActionButton>
+              <Button x:Uid="Notice_OpenSettings" Click="NoticeOpenSettings_Click" />
+            </InfoBar.ActionButton>
+          </InfoBar>
+        </StackPanel>
+
+        <Frame x:Name="ContentFrame" Grid.Row="1" />
+      </Grid>
+    </NavigationView>
+  </Grid>
+</winex:WindowEx>

@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Activity.Error.Contact" xml:space="preserve"><value>Contact {0} was not found or is in the recycle bin.</value></data>
+  <data name="Activity.Error.End" xml:space="preserve"><value>The end must not be before the start.</value></data>
+  <data name="Activity.Error.Priority" xml:space="preserve"><value>The priority "{0}" is not valid. Allowed: {1}.</value></data>
+  <data name="Activity.Error.Subject" xml:space="preserve"><value>Please enter a subject.</value></data>
+  <data name="Activity.Error.Type" xml:space="preserve"><value>The type "{0}" is not valid. Allowed: {1}.</value></data>
+  <data name="Activity.Type.call" xml:space="preserve"><value>Call</value></data>
+  <data name="Activity.Type.meeting" xml:space="preserve"><value>Meeting</value></data>
+  <data name="Activity.Type.task" xml:space="preserve"><value>Task</value></data>
+  <data name="Address.Kind.business" xml:space="preserve"><value>Business</value></data>
+  <data name="Address.Kind.delivery" xml:space="preserve"><value>Delivery</value></data>
+  <data name="Address.Kind.invoice" xml:space="preserve"><value>Invoice</value></data>
+  <data name="Address.Kind.private" xml:space="preserve"><value>Private</value></data>
+  <data name="Attachment.Error.StoredName" xml:space="preserve"><value>The stored file name of the attachment is not valid ("{0}"). The database may be damaged or have been changed.</value></data>
+  <data name="AutoBackup.Error.Interval" xml:space="preserve"><value>The interval must be between 1 and {0} hours.</value></data>
+  <data name="AutoBackup.Error.Keep" xml:space="preserve"><value>The number of backups to keep must be between 1 and {0}.</value></data>
+  <data name="AutoBackup.Error.Target" xml:space="preserve"><value>Please give a target folder.</value></data>
+  <data name="AutoBackup.Skipped.Busy" xml:space="preserve"><value>Another backup into this folder is running right now.</value></data>
+  <data name="AutoBackup.Skipped.NotDue" xml:space="preserve"><value>No backup is due yet.</value></data>
+  <data name="AutoBackup.Skipped.Off" xml:space="preserve"><value>The automatic backup is switched off.</value></data>
+  <data name="Backup.Error.BadAttachmentName" xml:space="preserve"><value>The backup contains an invalid attachment name ("{0}") and is not restored.</value></data>
+  <data name="Backup.Error.Damaged" xml:space="preserve"><value>The backup is damaged or larger than stated. It is not restored.</value></data>
+  <data name="Backup.Error.DbDamaged" xml:space="preserve"><value>The database in the backup is damaged ({0}).</value></data>
+  <data name="Backup.Error.DuplicateEntry" xml:space="preserve"><value>The backup contains the entry "{0}" more than once. It is not restored.</value></data>
+  <data name="Backup.Error.ForeignEntry" xml:space="preserve"><value>The backup contains an entry that Regard never writes ("{0}"). It is not restored.</value></data>
+  <data name="Backup.Error.ForeignFolder" xml:space="preserve"><value>The target folder {0} contains files that do not belong to Regard. Nothing is changed. Please choose an empty or new folder.</value></data>
+  <data name="Backup.Error.InsideDataFolder" xml:space="preserve"><value>The target is inside the data folder ({0}). Please choose a folder outside of it, otherwise the backup ends up in the next backup.</value></data>
+  <data name="Backup.Error.Newer" xml:space="preserve"><value>The backup comes from a newer Regard version (schema {0}, this version knows {1}). Please update Regard.</value></data>
+  <data name="Backup.Error.NoSpace" xml:space="preserve"><value>There is not enough free space on drive {0} (about {1:N0} MB are needed, {2:N0} MB are free). Nothing is changed.</value></data>
+  <data name="Backup.Error.NotABackup" xml:space="preserve"><value>The file is not a Regard backup (regard.db is missing).</value></data>
+  <data name="Backup.Error.NotRegardDb" xml:space="preserve"><value>The database in the backup is not a Regard database.</value></data>
+  <data name="Backup.Error.Ratio" xml:space="preserve"><value>The backup is compressed suspiciously well (possibly a manipulated file). It is not restored.</value></data>
+  <data name="Backup.Error.TargetHasData" xml:space="preserve"><value>The target folder already contains data.</value></data>
+  <data name="Backup.Error.TooBig" xml:space="preserve"><value>Unpacked, the backup would be larger than {0}. It is not restored.</value></data>
+  <data name="Backup.Error.TooManyEntries" xml:space="preserve"><value>The backup contains {0:N0} entries (at most {1:N0} are allowed). It is not restored.</value></data>
+  <data name="Backup.Error.Unreadable" xml:space="preserve"><value>The file regard.db in the backup is not a readable database.</value></data>
+  <data name="Backup.Error.UnsafePath" xml:space="preserve"><value>Unsafe path in the backup: {0}</value></data>
+  <data name="Backup.Target.CannotCreate" xml:space="preserve"><value>The folder {0} cannot be created.</value></data>
+  <data name="Backup.Target.Cloud" xml:space="preserve"><value>This folder is synchronised with {0}. Your backups are not encrypted and would end up in the cloud.</value></data>
+  <data name="Backup.Target.IsFile" xml:space="preserve"><value>{0} is a file, not a folder.</value></data>
+  <data name="Backup.Target.NotAbsolute" xml:space="preserve"><value>"{0}" is not a full path. Please give the whole path, for example D:\Backups or \\nas\regard.</value></data>
+  <data name="Backup.Target.NotWritable" xml:space="preserve"><value>Regard cannot write to this folder.</value></data>
+  <data name="Backup.Target.SameDrive" xml:space="preserve"><value>Is on the same disk as your data - if it fails, both are gone. Better: a USB stick, NAS or network drive.</value></data>
+  <data name="Backup.Target.Unreachable" xml:space="preserve"><value>The drive or network share {0} cannot be reached. Is it connected?</value></data>
+  <data name="Cli.Activity.AllDay" xml:space="preserve"><value> (all day)</value></data>
+  <data name="Cli.Activity.AppointmentChanged" xml:space="preserve"><value>Appointment {0} changed.</value></data>
+  <data name="Cli.Activity.AppointmentCompletedHistoryEntriesCreated" xml:space="preserve"><value>Appointment {0} completed; {1} history entries created.</value></data>
+  <data name="Cli.Activity.AppointmentDeleted" xml:space="preserve"><value>Appointment {0} deleted.</value></data>
+  <data name="Cli.Activity.AppointmentId" xml:space="preserve"><value>appointment id</value></data>
+  <data name="Cli.Activity.AppointmentIsAlreadyDone" xml:space="preserve"><value>Appointment {0} is already done.</value></data>
+  <data name="Cli.Activity.AppointmentNotFound" xml:space="preserve"><value>Appointment {0} not found.</value></data>
+  <data name="Cli.Activity.Attachment" xml:space="preserve"><value>  Attachment {0}: {1} ({2})</value></data>
+  <data name="Cli.Activity.Cancelled" xml:space="preserve"><value>Cancelled.</value></data>
+  <data name="Cli.Activity.City" xml:space="preserve"><value>City</value></data>
+  <data name="Cli.Activity.ContactId" xml:space="preserve"><value>contact id</value></data>
+  <data name="Cli.Activity.Contacts" xml:space="preserve"><value>Contacts</value></data>
+  <data name="Cli.Activity.Created" xml:space="preserve"><value>{0} {1} created: {2} ({3})</value></data>
+  <data name="Cli.Activity.DeletePermanently" xml:space="preserve"><value>Delete {0} {1} "{2}" permanently?</value></data>
+  <data name="Cli.Activity.Done" xml:space="preserve"><value>done </value></data>
+  <data name="Cli.Activity.DoneAndOpenExcludeEach" xml:space="preserve"><value>--done and --open exclude each other.</value></data>
+  <data name="Cli.Activity.DoneOn" xml:space="preserve"><value>done on </value></data>
+  <data name="Cli.Activity.DurationGiveTheMinutesAs" xml:space="preserve"><value>--duration: give the minutes as a positive number.</value></data>
+  <data name="Cli.Activity.End" xml:space="preserve"><value>End</value></data>
+  <data name="Cli.Activity.Entries" xml:space="preserve"><value>{0} entries</value></data>
+  <data name="Cli.Activity.Kind" xml:space="preserve"><value>Kind</value></data>
+  <data name="Cli.Activity.Location" xml:space="preserve"><value>Location</value></data>
+  <data name="Cli.Activity.NoAppointmentsFound" xml:space="preserve"><value>No appointments found.</value></data>
+  <data name="Cli.Activity.NoChangeGivenForExample" xml:space="preserve"><value>No change given (for example --subject New).</value></data>
+  <data name="Cli.Activity.Open" xml:space="preserve"><value>open</value></data>
+  <data name="Cli.Activity.Priority" xml:space="preserve"><value>Priority</value></data>
+  <data name="Cli.Activity.Result" xml:space="preserve"><value>Result</value></data>
+  <data name="Cli.Activity.Start" xml:space="preserve"><value>Start</value></data>
+  <data name="Cli.Activity.State" xml:space="preserve"><value>State</value></data>
+  <data name="Cli.Activity.Subject" xml:space="preserve"><value>Subject</value></data>
+  <data name="Cli.Aliases.Columns" xml:space="preserve"><value>zip=zip</value></data>
+  <data name="Cli.Aliases.Fields" xml:space="preserve"><value>zip=zip</value></data>
+  <data name="Cli.Aliases.Sorts" xml:space="preserve"><value>zip=zip</value></data>
+  <data name="Cli.Attach.Appointment" xml:space="preserve"><value>Appointment </value></data>
+  <data name="Cli.Attach.AttachmentCreated" xml:space="preserve"><value>Attachment {0} created: {1} ({2})</value></data>
+  <data name="Cli.Attach.AttachmentId" xml:space="preserve"><value>attachment id</value></data>
+  <data name="Cli.Attach.AttachmentNotFound" xml:space="preserve"><value>Attachment {0} not found.</value></data>
+  <data name="Cli.Attach.AttachmentRemoved" xml:space="preserve"><value>Attachment {0} removed.</value></data>
+  <data name="Cli.Attach.BelongsTo" xml:space="preserve"><value>Belongs to</value></data>
+  <data name="Cli.Attach.Created" xml:space="preserve"><value>Created</value></data>
+  <data name="Cli.Attach.EntryId" xml:space="preserve"><value>entry id</value></data>
+  <data name="Cli.Attach.File" xml:space="preserve"><value>File</value></data>
+  <data name="Cli.Attach.FileIsMissingForAttachment" xml:space="preserve"><value>File is missing for attachment {0} ({1}, {2}{3}).</value></data>
+  <data name="Cli.Attach.FileNotFound" xml:space="preserve"><value>File not found: {0}</value></data>
+  <data name="Cli.Attach.GiveExactlyOneOfActivity" xml:space="preserve"><value>Give exactly one of --activity or --history.</value></data>
+  <data name="Cli.Attach.GiveExactlyOneOfActivity2" xml:space="preserve"><value>Give exactly one of --activity, --history or --contact.</value></data>
+  <data name="Cli.Attach.History" xml:space="preserve"><value>History </value></data>
+  <data name="Cli.Attach.HistoryEntryNotFound" xml:space="preserve"><value>History entry {0} not found.</value></data>
+  <data name="Cli.Attach.IsAProgramOrScript" xml:space="preserve"><value>"{0}" is a program or script and could do harm. Open it anyway? (Only show it: regard attach reveal {1})</value></data>
+  <data name="Cli.Attach.NoAttachments" xml:space="preserve"><value>No attachments.</value></data>
+  <data name="Cli.Attach.NoOrphanedFilesInThe" xml:space="preserve"><value>No orphaned files in the attachments folder.</value></data>
+  <data name="Cli.Attach.OfOrphanedFilesDeleted" xml:space="preserve"><value>{0} of {1} orphaned files deleted.</value></data>
+  <data name="Cli.Attach.Opened" xml:space="preserve"><value>Opened: {0}</value></data>
+  <data name="Cli.Attach.OrphanedFilesWithoutAnEntry" xml:space="preserve"><value>{0} orphaned files (without an entry in the database):</value></data>
+  <data name="Cli.Attach.RemoveAttachment" xml:space="preserve"><value>Remove attachment {0} ({1})?</value></data>
+  <data name="Cli.Attach.ShownInTheFolder" xml:space="preserve"><value>Shown in the folder: {0}</value></data>
+  <data name="Cli.Attach.Size" xml:space="preserve"><value>Size</value></data>
+  <data name="Cli.Attach.TheStoredFileIsMissing" xml:space="preserve"><value>The stored file is missing: {0}</value></data>
+  <data name="Cli.Attach.ToDeleteRegardAttachCleanup" xml:space="preserve"><value>To delete: regard attach cleanup --yes</value></data>
+  <data name="Cli.Backup.AttentionTheBackupNeedsAttention" xml:space="preserve"><value>Attention:              The backup needs attention (the last attempt failed or the last backup is too old).</value></data>
+  <data name="Cli.Backup.AutomaticBackup" xml:space="preserve"><value>Automatic backup: {0}</value></data>
+  <data name="Cli.Backup.AutomaticBackupFailed" xml:space="preserve"><value>Automatic backup failed: </value></data>
+  <data name="Cli.Backup.BackupCreated" xml:space="preserve"><value>Backup created: {0} ({1})</value></data>
+  <data name="Cli.Backup.BackupNotFound" xml:space="preserve"><value>Backup not found: {0}</value></data>
+  <data name="Cli.Backup.BackupRestoredTo" xml:space="preserve"><value>Backup restored to {0}</value></data>
+  <data name="Cli.Backup.DaysMustBeANumber" xml:space="preserve"><value>--days must be a number of 0 or more.</value></data>
+  <data name="Cli.Backup.Due" xml:space="preserve"><value>Due:                   </value></data>
+  <data name="Cli.Backup.EarlierDataStatesDeleted" xml:space="preserve"><value>{0} earlier data states deleted.</value></data>
+  <data name="Cli.Backup.EnableAndDisableDoNot" xml:space="preserve"><value>--enable and --disable do not go together.</value></data>
+  <data name="Cli.Backup.ExistingBackups" xml:space="preserve"><value>Existing backups:        {0}</value></data>
+  <data name="Cli.Backup.FoldersWouldBeDeletedWithout" xml:space="preserve"><value>{0} folders would be deleted (without --dry-run, with --yes).</value></data>
+  <data name="Cli.Backup.IntervalHours" xml:space="preserve"><value>Interval:               {0} hours</value></data>
+  <data name="Cli.Backup.IntervalHoursMustBeA" xml:space="preserve"><value>--interval-hours must be a number.</value></data>
+  <data name="Cli.Backup.KeepMustBeANumber" xml:space="preserve"><value>--keep must be a number.</value></data>
+  <data name="Cli.Backup.KeepMustBeANumber2" xml:space="preserve"><value>--keep must be a number of 1 or more.</value></data>
+  <data name="Cli.Backup.KeepOnlyRotatesFilesNamed" xml:space="preserve"><value>--keep only rotates files named {0} (for example regard-backup-2026-03-02_0805.zip). Target: give a folder or use this name.</value></data>
+  <data name="Cli.Backup.KeepTheLastBackups" xml:space="preserve"><value>Keep:                   the last {0} backups</value></data>
+  <data name="Cli.Backup.LastBackup" xml:space="preserve"><value>Last backup:           </value></data>
+  <data name="Cli.Backup.LastResult" xml:space="preserve"><value>Last result:          </value></data>
+  <data name="Cli.Backup.Newest" xml:space="preserve"><value> (newest: {0})</value></data>
+  <data name="Cli.Backup.NoEarlierDataStatesOlder" xml:space="preserve"><value>No earlier data states older than {0} days found.</value></data>
+  <data name="Cli.Backup.NoneYet" xml:space="preserve"><value>none yet</value></data>
+  <data name="Cli.Backup.Note" xml:space="preserve"><value>Note: </value></data>
+  <data name="Cli.Backup.NothingToDo" xml:space="preserve"><value>Nothing to do.</value></data>
+  <data name="Cli.Backup.OldBackupDeleted" xml:space="preserve"><value>Old backup deleted: {0}</value></data>
+  <data name="Cli.Backup.PermanentlyDeleteEarlierDataStates" xml:space="preserve"><value>Permanently delete {0} earlier data states (contacts, history and attachments from before a restore)?</value></data>
+  <data name="Cli.Backup.TargetFolder" xml:space="preserve"><value>Target folder:          {0}</value></data>
+  <data name="Cli.Backup.TargetFolderProblem" xml:space="preserve"><value>Target folder:          problem – </value></data>
+  <data name="Cli.Backup.TheDataFolderWillBe" xml:space="preserve"><value>The data folder {0} will be replaced by the backup.</value></data>
+  <data name="Cli.Backup.TheFileExistsAndWill" xml:space="preserve"><value>The file {0} exists and will be overwritten.</value></data>
+  <data name="Cli.Backup.ToReplaceItGiveOverwrite" xml:space="preserve"><value> To replace it, give --overwrite --yes.</value></data>
+  <data name="Cli.CliContext.ContactNotFound" xml:space="preserve"><value>Contact {0} not found.</value></data>
+  <data name="Cli.CliContext.ContinueYN" xml:space="preserve"><value>{0} Continue? [y/N] </value></data>
+  <data name="Cli.CliContext.IsMissingHelpRegardHelp" xml:space="preserve"><value>--{0} is missing. Help: regard help {1}</value></data>
+  <data name="Cli.CliContext.IsMissingUsageRegard" xml:space="preserve"><value>{0} is missing. Usage: regard {1}</value></data>
+  <data name="Cli.CliContext.IsNotADateAllowed" xml:space="preserve"><value>--{0}: '{1}' is not a date (allowed: {2}).</value></data>
+  <data name="Cli.CliContext.IsNotValidAllowed" xml:space="preserve"><value>--{0}: '{1}' is not valid. Allowed: {2}.</value></data>
+  <data name="Cli.CliContext.MustBeANumberWas" xml:space="preserve"><value>{0} must be a number (was: '{1}').</value></data>
+  <data name="Cli.CliContext.ToConfirmAddYesUsage" xml:space="preserve"><value>{0} To confirm, add --yes (usage: regard {1}).</value></data>
+  <data name="Cli.CliContext.UnexpectedArgumentUsageRegard" xml:space="preserve"><value>Unexpected argument '{0}'. Usage: regard {1}</value></data>
+  <data name="Cli.CliEntry.CheckThePathOrCreate" xml:space="preserve"><value> Check the path, or create a new data folder with --create.</value></data>
+  <data name="Cli.CliEntry.Error" xml:space="preserve"><value>Error: </value></data>
+  <data name="Cli.CliEntry.SubcommandMissingOrUnknownHelp" xml:space="preserve"><value>{0}: subcommand missing or unknown ({1}). Help: regard help {2}</value></data>
+  <data name="Cli.CliEntry.UnknownCommand" xml:space="preserve"><value>Unknown command '{0}'.</value></data>
+  <data name="Cli.CliEntry.UnknownCommandHelpRegardHelp" xml:space="preserve"><value>Unknown command '{0}'. Help: regard help</value></data>
+  <data name="Cli.CliHelp.CommandsDetailsRegardHelpCommand" xml:space="preserve"><value>Commands (details: regard help &lt;command&gt;):</value></data>
+  <data name="Cli.CliHelp.Example" xml:space="preserve"><value>  Example: regard </value></data>
+  <data name="Cli.CliHelp.Flags" xml:space="preserve"><value>  Switches: </value></data>
+  <data name="Cli.CliHelp.Options" xml:space="preserve"><value>  Options: </value></data>
+  <data name="Cli.CliHelp.RegardContactManagementUsageRegard" xml:space="preserve"><value>Regard – contact management. Usage: regard &lt;command&gt; [options]</value></data>
+  <data name="Cli.CliHelp.ShowHelp" xml:space="preserve"><value>  {0}  Show help</value></data>
+  <data name="Cli.CliHelp.ShowTheVersion" xml:space="preserve"><value>  {0}  Show the version</value></data>
+  <data name="Cli.CliHelp.UnknownCommandOverviewRegardHelp" xml:space="preserve"><value>Unknown command '{0}'. Overview: regard help</value></data>
+  <data name="Cli.CliParser.DataDirNeedsAFolder" xml:space="preserve"><value>--data-dir needs a folder.</value></data>
+  <data name="Cli.CliParser.NeedsAValue" xml:space="preserve"><value>--{0} needs a value.</value></data>
+  <data name="Cli.CliParser.UnknownOptionForHelpRegard" xml:space="preserve"><value>Unknown option --{0} for '{1}'. Help: regard help {2}</value></data>
+  <data name="Cli.CliParser.UnknownOptionHelpRegardHelp" xml:space="preserve"><value>Unknown option {0}. Help: regard help {1}</value></data>
+  <data name="Cli.Contact.Addresses" xml:space="preserve"><value>Addresses</value></data>
+  <data name="Cli.Contact.Changed" xml:space="preserve"><value>  {0,-14}{1}   changed {2}</value></data>
+  <data name="Cli.Contact.Company" xml:space="preserve"><value>Company</value></data>
+  <data name="Cli.Contact.Contact" xml:space="preserve"><value>Contact {0}: {1}</value></data>
+  <data name="Cli.Contact.ContactAlreadyExistsNothingCreated" xml:space="preserve"><value>Contact already exists: {0} {1} (nothing created).</value></data>
+  <data name="Cli.Contact.ContactChanged" xml:space="preserve"><value>Contact {0} changed.</value></data>
+  <data name="Cli.Contact.ContactCreated" xml:space="preserve"><value>Contact {0} created: {1}</value></data>
+  <data name="Cli.Contact.ContactDeletedPermanently" xml:space="preserve"><value>Contact {0} ({1}) deleted permanently.</value></data>
+  <data name="Cli.Contact.ContactIsAlreadyInThe" xml:space="preserve"><value>Contact {0} ({1}) is already in the recycle bin.</value></data>
+  <data name="Cli.Contact.ContactIsInTheRecycle" xml:space="preserve"><value>Contact {0} ({1}) is in the recycle bin. Restore: regard contact restore {2}</value></data>
+  <data name="Cli.Contact.ContactIsNotInThe" xml:space="preserve"><value>Contact {0} is not in the recycle bin.</value></data>
+  <data name="Cli.Contact.ContactIsNotInThe2" xml:space="preserve"><value>Contact {0} ({1}) is not in the recycle bin. First: regard contact delete {2} --yes</value></data>
+  <data name="Cli.Contact.ContactPersons" xml:space="preserve"><value>Contact persons</value></data>
+  <data name="Cli.Contact.ContactRestored" xml:space="preserve"><value>Contact {0} restored.</value></data>
+  <data name="Cli.Contact.Contacts" xml:space="preserve"><value>{0} contacts</value></data>
+  <data name="Cli.Contact.ContactsDeletedPermanently" xml:space="preserve"><value>{0} contacts deleted permanently.</value></data>
+  <data name="Cli.Contact.ContactsInTheRecycleBin" xml:space="preserve"><value>{0} contacts in the recycle bin</value></data>
+  <data name="Cli.Contact.Department" xml:space="preserve"><value>Department</value></data>
+  <data name="Cli.Contact.Email" xml:space="preserve"><value>Email</value></data>
+  <data name="Cli.Contact.EmptyTheRecycleBinContacts" xml:space="preserve"><value>Empty the recycle bin? {0} contacts will be deleted permanently, with their history, notes, appointments and attachments.</value></data>
+  <data name="Cli.Contact.FirstName" xml:space="preserve"><value>First name</value></data>
+  <data name="Cli.Contact.InTheRecycleBinSince" xml:space="preserve"><value>  [in the recycle bin since </value></data>
+  <data name="Cli.Contact.KindAllowedArePersonAnd" xml:space="preserve"><value>--kind: allowed are person and company.</value></data>
+  <data name="Cli.Contact.LastName" xml:space="preserve"><value>Last name</value></data>
+  <data name="Cli.Contact.LastResult" xml:space="preserve"><value>Last result</value></data>
+  <data name="Cli.Contact.MoveContactToTheRecycle" xml:space="preserve"><value>Move contact {0} ({1}) to the recycle bin?</value></data>
+  <data name="Cli.Contact.NoChangeGivenForExample" xml:space="preserve"><value>No change given (for example --city Berlin).</value></data>
+  <data name="Cli.Contact.NoContactsFound" xml:space="preserve"><value>No contacts found.</value></data>
+  <data name="Cli.Contact.PermanentlyDeleteContactWithIts" xml:space="preserve"><value>Permanently delete contact {0} ({1}) with its history, notes, appointments and attachments? This cannot be undone.</value></data>
+  <data name="Cli.Contact.Phone" xml:space="preserve"><value>Phone</value></data>
+  <data name="Cli.Contact.Reached" xml:space="preserve"><value>Reached</value></data>
+  <data name="Cli.Contact.ReferredBy" xml:space="preserve"><value>Referred by</value></data>
+  <data name="Cli.Contact.Salutation" xml:space="preserve"><value>Salutation</value></data>
+  <data name="Cli.Contact.Tags" xml:space="preserve"><value>Tags</value></data>
+  <data name="Cli.Contact.TheRecycleBinIsEmpty" xml:space="preserve"><value>The recycle bin is empty.</value></data>
+  <data name="Cli.Contact.Title" xml:space="preserve"><value>Title</value></data>
+  <data name="Cli.Contact.ZIP" xml:space="preserve"><value>ZIP</value></data>
+  <data name="Cli.ContactPart.Address" xml:space="preserve"><value>Address</value></data>
+  <data name="Cli.ContactPart.Address2" xml:space="preserve"><value>Address ({0})</value></data>
+  <data name="Cli.ContactPart.AddressAddedContact" xml:space="preserve"><value>Address ({0}) added (contact {1}).</value></data>
+  <data name="Cli.ContactPart.AddressIsNotAnE" xml:space="preserve"><value>--address '{0}' is not an email address.</value></data>
+  <data name="Cli.ContactPart.Contact" xml:space="preserve"><value>{0} {1} (contact {2}).</value></data>
+  <data name="Cli.ContactPart.ContactPerson" xml:space="preserve"><value>Contact person</value></data>
+  <data name="Cli.ContactPart.ContactPerson2" xml:space="preserve"><value>Contact person {0}</value></data>
+  <data name="Cli.ContactPart.ContactPersonAddedContact" xml:space="preserve"><value>Contact person {0} added (contact {1}).</value></data>
+  <data name="Cli.ContactPart.EMailAddedContact" xml:space="preserve"><value>Email {0} ({1}) added (contact {2}).</value></data>
+  <data name="Cli.ContactPart.EmailValue" xml:space="preserve"><value>Email {0}</value></data>
+  <data name="Cli.ContactPart.GiveAtLeastStreetZip" xml:space="preserve"><value>Give at least --street, --zip, --city or --country.</value></data>
+  <data name="Cli.ContactPart.GiveIndexIdOrUsage" xml:space="preserve"><value>Give --index, --id or --{0}. Usage: regard {1}</value></data>
+  <data name="Cli.ContactPart.NoDoesNotExistAvailable" xml:space="preserve"><value>{0} no. {1} does not exist (available: {2}).</value></data>
+  <data name="Cli.ContactPart.NotFound" xml:space="preserve"><value>{0} '{1}' not found.</value></data>
+  <data name="Cli.ContactPart.PhoneNumber" xml:space="preserve"><value>Phone number</value></data>
+  <data name="Cli.ContactPart.PhoneNumber2" xml:space="preserve"><value>Phone number {0}</value></data>
+  <data name="Cli.ContactPart.PhoneNumberAddedContact" xml:space="preserve"><value>Phone number {0} ({1}) added (contact {2}).</value></data>
+  <data name="Cli.ContactPart.WithIdNotFound" xml:space="preserve"><value>{0} with id {1} not found.</value></data>
+  <data name="Cli.DataCare.AddressMissing" xml:space="preserve"><value>Address missing</value></data>
+  <data name="Cli.DataCare.AGroupNeedsAtLeast" xml:space="preserve"><value>A group needs at least two contact ids. Usage: regard {0}</value></data>
+  <data name="Cli.DataCare.AndWithCareHints" xml:space="preserve"><value> and {0} with suggestions.</value></data>
+  <data name="Cli.DataCare.AttachmentFilesAreMissing" xml:space="preserve"><value>, {0} attachment files are missing</value></data>
+  <data name="Cli.DataCare.CareHint" xml:space="preserve"><value>Suggestion</value></data>
+  <data name="Cli.DataCare.Certainty" xml:space="preserve"><value>Certainty</value></data>
+  <data name="Cli.DataCare.ChosenValueChangeWithTake" xml:space="preserve"><value>  (* = chosen value; change with --take field=contact-id)</value></data>
+  <data name="Cli.DataCare.Contact" xml:space="preserve"><value>Contact</value></data>
+  <data name="Cli.DataCare.ContactIdKeep" xml:space="preserve"><value>contact id (keep)</value></data>
+  <data name="Cli.DataCare.ContactSMergedIntoContact" xml:space="preserve"><value>{0} contact(s) merged into contact {1} ({2}). The others are in the recycle bin (restore: regard contact restore &lt;id&gt;).</value></data>
+  <data name="Cli.DataCare.Count" xml:space="preserve"><value>Count</value></data>
+  <data name="Cli.DataCare.DataOfContactWrittenTo" xml:space="preserve"><value>Data of contact {0} ({1}) written to {2} ({3} attachments</value></data>
+  <data name="Cli.DataCare.DataQuality" xml:space="preserve"><value>Data quality</value></data>
+  <data name="Cli.DataCare.DataQualityOf100Contacts" xml:space="preserve"><value>Data quality: {0} of 100 – {1} contacts, {2} of them with data quality problems</value></data>
+  <data name="Cli.DataCare.Detail" xml:space="preserve"><value>Detail</value></data>
+  <data name="Cli.DataCare.EMailInvalid" xml:space="preserve"><value>Email invalid</value></data>
+  <data name="Cli.DataCare.EMailMissing" xml:space="preserve"><value>Email missing</value></data>
+  <data name="Cli.DataCare.FirstNameMissing" xml:space="preserve"><value>First name missing</value></data>
+  <data name="Cli.DataCare.GoToTheRecycleBin" xml:space="preserve"><value>Go to the recycle bin: </value></data>
+  <data name="Cli.DataCare.Group" xml:space="preserve"><value>Group</value></data>
+  <data name="Cli.DataCare.GroupIsNoLongerShown" xml:space="preserve"><value>Group {0} is no longer shown as a possible duplicate. Undo: regard duplicates unignore {1}</value></data>
+  <data name="Cli.DataCare.GroupIsShownAgain" xml:space="preserve"><value>Group {0} is shown again.</value></data>
+  <data name="Cli.DataCare.GroupsMergeRegardContactMerge" xml:space="preserve"><value>{0} groups. Merge: regard contact merge &lt;keep&gt; &lt;id&gt;... --yes; not duplicates: regard duplicates ignore &lt;id&gt; &lt;id&gt;...</value></data>
+  <data name="Cli.DataCare.Hint" xml:space="preserve"><value>Issue</value></data>
+  <data name="Cli.DataCare.HintAtContactIsIgnored" xml:space="preserve"><value>Issue "{0}" at contact {1} ({2}) is ignored. Undo: regard check unignore {3} {4}</value></data>
+  <data name="Cli.DataCare.HintAtContactIsShown" xml:space="preserve"><value>Issue "{0}" at contact {1} is shown again.</value></data>
+  <data name="Cli.DataCare.Ignored" xml:space="preserve"><value> (ignored)</value></data>
+  <data name="Cli.DataCare.IgnoredHints" xml:space="preserve"><value> {0} ignored issues.</value></data>
+  <data name="Cli.DataCare.KindIsUnknownAllowed" xml:space="preserve"><value>--kind: '{0}' is unknown. Allowed: {1}.</value></data>
+  <data name="Cli.DataCare.KindUnknownAllowed" xml:space="preserve"><value>Kind '{0}' unknown. Allowed: {1}.</value></data>
+  <data name="Cli.DataCare.LimitMustBeANumber" xml:space="preserve"><value>--limit must be a number of 0 or more (0 = show all issues).</value></data>
+  <data name="Cli.DataCare.MergeContactStays" xml:space="preserve"><value>Merge: contact {0} ({1}) stays.</value></data>
+  <data name="Cli.DataCare.MergeTheseContactsNow" xml:space="preserve"><value>Merge these contacts now?</value></data>
+  <data name="Cli.DataCare.MoreAllCheckLimit0" xml:space="preserve"><value>… {0} more (all: check --limit 0)</value></data>
+  <data name="Cli.DataCare.NeitherLastNameNorCompany" xml:space="preserve"><value>Neither last name nor company</value></data>
+  <data name="Cli.DataCare.No" xml:space="preserve"><value>No</value></data>
+  <data name="Cli.DataCare.NoHistoryForYears" xml:space="preserve"><value>No history for {0} years</value></data>
+  <data name="Cli.DataCare.NoPossibleDuplicatesFound" xml:space="preserve"><value>No possible duplicates found.</value></data>
+  <data name="Cli.DataCare.NoStatus" xml:space="preserve"><value>No status</value></data>
+  <data name="Cli.DataCare.OverdueOpenAppointment" xml:space="preserve"><value>Overdue open appointment</value></data>
+  <data name="Cli.DataCare.PhoneNumberImplausible" xml:space="preserve"><value>Phone number implausible</value></data>
+  <data name="Cli.DataCare.PhoneNumberMissing" xml:space="preserve"><value>Phone number missing</value></data>
+  <data name="Cli.DataCare.PhonesEMailsAddressesContact" xml:space="preserve"><value>Phones, emails, addresses, contact persons, tags, history, notes, appointments and attachments move to the contact that stays.</value></data>
+  <data name="Cli.DataCare.PreviewNothingWasChangedAdd" xml:space="preserve"><value>Preview – nothing was changed. Add --yes to carry it out.</value></data>
+  <data name="Cli.DataCare.Reason" xml:space="preserve"><value>Reason</value></data>
+  <data name="Cli.DataCare.Score100ShareOfDamaged" xml:space="preserve"><value>Score = 100 − share of damaged contacts in % (weight per issue: 1 cosmetic, 2 incomplete, 3 wrong; a contact counts with sum÷4, at most 1). Suggestions do not count.</value></data>
+  <data name="Cli.DataCare.TakeExpectsFieldContactId" xml:space="preserve"><value>--take expects field=contact-id (was: '{0}'). Fields: {1}.</value></data>
+  <data name="Cli.DataCare.TakeFieldIsUnknownFields" xml:space="preserve"><value>--take: field '{0}' is unknown. Fields: {1}.</value></data>
+  <data name="Cli.DataCare.TheContactThatStaysAnd" xml:space="preserve"><value>The contact that stays and at least one more are needed. Usage: regard {0}</value></data>
+  <data name="Cli.DataCare.ThisGroupWasNotIgnored" xml:space="preserve"><value>This group was not ignored.</value></data>
+  <data name="Cli.DataCare.ThisHintWasNotIgnored" xml:space="preserve"><value>This issue was not ignored.</value></data>
+  <data name="Cli.DataCare.ZIPCodeOrCityMissing" xml:space="preserve"><value>ZIP code or city missing</value></data>
+  <data name="Cli.Demo.DemoDataCreatedAgainIn" xml:space="preserve"><value>Demo data created again in {0}: {1} contacts, {2} history entries, {3} appointments.</value></data>
+  <data name="Cli.Demo.DemoResetOnlyWorksIn" xml:space="preserve"><value>demo reset only works in demo mode: give --demo. Real data is never reset.</value></data>
+  <data name="Cli.Demo.TheDemoDataInWill" xml:space="preserve"><value>The demo data in {0} will be deleted and created again.</value></data>
+  <data name="Cli.Describe.Status" xml:space="preserve"><value>Status {0}</value></data>
+  <data name="Cli.Describe.Text" xml:space="preserve"><value>Text "{0}"</value></data>
+  <data name="Cli.Error.Language" xml:space="preserve"><value>--lang: '{0}' is not a language. Allowed: en, de.</value></data>
+  <data name="Cli.Export.ContactsExportedTo" xml:space="preserve"><value>{0} contacts exported to {1} ({2}).</value></data>
+  <data name="Cli.Export.UnknownColumn" xml:space="preserve"><value>--columns: '{0}' is unknown. Allowed: {1}.</value></data>
+  <data name="Cli.GlobalText" xml:space="preserve"><value>Global options (for every command):
+  --demo            Use demo data (folder %LOCALAPPDATA%\Regard\Demo, created when needed)
+  --data-dir &lt;dir&gt;  Choose the data folder (otherwise the environment variable REGARD_DATA_DIR, otherwise %LOCALAPPDATA%\Regard);
+                    a folder chosen like this must contain Regard data (regard.db) unless --create is given
+  --create          Create a new, empty data folder (with --data-dir or REGARD_DATA_DIR)
+  --json            Machine-readable output (JSON, camelCase)
+  --yes, -y         Confirms deleting and overwriting without asking
+  --lang en|de      Language of the output (otherwise the environment variable REGARD_LANG, the setting, the Windows language)
+Dates: 31.01.2026, 31.01.26, 2026-01-31, each with a time (31.01.2026 14:30), today, tomorrow, now.
+Exit codes: 0 = ok, 1 = error, 2 = wrong usage, 3 = confirmation missing (delete/overwrite without --yes; nothing was changed),
+            4 = needs attention (only backup auto status: the last backup failed or is too old).</value></data>
+  <data name="Cli.History.Date" xml:space="preserve"><value>Date</value></data>
+  <data name="Cli.History.DeleteHistoryEntry" xml:space="preserve"><value>Delete history entry {0} "{1}"?</value></data>
+  <data name="Cli.History.HistoryEntryChanged" xml:space="preserve"><value>History entry {0} changed.</value></data>
+  <data name="Cli.History.HistoryEntryCreatedContact" xml:space="preserve"><value>History entry {0} created (contact {1}).</value></data>
+  <data name="Cli.History.HistoryEntryDeleted" xml:space="preserve"><value>History entry {0} deleted.</value></data>
+  <data name="Cli.History.NoHistory" xml:space="preserve"><value>No history.</value></data>
+  <data name="Cli.Labels.Added" xml:space="preserve"><value>Label &quot;{0}&quot; added to {1} (key {2}).</value></data>
+  <data name="Cli.Labels.Category" xml:space="preserve"><value>Category</value></data>
+  <data name="Cli.Labels.Default" xml:space="preserve"><value>Default</value></data>
+  <data name="Cli.Labels.Deleted" xml:space="preserve"><value>Label &quot;{0}&quot; deleted.</value></data>
+  <data name="Cli.Labels.DeleteQuestion" xml:space="preserve"><value>Delete the label &quot;{0}&quot; ({1})?</value></data>
+  <data name="Cli.Labels.Hidden" xml:space="preserve"><value>hidden</value></data>
+  <data name="Cli.Labels.InUse" xml:space="preserve"><value>In use</value></data>
+  <data name="Cli.Labels.IsDefault" xml:space="preserve"><value>&quot;{0}&quot; is now the default label for {1}.</value></data>
+  <data name="Cli.Labels.Label" xml:space="preserve"><value>Label</value></data>
+  <data name="Cli.Labels.Moved" xml:space="preserve"><value>Label &quot;{0}&quot; is now at position {1}.</value></data>
+  <data name="Cli.Labels.NewName" xml:space="preserve"><value>The new name</value></data>
+  <data name="Cli.Labels.Renamed" xml:space="preserve"><value>Label &quot;{0}&quot; is now called &quot;{1}&quot;.</value></data>
+  <data name="Cli.Labels.State" xml:space="preserve"><value>State</value></data>
+  <data name="Cli.Labels.WasHidden" xml:space="preserve"><value>Label &quot;{0}&quot; is no longer offered in the pick lists.</value></data>
+  <data name="Cli.Labels.WasShown" xml:space="preserve"><value>Label &quot;{0}&quot; is offered again.</value></data>
+  <data name="Cli.Mail.Logged" xml:space="preserve"><value>History entry {0} written.</value></data>
+  <data name="Cli.Mail.NoEmail" xml:space="preserve"><value>Contact {0} has no email address.</value></data>
+  <data name="Cli.Mail.NoMailApp" xml:space="preserve"><value>No mail program could be started for {0}. Set a default mail app in Windows, or use --print to get the address link.</value></data>
+  <data name="Cli.Mail.NoSuchEmail" xml:space="preserve"><value>Contact {0} has no email address number {1} (available: {2}).</value></data>
+  <data name="Cli.Mail.Opened" xml:space="preserve"><value>Email to {0} opened in your mail program (contact {1}).</value></data>
+  <data name="Cli.No" xml:space="preserve"><value>no</value></data>
+  <data name="Cli.Note.Changed" xml:space="preserve"><value> (changed {0})</value></data>
+  <data name="Cli.Note.DeleteNote" xml:space="preserve"><value>Delete note {0}?</value></data>
+  <data name="Cli.Note.NoNotes" xml:space="preserve"><value>No notes.</value></data>
+  <data name="Cli.Note.NoteChanged" xml:space="preserve"><value>Note {0} changed.</value></data>
+  <data name="Cli.Note.NoteCreatedContact" xml:space="preserve"><value>Note {0} created (contact {1}).</value></data>
+  <data name="Cli.Note.NoteDeleted" xml:space="preserve"><value>Note {0} deleted.</value></data>
+  <data name="Cli.Note.NoteId" xml:space="preserve"><value>note id</value></data>
+  <data name="Cli.Note.NoteNotFound" xml:space="preserve"><value>Note {0} not found.</value></data>
+  <data name="Cli.Off" xml:space="preserve"><value>off</value></data>
+  <data name="Cli.On" xml:space="preserve"><value>on</value></data>
+  <data name="Cli.Parser.LangNeedsValue" xml:space="preserve"><value>--lang needs a language (en or de).</value></data>
+  <data name="Cli.QueryOptions.AllContacts" xml:space="preserve"><value>all contacts</value></data>
+  <data name="Cli.QueryOptions.SortIsUnknownAllowed" xml:space="preserve"><value>--sort: '{0}' is unknown. Allowed: {1}.</value></data>
+  <data name="Cli.QueryOptions.StatusIsNotAStatus" xml:space="preserve"><value>--status: '{0}' is not a status. Available: {1}.</value></data>
+  <data name="Cli.QueryOptions.WhereFieldIsUnknownAllowed" xml:space="preserve"><value>--where: field '{0}' is unknown. Allowed: {1}.</value></data>
+  <data name="Cli.QueryOptions.WhereIsNotValidForm" xml:space="preserve"><value>--where '{0}' is not valid. Form: field^=value (begins with), field~=value (contains), field==value (is), field? (is empty).</value></data>
+  <data name="Cli.QueryOptions.WhereValueMissing" xml:space="preserve"><value>--where '{0}': value missing.</value></data>
+  <data name="Cli.Search.DeleteSavedSearch" xml:space="preserve"><value>Delete saved search {0} "{1}"?</value></data>
+  <data name="Cli.Search.IdOrName" xml:space="preserve"><value>id or name</value></data>
+  <data name="Cli.Search.NoSavedSearches" xml:space="preserve"><value>No saved searches.</value></data>
+  <data name="Cli.Search.SavedSearchDeleted" xml:space="preserve"><value>Saved search {0} deleted.</value></data>
+  <data name="Cli.Search.SavedSearchNotFound" xml:space="preserve"><value>Saved search '{0}' not found.</value></data>
+  <data name="Cli.Search.Search" xml:space="preserve"><value>Search "{0}": {1}</value></data>
+  <data name="Cli.Search.SearchSaved" xml:space="preserve"><value>Search {0} saved: {1} ({2})</value></data>
+  <data name="Cli.Settings.Code" xml:space="preserve"><value>Code</value></data>
+  <data name="Cli.Settings.Holiday" xml:space="preserve"><value>Holiday</value></data>
+  <data name="Cli.Settings.HolidaysInTheCalendar" xml:space="preserve"><value>Holidays in the calendar: {0} ({1})</value></data>
+  <data name="Cli.Settings.Language" xml:space="preserve"><value>Language setting: {0} (in effect: {1})</value></data>
+  <data name="Cli.Settings.LanguageChanged" xml:space="preserve"><value>Language setting changed to {0}. The window uses it after a restart; the command line uses it from now on.</value></data>
+  <data name="Cli.Settings.State" xml:space="preserve"><value>State</value></data>
+  <data name="Cli.Stats.Attachments" xml:space="preserve"><value>Attachments:        {0} ({1})</value></data>
+  <data name="Cli.Stats.ContactsRecycleBin" xml:space="preserve"><value>Contacts:           {0} (recycle bin: {1})</value></data>
+  <data name="Cli.Stats.DataFolder" xml:space="preserve"><value>Data folder:        {0}</value></data>
+  <data name="Cli.Stats.Demo" xml:space="preserve"><value>  (demo)</value></data>
+  <data name="Cli.Stats.HistoryEntriesInTheLast" xml:space="preserve"><value>History:            {0} entries, {1} in the last 30 days</value></data>
+  <data name="Cli.Stats.NoStatus" xml:space="preserve"><value>no status</value></data>
+  <data name="Cli.Stats.OpenAppointmentsOverdueTodayNext" xml:space="preserve"><value>Open appointments:  {0} (overdue {1}, today {2}, next 7 days {3})</value></data>
+  <data name="Cli.Status.Colour" xml:space="preserve"><value>Colour</value></data>
+  <data name="Cli.Status.DeleteStatus" xml:space="preserve"><value>Delete status {0} ({1})?</value></data>
+  <data name="Cli.Status.Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Cli.Status.NoChangeGivenForExample" xml:space="preserve"><value>No change given (for example --label New).</value></data>
+  <data name="Cli.Status.Order" xml:space="preserve"><value>Order</value></data>
+  <data name="Cli.Status.SortAWholeNumberIs" xml:space="preserve"><value>--sort: a whole number is expected.</value></data>
+  <data name="Cli.Status.StatusAlreadyExistsChangeStatus" xml:space="preserve"><value>Status {0} already exists (change: status edit {1}).</value></data>
+  <data name="Cli.Status.StatusChanged" xml:space="preserve"><value>Status {0} changed.</value></data>
+  <data name="Cli.Status.StatusCode" xml:space="preserve"><value>status code</value></data>
+  <data name="Cli.Status.StatusCreated" xml:space="preserve"><value>Status {0} created: {1}</value></data>
+  <data name="Cli.Status.StatusDeleted" xml:space="preserve"><value>Status {0} deleted.</value></data>
+  <data name="Cli.Status.StatusIsStillUsedBy" xml:space="preserve"><value>Status {0} is still used by contacts and cannot be deleted.</value></data>
+  <data name="Cli.Status.StatusNotFound" xml:space="preserve"><value>Status {0} not found.</value></data>
+  <data name="Cli.Summary.activity.add" xml:space="preserve"><value>Create an appointment or task</value></data>
+  <data name="Cli.Summary.activity.complete" xml:space="preserve"><value>Complete: the result text becomes a history entry (with the same attachments)</value></data>
+  <data name="Cli.Summary.activity.delete" xml:space="preserve"><value>Delete an appointment or task (with its attachments)</value></data>
+  <data name="Cli.Summary.activity.edit" xml:space="preserve"><value>Change an appointment or task (--contact replaces the contact list; an empty value clears a field)</value></data>
+  <data name="Cli.Summary.activity.list" xml:space="preserve"><value>List appointments and tasks (open ones, of a contact, or of a period)</value></data>
+  <data name="Cli.Summary.activity.show" xml:space="preserve"><value>Show an appointment or task with its contacts and attachments</value></data>
+  <data name="Cli.Summary.address.add" xml:space="preserve"><value>Add an address to a contact</value></data>
+  <data name="Cli.Summary.address.remove" xml:space="preserve"><value>Remove an address (by --index or --id)</value></data>
+  <data name="Cli.Summary.attach.add" xml:space="preserve"><value>Attach a file to an appointment or history entry (it is copied)</value></data>
+  <data name="Cli.Summary.attach.cleanup" xml:space="preserve"><value>Find orphaned files in the attachments folder (without --yes only show them) and delete them with --yes; entries without a file are only reported</value></data>
+  <data name="Cli.Summary.attach.list" xml:space="preserve"><value>Attachments of an appointment, a history entry, or all attachments of a contact</value></data>
+  <data name="Cli.Summary.attach.open" xml:space="preserve"><value>Open an attachment with its associated program (--path-only prints only the path); programs and scripts (.exe, .bat, .ps1 …) only with --yes</value></data>
+  <data name="Cli.Summary.attach.remove" xml:space="preserve"><value>Remove an attachment (the file is deleted when nothing else uses it)</value></data>
+  <data name="Cli.Summary.attach.reveal" xml:space="preserve"><value>Show an attachment in Explorer (file selected, without opening it; --path-only prints only the path)</value></data>
+  <data name="Cli.Summary.backup.auto" xml:space="preserve"><value>Show or change the automatic backup (default: on, daily, keep the last 10, folder Documents\Regard Backups)</value></data>
+  <data name="Cli.Summary.backup.auto.run" xml:space="preserve"><value>Run the automatic backup when it is due; with --force right away (into the configured folder, with rotation). A failed run ends with exit 1 and is retried immediately on the next call</value></data>
+  <data name="Cli.Summary.backup.auto.status" xml:space="preserve"><value>State of the automatic backup for monitoring and task scheduling: due, needs attention, last result. Exit 0 = fine, 4 = needs attention (the last attempt failed or the last backup is too old)</value></data>
+  <data name="Cli.Summary.backup.cleanup" xml:space="preserve"><value>Delete earlier data states that a restore left next to the data folder (folders *.pre-restore-*, older than --days, default 30)</value></data>
+  <data name="Cli.Summary.backup.create" xml:space="preserve"><value>Back up the database and attachments into a zip file. --out may contain {date}, {time} and {datetime} or be a folder (then regard-backup-{datetime}.zip); --keep N keeps only the newest N backups with this name</value></data>
+  <data name="Cli.Summary.backup.restore" xml:space="preserve"><value>Restore a backup: only into an empty or new folder or into a Regard data folder; if the data folder already holds data, --overwrite and --yes are required. A folder with foreign files is never touched</value></data>
+  <data name="Cli.Summary.calendar" xml:space="preserve"><value>Calendar: appointments of a period (default: today to 7 days ahead)</value></data>
+  <data name="Cli.Summary.check" xml:space="preserve"><value>Check data quality: score 0–100 (only data quality counts), issues per kind; suggestions (no history for years, overdue appointments) are listed separately. Ignored issues only with --include-ignored</value></data>
+  <data name="Cli.Summary.check.ignore" xml:space="preserve"><value>Ignore one kind of issue at a contact (no longer counts for the score)</value></data>
+  <data name="Cli.Summary.check.unignore" xml:space="preserve"><value>Take back ignoring a issue</value></data>
+  <data name="Cli.Summary.contact.add" xml:space="preserve"><value>Create a contact (last name or company is required)</value></data>
+  <data name="Cli.Summary.contact.delete" xml:space="preserve"><value>Move a contact to the recycle bin (can be restored)</value></data>
+  <data name="Cli.Summary.contact.deleted" xml:space="preserve"><value>Show the recycle bin</value></data>
+  <data name="Cli.Summary.contact.edit" xml:space="preserve"><value>Change contact fields (an empty value clears the field); writes a "Contact changed" history entry</value></data>
+  <data name="Cli.Summary.contact.export" xml:space="preserve"><value>Write all data of one person (master data, notes, history, appointments, attachments) as a zip or into a folder (right of access / portability)</value></data>
+  <data name="Cli.Summary.contact.list" xml:space="preserve"><value>List contacts (filter and sort)</value></data>
+  <data name="Cli.Summary.contact.mail" xml:space="preserve"><value>Write an email to a contact: opens the default mail program (mailto: link); --print only prints the link, --log adds a history entry</value></data>
+  <data name="Cli.Summary.contact.merge" xml:space="preserve"><value>Merge contacts: everything moves to the first contact, the others go to the recycle bin. Without --yes only a preview (exit 3)</value></data>
+  <data name="Cli.Summary.contact.purge" xml:space="preserve"><value>Delete a contact permanently (only from the recycle bin) with its history, notes, appointments and attachments; --all empties the recycle bin</value></data>
+  <data name="Cli.Summary.contact.restore" xml:space="preserve"><value>Restore a contact from the recycle bin</value></data>
+  <data name="Cli.Summary.contact.search" xml:space="preserve"><value>Quick search across all fields (name, company, city, ZIP, phone, email, notes, tags)</value></data>
+  <data name="Cli.Summary.contact.show" xml:space="preserve"><value>Show one contact with all fields</value></data>
+  <data name="Cli.Summary.demo.reset" xml:space="preserve"><value>Create the demo data again (only with --demo; real data is never touched)</value></data>
+  <data name="Cli.Summary.duplicates.ignore" xml:space="preserve"><value>Remember a group of contacts as "not duplicates" (it no longer appears in the list)</value></data>
+  <data name="Cli.Summary.duplicates.list" xml:space="preserve"><value>List possible duplicates (same company and ZIP code, email, phone number, name and city). Colleagues at the same company, shared mailboxes (info@) and central numbers do not count; ignored groups only with --include-ignored</value></data>
+  <data name="Cli.Summary.duplicates.unignore" xml:space="preserve"><value>Take back ignoring a group</value></data>
+  <data name="Cli.Summary.email.add" xml:space="preserve"><value>Add an email address to a contact</value></data>
+  <data name="Cli.Summary.email.remove" xml:space="preserve"><value>Remove an email address (by --index, --id or --address)</value></data>
+  <data name="Cli.Summary.export.xlsx" xml:space="preserve"><value>Save the contact list (filtered and sorted like contact list) as an Excel file</value></data>
+  <data name="Cli.Summary.history.add" xml:space="preserve"><value>Add a history entry</value></data>
+  <data name="Cli.Summary.history.delete" xml:space="preserve"><value>Delete a history entry (with its attachments)</value></data>
+  <data name="Cli.Summary.history.edit" xml:space="preserve"><value>Change a history entry (entry id from history list)</value></data>
+  <data name="Cli.Summary.history.list" xml:space="preserve"><value>History of a contact, newest first (filterable by kind)</value></data>
+  <data name="Cli.Summary.labels.add" xml:space="preserve"><value>Create a label of your own</value></data>
+  <data name="Cli.Summary.labels.default" xml:space="preserve"><value>Choose the label that new rows start with</value></data>
+  <data name="Cli.Summary.labels.delete" xml:space="preserve"><value>Delete a label of your own that nothing uses (otherwise hide it)</value></data>
+  <data name="Cli.Summary.labels.hide" xml:space="preserve"><value>Hide a label from the pick lists (contacts that have it keep it)</value></data>
+  <data name="Cli.Summary.labels.list" xml:space="preserve"><value>Show the labels of phone numbers, email addresses and addresses (default, hidden, use count)</value></data>
+  <data name="Cli.Summary.labels.move" xml:space="preserve"><value>Move a label to a position of its list (1 = first)</value></data>
+  <data name="Cli.Summary.labels.rename" xml:space="preserve"><value>Rename a label (built-in ones too; contacts keep it)</value></data>
+  <data name="Cli.Summary.labels.unhide" xml:space="preserve"><value>Show a hidden label again</value></data>
+  <data name="Cli.Summary.note.add" xml:space="preserve"><value>Add a note</value></data>
+  <data name="Cli.Summary.note.delete" xml:space="preserve"><value>Delete a note</value></data>
+  <data name="Cli.Summary.note.edit" xml:space="preserve"><value>Change a note (note id from note list)</value></data>
+  <data name="Cli.Summary.note.list" xml:space="preserve"><value>Notes of a contact, newest first</value></data>
+  <data name="Cli.Summary.person.add" xml:space="preserve"><value>Add another contact person</value></data>
+  <data name="Cli.Summary.person.remove" xml:space="preserve"><value>Remove another contact person (by --index, --id or --name)</value></data>
+  <data name="Cli.Summary.phone.add" xml:space="preserve"><value>Add a phone number to a contact</value></data>
+  <data name="Cli.Summary.phone.remove" xml:space="preserve"><value>Remove a phone number (by --index, --id or --number)</value></data>
+  <data name="Cli.Summary.search.saved.delete" xml:space="preserve"><value>Delete a saved search</value></data>
+  <data name="Cli.Summary.search.saved.list" xml:space="preserve"><value>Show saved searches</value></data>
+  <data name="Cli.Summary.search.saved.run" xml:space="preserve"><value>Run a saved search (id or name)</value></data>
+  <data name="Cli.Summary.search.saved.save" xml:space="preserve"><value>Save the current search under a name (the same name overwrites)</value></data>
+  <data name="Cli.Summary.settings.holidays" xml:space="preserve"><value>Show or set the state for the holidays in the calendar (default BW); --list shows all states</value></data>
+  <data name="Cli.Summary.settings.language" xml:space="preserve"><value>Show or set the language of Regard (system, en, de); --lang changes it for one run only</value></data>
+  <data name="Cli.Summary.stats" xml:space="preserve"><value>Show counters (contacts, history, appointments, attachments) and the data folder</value></data>
+  <data name="Cli.Summary.status.add" xml:space="preserve"><value>Create a status</value></data>
+  <data name="Cli.Summary.status.delete" xml:space="preserve"><value>Delete a status (only if no contact uses it)</value></data>
+  <data name="Cli.Summary.status.edit" xml:space="preserve"><value>Change a status</value></data>
+  <data name="Cli.Summary.status.list" xml:space="preserve"><value>Show contact statuses (code, name, colour, number of contacts)</value></data>
+  <data name="Cli.Summary.tag.add" xml:space="preserve"><value>Add a tag to a contact</value></data>
+  <data name="Cli.Summary.tag.list" xml:space="preserve"><value>Show all tags with the number of contacts</value></data>
+  <data name="Cli.Summary.tag.remove" xml:space="preserve"><value>Remove a tag from a contact</value></data>
+  <data name="Cli.Summary.tasks" xml:space="preserve"><value>Task list: overdue, today, next 7 days (or one range with --bucket)</value></data>
+  <data name="Cli.Summary.update.apply" xml:space="preserve"><value>Download the newer version and install it when this command ends</value></data>
+  <data name="Cli.Summary.update.check" xml:space="preserve"><value>Check GitHub Releases for a newer version of Regard</value></data>
+  <data name="Cli.Summary.update.settings" xml:space="preserve"><value>Show or change the update settings (the daily check when Regard starts)</value></data>
+  <data name="Cli.Tag.ContactAlreadyHasTheTag" xml:space="preserve"><value>Contact {0} already has the tag {1}.</value></data>
+  <data name="Cli.Tag.ContactDoesNotHaveThe" xml:space="preserve"><value>Contact {0} does not have the tag '{1}'.</value></data>
+  <data name="Cli.Tag.NoTags" xml:space="preserve"><value>No tags.</value></data>
+  <data name="Cli.Tag.Tag" xml:space="preserve"><value>Tag</value></data>
+  <data name="Cli.Tag.TagAddedContact" xml:space="preserve"><value>Tag {0} added (contact {1}).</value></data>
+  <data name="Cli.Tag.TagRemovedContact" xml:space="preserve"><value>Tag {0} removed (contact {1}).</value></data>
+  <data name="Cli.Task.AllOpen" xml:space="preserve"><value>All open</value></data>
+  <data name="Cli.Task.BucketIsUnknownAllowedOverdue" xml:space="preserve"><value>--bucket: '{0}' is unknown. Allowed: overdue, today, week, later, open.</value></data>
+  <data name="Cli.Task.Calendar" xml:space="preserve"><value>Calendar {0} – {1}:</value></data>
+  <data name="Cli.Task.Later" xml:space="preserve"><value>Later</value></data>
+  <data name="Cli.Task.Next7Days" xml:space="preserve"><value>Next 7 days</value></data>
+  <data name="Cli.Task.NoAppointmentsInThePeriod" xml:space="preserve"><value>No appointments in the period.</value></data>
+  <data name="Cli.Task.NothingOpen" xml:space="preserve"><value>  Nothing open.</value></data>
+  <data name="Cli.Task.Overdue" xml:space="preserve"><value>Overdue</value></data>
+  <data name="Cli.Task.Today" xml:space="preserve"><value>Today</value></data>
+  <data name="Cli.Task.ToMustBeAfterFrom" xml:space="preserve"><value>--to must be after --from.</value></data>
+  <data name="Cli.Update.AutoCheck" xml:space="preserve"><value>Check for updates when Regard starts (at most once a day): </value></data>
+  <data name="Cli.Update.AutoCheckValue" xml:space="preserve"><value>--auto-check must be on or off (was: '{0}').</value></data>
+  <data name="Cli.Update.AutoInstall" xml:space="preserve"><value>Install updates without asking, when Regard starts next: </value></data>
+  <data name="Cli.Update.AutoInstallValue" xml:space="preserve"><value>--auto-install must be on or off (was: '{0}').</value></data>
+  <data name="Cli.Update.Critical" xml:space="preserve"><value>This is a critical update and cannot be skipped.</value></data>
+  <data name="Cli.Update.CriticalNoSkip" xml:space="preserve"><value>Regard {0} is a critical update and cannot be skipped.</value></data>
+  <data name="Cli.Update.NothingToSkip" xml:space="preserve"><value>There is no update to skip.</value></data>
+  <data name="Cli.Update.Reminder" xml:space="preserve"><value>Regard does not ask about updates before {0}.</value></data>
+  <data name="Cli.Update.Skipped" xml:space="preserve"><value>Regard {0} is skipped. A newer version is offered again.</value></data>
+  <data name="Cli.Update.SkippedNote" xml:space="preserve"><value>You skipped this version, so Regard does not ask about it by itself.</value></data>
+  <data name="Cli.Update.SkippedVersion" xml:space="preserve"><value>Skipped version: {0}</value></data>
+  <data name="Cli.Update.Available" xml:space="preserve"><value>Regard {0} is available (installed: {1}).</value></data>
+  <data name="Cli.Update.CheckFailed" xml:space="preserve"><value>The update check failed: </value></data>
+  <data name="Cli.Update.DownloadFrom" xml:space="preserve"><value>Download the latest version from</value></data>
+  <data name="Cli.Update.Downloading" xml:space="preserve"><value>Downloading {0}: {1} %</value></data>
+  <data name="Cli.Update.Failed" xml:space="preserve"><value>The update failed: </value></data>
+  <data name="Cli.Update.InstallWith" xml:space="preserve"><value>Install it with: regard update apply</value></data>
+  <data name="Cli.Update.LastCheck" xml:space="preserve"><value>Last check: </value></data>
+  <data name="Cli.Update.Never" xml:space="preserve"><value>never</value></data>
+  <data name="Cli.Update.NotInstalled" xml:space="preserve"><value>This copy of Regard was not installed with the installer, so it cannot update itself.</value></data>
+  <data name="Cli.Update.Running" xml:space="preserve"><value>Regard is running. Close it first, then repeat; or repeat with --yes to update anyway.</value></data>
+  <data name="Cli.Update.UpToDate" xml:space="preserve"><value>Regard {0} is up to date.</value></data>
+  <data name="Cli.Update.WillInstall" xml:space="preserve"><value>Regard {0} is installed when this command ends.</value></data>
+  <data name="Cli.Verb.Removed" xml:space="preserve"><value>removed</value></data>
+  <data name="Cli.Yes" xml:space="preserve"><value>yes</value></data>
+  <data name="Cli.YesAnswers" xml:space="preserve"><value>y;yes</value></data>
+  <data name="Contact.Error.Empty" xml:space="preserve"><value>Fill in at least one field.</value></data>
+  <data name="Contact.Error.Kind" xml:space="preserve"><value>The contact kind "{0}" is not valid (allowed: person, company).</value></data>
+  <data name="Contact.Error.Status" xml:space="preserve"><value>The status "{0}" does not exist.</value></data>
+  <data name="Contact.Kind.company" xml:space="preserve"><value>Company</value></data>
+  <data name="Contact.Kind.person" xml:space="preserve"><value>Person</value></data>
+  <data name="Contact.NoName" xml:space="preserve"><value>(no name)</value></data>
+  <data name="Data.Error.ForeignDb" xml:space="preserve"><value>The file {0} in the folder {1}{2} is not a Regard database. Nothing is changed.</value></data>
+  <data name="Data.Error.IsFile" xml:space="preserve"><value>The data folder{0} {1} is a file.</value></data>
+  <data name="Data.Error.Missing" xml:space="preserve"><value>The data folder{0} {1} does not exist.</value></data>
+  <data name="Data.Error.NoRegardData" xml:space="preserve"><value>There is no Regard data in the folder {0}{1}.</value></data>
+  <data name="Data.Error.Origin" xml:space="preserve"><value> (from the environment variable {0})</value></data>
+  <data name="Database.Error.MigrationRolledBack" xml:space="preserve"><value>The database update would have broken the links between contacts, history and appointments and was rolled back. Nothing was changed.</value></data>
+  <data name="DateInput.Formats" xml:space="preserve"><value>31.01.2026, 31.01.26, 2026-01-31, each with an optional time (31.01.2026 14:30, 2026-01-31T14:30), today, tomorrow, now</value></data>
+  <data name="DateInput.Words.DayAfter" xml:space="preserve"><value>overmorrow</value></data>
+  <data name="DateInput.Words.Now" xml:space="preserve"><value>now</value></data>
+  <data name="DateInput.Words.Today" xml:space="preserve"><value>today</value></data>
+  <data name="DateInput.Words.Tomorrow" xml:space="preserve"><value>tomorrow</value></data>
+  <data name="Demo.Calc.Header" xml:space="preserve"><value>Item;Quantity</value></data>
+  <data name="Demo.Calc.Rows" xml:space="preserve"><value>Starter package;Standard package;Premium package;Service bundle</value></data>
+  <data name="Demo.Calc.Sheet" xml:space="preserve"><value>Demo</value></data>
+  <data name="Demo.Country" xml:space="preserve"><value>Germany</value></data>
+  <data name="Demo.Departments" xml:space="preserve"><value>Purchasing;Production;Engineering;Maintenance;Sales;Quality;Management</value></data>
+  <data name="Demo.Error.NoMarker" xml:space="preserve"><value>The data folder {0} has the demo flag in its database but no {1} file. Resetting is refused; delete the folder by hand if you want to.</value></data>
+  <data name="Demo.Error.NotFlagged" xml:space="preserve"><value>The data folder {0} contains contacts but is not marked as demo data. Demo mode does not start there so that no real data is changed. Start without --demo or use an empty folder for the demo.</value></data>
+  <data name="Demo.Error.RealFolder" xml:space="preserve"><value>Demo mode never works in the real data folder ({0}). Start without --demo or give another data folder.</value></data>
+  <data name="Demo.File.Calculation" xml:space="preserve"><value>Calculation {0}.xlsx</value></data>
+  <data name="Demo.File.CalculationTitle" xml:space="preserve"><value>Calculation {0} demo</value></data>
+  <data name="Demo.File.Offer" xml:space="preserve"><value>Quote {0}.pdf</value></data>
+  <data name="Demo.File.OfferTitle" xml:space="preserve"><value>Quote {0} demo</value></data>
+  <data name="Demo.JobTitles" xml:space="preserve"><value>Managing Director;Head of Purchasing;Head of Production;Head of Maintenance;Technical Director;Plant Manager;Workshop Manager;Sales Manager;Design Engineer;Quality Manager;Purchasing;Sales</value></data>
+  <data name="Demo.NoteTexts" xml:space="preserve"><value>Prefers a call back in the morning.;Equipment is in hall 2, contact is the workshop.;Interested in an automation cell, budget 2027.;Purchasing runs through the head office.;Wants invoices by email only.;Has two machines in use, yearly maintenance.;Trade fair contact, business card on file.;Payment term of 30 days agreed.</value></data>
+  <data name="Demo.PersonNote" xml:space="preserve"><value>Covers during absences</value></data>
+  <data name="Demo.PlanNotes" xml:space="preserve"><value>Have the documents ready in advance.|Briefly inform the contact person beforehand.|Record the result in the history afterwards.</value></data>
+  <data name="Demo.QuotePrefix" xml:space="preserve"><value>Q-</value></data>
+  <data name="Demo.Salutation.Female" xml:space="preserve"><value>Ms</value></data>
+  <data name="Demo.Salutation.Male" xml:space="preserve"><value>Mr</value></data>
+  <data name="Salutation.Mr" xml:space="preserve"><value>Mr</value></data>
+  <data name="Salutation.Ms" xml:space="preserve"><value>Ms</value></data>
+  <data name="Salutation.Mx" xml:space="preserve"><value>Mx</value></data>
+  <data name="Country.Germany" xml:space="preserve"><value>Germany</value></data>
+  <data name="Demo.Search.KeyAccount" xml:space="preserve"><value>Key account customers</value></data>
+  <data name="Demo.Search.Prospects" xml:space="preserve"><value>Prospects</value></data>
+  <data name="Demo.Search.Zip" xml:space="preserve"><value>ZIP 777xx</value></data>
+  <data name="Demo.Tags.Interest" xml:space="preserve"><value>Maintenance contract;Spare parts;Fair interest;Newsletter;Automation;Training;Financing</value></data>
+  <data name="Demo.Tags.Primary" xml:space="preserve"><value>Key account;Reseller;Webshop customer;Trade fair lead;Referral;Enterprise;Small business;Used equipment</value></data>
+  <data name="Demo.Topic.call.appointment.Details" xml:space="preserve"><value>Appointment agreed for next week.|Proposed date confirmed, invitation follows by email.|Customer is on holiday until the end of the month, appointment afterwards.</value></data>
+  <data name="Demo.Topic.call.appointment.Subjects" xml:space="preserve"><value>Scheduling on-site visit|Scheduling acceptance test</value></data>
+  <data name="Demo.Topic.call.complaint.Details" xml:space="preserve"><value>Damaged packaging reported, replacement delivery arranged.|Part does not match the order, exchange agreed.</value></data>
+  <data name="Demo.Topic.call.complaint.Subjects" xml:space="preserve"><value>Complaint about delivery|Call back about complaint</value></data>
+  <data name="Demo.Topic.call.delivery.Details" xml:space="preserve"><value>Spare part in stock, shipping tomorrow.|Delivery time of about 12 weeks discussed.|Part is ordered from the manufacturer, delivery in three weeks.</value></data>
+  <data name="Demo.Topic.call.delivery.Subjects" xml:space="preserve"><value>Spare parts enquiry|Question about delivery time</value></data>
+  <data name="Demo.Topic.call.fault.Details" xml:space="preserve"><value>Fault narrowed down by phone, technician comes the next day.|Controller restarted, equipment is running again.|Suspected defect in a bearing, service visit planned.</value></data>
+  <data name="Demo.Topic.call.fault.Subjects" xml:space="preserve"><value>Fault report|Call back about fault</value></data>
+  <data name="Demo.Topic.call.followup.Details" xml:space="preserve"><value>Interested in a maintenance contract, documents requested.|No need this year, reminder in spring.|Customer will get back to us after stocktaking.</value></data>
+  <data name="Demo.Topic.call.followup.Subjects" xml:space="preserve"><value>Follow-up maintenance contract|Follow-up trade fair contact</value></data>
+  <data name="Demo.Topic.call.payment.Details" xml:space="preserve"><value>Invoice is with accounting, payment this week.|Payment term of 30 days agreed.</value></data>
+  <data name="Demo.Topic.call.payment.Subjects" xml:space="preserve"><value>Question about invoice|Payment receipt clarified</value></data>
+  <data name="Demo.Topic.call.quote.Details" xml:space="preserve"><value>Discussed the quote by phone, decision by the end of the quarter.|Customer wants a variant with extended support.|Price accepted, order confirmation to follow.|Quote is still with the management.</value></data>
+  <data name="Demo.Topic.call.quote.Subjects" xml:space="preserve"><value>Call back about quote {n}|Follow up on quote {n}</value></data>
+  <data name="Demo.Topic.email.appointment.Details" xml:space="preserve"><value>Appointment confirmed in writing.|Participant list and directions sent.</value></data>
+  <data name="Demo.Topic.email.appointment.Subjects" xml:space="preserve"><value>Confirmation of on-site visit</value></data>
+  <data name="Demo.Topic.email.calculation.Details" xml:space="preserve"><value>Calculation of the equipment list attached.|Cost overview for maintenance and spare parts sent.</value></data>
+  <data name="Demo.Topic.email.calculation.Subjects" xml:space="preserve"><value>Calculation {n} sent</value></data>
+  <data name="Demo.Topic.email.delivery.Details" xml:space="preserve"><value>Shipping announced for Tuesday.|Delivery is delayed by one week.</value></data>
+  <data name="Demo.Topic.email.delivery.Subjects" xml:space="preserve"><value>Shipping notice spare parts|Delivery time confirmed</value></data>
+  <data name="Demo.Topic.email.order.Details" xml:space="preserve"><value>Order confirmed, delivery date given.|Order confirmation with a delivery time of 12 weeks sent.</value></data>
+  <data name="Demo.Topic.email.order.Subjects" xml:space="preserve"><value>Order confirmation {n}</value></data>
+  <data name="Demo.Topic.email.payment.Details" xml:space="preserve"><value>Invoice sent as PDF by email.|Friendly reminder about an open invoice sent.</value></data>
+  <data name="Demo.Topic.email.payment.Subjects" xml:space="preserve"><value>Invoice for delivery|Payment reminder</value></data>
+  <data name="Demo.Topic.email.quote.Details" xml:space="preserve"><value>Quote with data sheet sent as PDF.|Quote with an automation variant attached.|Quote revised and sent again.</value></data>
+  <data name="Demo.Topic.email.quote.Subjects" xml:space="preserve"><value>Quote {n} sent</value></data>
+  <data name="Demo.Topic.email.technical.Details" xml:space="preserve"><value>Technical question about a component clarified.|Data sheet for the automation cell requested and sent.</value></data>
+  <data name="Demo.Topic.email.technical.Subjects" xml:space="preserve"><value>Question about configuration|Data sheet sent</value></data>
+  <data name="Demo.Topic.letter.complaint.Details" xml:space="preserve"><value>Written statement on the complaint sent.</value></data>
+  <data name="Demo.Topic.letter.complaint.Subjects" xml:space="preserve"><value>Reply to complaint</value></data>
+  <data name="Demo.Topic.letter.contract.Details" xml:space="preserve"><value>Contract sent in duplicate.</value></data>
+  <data name="Demo.Topic.letter.contract.Subjects" xml:space="preserve"><value>Maintenance contract for signature</value></data>
+  <data name="Demo.Topic.letter.quote.Details" xml:space="preserve"><value>Quote folder sent by post.</value></data>
+  <data name="Demo.Topic.letter.quote.Subjects" xml:space="preserve"><value>Quote {n} by post</value></data>
+  <data name="Demo.Topic.letter.reminder.Details" xml:space="preserve"><value>Written reminder about an open invoice sent.</value></data>
+  <data name="Demo.Topic.letter.reminder.Subjects" xml:space="preserve"><value>Friendly payment reminder</value></data>
+  <data name="Demo.Topic.meeting.acceptance.Details" xml:space="preserve"><value>Accepted without objections, protocol signed.|Minor open points noted, rework in two weeks.</value></data>
+  <data name="Demo.Topic.meeting.acceptance.Subjects" xml:space="preserve"><value>Acceptance test</value></data>
+  <data name="Demo.Topic.meeting.calculation.Details" xml:space="preserve"><value>Worked out the profitability of the automation cell together.</value></data>
+  <data name="Demo.Topic.meeting.calculation.Subjects" xml:space="preserve"><value>Discuss calculation {n}</value></data>
+  <data name="Demo.Topic.meeting.fair.Details" xml:space="preserve"><value>Trade fair contact, interest in an automation cell.|Talk at the stand, documents will be sent afterwards.</value></data>
+  <data name="Demo.Topic.meeting.fair.Subjects" xml:space="preserve"><value>Visit at the trade fair</value></data>
+  <data name="Demo.Topic.meeting.quote.Details" xml:space="preserve"><value>Went through the quote point by point.|Configuration adjusted, revised quote follows.</value></data>
+  <data name="Demo.Topic.meeting.quote.Subjects" xml:space="preserve"><value>Quote meeting {n}</value></data>
+  <data name="Demo.Topic.meeting.service.Details" xml:space="preserve"><value>Replaced a bearing, equipment is running again.|Controller error fixed, test run successful.</value></data>
+  <data name="Demo.Topic.meeting.service.Subjects" xml:space="preserve"><value>Service visit for a fault</value></data>
+  <data name="Demo.Topic.meeting.training.Details" xml:space="preserve"><value>Trained three employees, documents handed over.|Basic training on the controller held.</value></data>
+  <data name="Demo.Topic.meeting.training.Subjects" xml:space="preserve"><value>Operator training</value></data>
+  <data name="Demo.Topic.meeting.visit.Details" xml:space="preserve"><value>Looked at the equipment park, need for a second machine.|Talked with purchasing and production management.|Budget planned for next year.</value></data>
+  <data name="Demo.Topic.meeting.visit.Subjects" xml:space="preserve"><value>On-site visit {c}|Consulting meeting automation cell|Annual review</value></data>
+  <data name="Demo.Topic.note.note.Details" xml:space="preserve"><value>Prefers a call back in the morning.|Contact for technical matters is the workshop management.|Purchasing runs through the head office.|Wants invoices by email only.</value></data>
+  <data name="Demo.Topic.note.note.Subjects" xml:space="preserve"><value>Remark|Internal note|Conversation note</value></data>
+  <data name="Demo.Topic.other.masterdata.Details" xml:space="preserve"><value>New address taken over as given by the customer.|New contact person in purchasing entered.|Extension updated.</value></data>
+  <data name="Demo.Topic.other.masterdata.Subjects" xml:space="preserve"><value>Address updated|Contact person changed|Phone number changed</value></data>
+  <data name="Demo.Topic.task.documents.Details" xml:space="preserve"><value>Documents sent by post.|Data sheets sent by email.</value></data>
+  <data name="Demo.Topic.task.documents.Subjects" xml:space="preserve"><value>Send documents|Compile data sheets</value></data>
+  <data name="Demo.Topic.task.maintenance.Details" xml:space="preserve"><value>Maintenance plan updated and filed.</value></data>
+  <data name="Demo.Topic.task.maintenance.Subjects" xml:space="preserve"><value>Update maintenance plan</value></data>
+  <data name="Demo.Topic.task.quote.Details" xml:space="preserve"><value>Quote prepared and submitted for review.|Quote calculated, will be sent soon.</value></data>
+  <data name="Demo.Topic.task.quote.Subjects" xml:space="preserve"><value>Prepare quote {n}</value></data>
+  <data name="Demo.Topic.task.spareparts.Details" xml:space="preserve"><value>Spare parts list checked, three items added.</value></data>
+  <data name="Demo.Topic.task.spareparts.Subjects" xml:space="preserve"><value>Check spare parts list</value></data>
+  <data name="Duplicates.Error.Contact" xml:space="preserve"><value>Contact {0} was not found.</value></data>
+  <data name="Duplicates.Error.Group" xml:space="preserve"><value>A group needs at least two contacts.</value></data>
+  <data name="Duplicates.Rule.companyZip" xml:space="preserve"><value>Same company and ZIP code</value></data>
+  <data name="Duplicates.Rule.email" xml:space="preserve"><value>Same email address</value></data>
+  <data name="Duplicates.Rule.nameCity" xml:space="preserve"><value>Same name and city</value></data>
+  <data name="Duplicates.Rule.phone" xml:space="preserve"><value>Same phone number</value></data>
+  <data name="Email.Kind.business" xml:space="preserve"><value>Business</value></data>
+  <data name="Email.Kind.private" xml:space="preserve"><value>Private</value></data>
+  <data name="Err.AccessDenied" xml:space="preserve"><value>Regard may not write to this location{0}.</value></data>
+  <data name="Err.AccessDeniedLong" xml:space="preserve"><value>Regard may not write to this location{0}. Please choose another folder or check the permissions.</value></data>
+  <data name="Err.Cancelled" xml:space="preserve"><value>Cancelled.</value></data>
+  <data name="Err.DatabaseCorrupt" xml:space="preserve"><value>The database is damaged or is not a Regard database.</value></data>
+  <data name="Err.DatabaseLocked" xml:space="preserve"><value>The database is currently locked by another program. Please try again later.</value></data>
+  <data name="Err.DatabaseOther" xml:space="preserve"><value>Database error: {0}</value></data>
+  <data name="Err.DirectoryNotEmpty" xml:space="preserve"><value>The folder is not empty{0}.</value></data>
+  <data name="Err.DirectoryNotFound" xml:space="preserve"><value>The folder was not found{0}. Is the drive or network share connected?</value></data>
+  <data name="Err.DiskFull" xml:space="preserve"><value>The disk is full{0}. Please free some space or choose another target.</value></data>
+  <data name="Err.DiskFullPlain" xml:space="preserve"><value>The disk is full{0}.</value></data>
+  <data name="Err.DiskFullShort" xml:space="preserve"><value>The disk is full.</value></data>
+  <data name="Err.DriveNotReady" xml:space="preserve"><value>The drive is not ready{0}. Is the disk connected?</value></data>
+  <data name="Err.FileInUse" xml:space="preserve"><value>The file is currently in use by another program{0}.</value></data>
+  <data name="Err.FileInUseLong" xml:space="preserve"><value>The file is currently in use by another program{0}. Please close it and try again.</value></data>
+  <data name="Err.FileNotFound" xml:space="preserve"><value>The file was not found{0}.</value></data>
+  <data name="Err.IoOther" xml:space="preserve"><value>A file or drive error occurred{0} (error code {1}).</value></data>
+  <data name="Err.NameExists" xml:space="preserve"><value>A file or folder with this name already exists{0} and blocks the target folder.</value></data>
+  <data name="Err.NetworkUnreachable" xml:space="preserve"><value>The network location cannot be reached{0}. Is the share connected?</value></data>
+  <data name="Err.PathInvalid" xml:space="preserve"><value>The path is not valid{0}.</value></data>
+  <data name="Err.PathTooLong" xml:space="preserve"><value>The path is too long{0}. Please choose a shorter folder name or a folder closer to the root of the drive.</value></data>
+  <data name="Err.Unexpected" xml:space="preserve"><value>Unexpected error: {0}</value></data>
+  <data name="Err.WriteProtected" xml:space="preserve"><value>The disk is write-protected{0}.</value></data>
+  <data name="Export.Column.City" xml:space="preserve"><value>City</value></data>
+  <data name="Export.Column.Company" xml:space="preserve"><value>Company</value></data>
+  <data name="Export.Column.Email" xml:space="preserve"><value>Email</value></data>
+  <data name="Export.Column.EmailLabel" xml:space="preserve"><value>Email label</value></data>
+  <data name="Export.Column.LastReached" xml:space="preserve"><value>Last contact</value></data>
+  <data name="Export.Column.Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Export.Column.Phone" xml:space="preserve"><value>Phone</value></data>
+  <data name="Export.Column.PhoneLabel" xml:space="preserve"><value>Phone label</value></data>
+  <data name="Export.Column.Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Export.Column.Zip" xml:space="preserve"><value>ZIP</value></data>
+  <data name="Export.Error.InsideDataFolder" xml:space="preserve"><value>The target is inside the data folder ({0}). Please choose a folder outside of it.</value></data>
+  <data name="Export.Error.NotEmpty" xml:space="preserve"><value>The target folder is not empty.</value></data>
+  <data name="Export.Error.NotFound" xml:space="preserve"><value>Contact {0} does not exist.</value></data>
+  <data name="Export.Sheet" xml:space="preserve"><value>Contacts</value></data>
+  <data name="Format.Date" xml:space="preserve"><value>yyyy-MM-dd</value></data>
+  <data name="Format.DateTime" xml:space="preserve"><value>yyyy-MM-dd HH:mm</value></data>
+  <data name="Format.DayShort" xml:space="preserve"><value>ddd, MMM d</value></data>
+  <data name="History.ContactChanged" xml:space="preserve"><value>Contact changed</value></data>
+  <data name="History.ContactsMerged" xml:space="preserve"><value>Contacts merged</value></data>
+  <data name="History.EmailWritten" xml:space="preserve"><value>Email written</value></data>
+  <data name="History.Type.call" xml:space="preserve"><value>Call</value></data>
+  <data name="History.Type.email" xml:space="preserve"><value>Email</value></data>
+  <data name="History.Type.letter" xml:space="preserve"><value>Letter</value></data>
+  <data name="History.Type.meeting" xml:space="preserve"><value>Meeting</value></data>
+  <data name="History.Type.note" xml:space="preserve"><value>Note</value></data>
+  <data name="History.Type.other" xml:space="preserve"><value>Other</value></data>
+  <data name="History.Type.task" xml:space="preserve"><value>Task</value></data>
+  <data name="History.Type.visit" xml:space="preserve"><value>Visit</value></data>
+  <data name="Holiday.AllSaints" xml:space="preserve"><value>All Saints' Day</value></data>
+  <data name="Holiday.Ascension" xml:space="preserve"><value>Ascension Day</value></data>
+  <data name="Holiday.Assumption" xml:space="preserve"><value>Assumption Day</value></data>
+  <data name="Holiday.ChildrensDay" xml:space="preserve"><value>World Children's Day</value></data>
+  <data name="Holiday.Christmas1" xml:space="preserve"><value>Christmas Day</value></data>
+  <data name="Holiday.Christmas2" xml:space="preserve"><value>Boxing Day</value></data>
+  <data name="Holiday.CorpusChristi" xml:space="preserve"><value>Corpus Christi</value></data>
+  <data name="Holiday.EasterMonday" xml:space="preserve"><value>Easter Monday</value></data>
+  <data name="Holiday.EasterSunday" xml:space="preserve"><value>Easter Sunday</value></data>
+  <data name="Holiday.Epiphany" xml:space="preserve"><value>Epiphany</value></data>
+  <data name="Holiday.GoodFriday" xml:space="preserve"><value>Good Friday</value></data>
+  <data name="Holiday.LabourDay" xml:space="preserve"><value>Labour Day</value></data>
+  <data name="Holiday.NewYear" xml:space="preserve"><value>New Year's Day</value></data>
+  <data name="Holiday.Reformation" xml:space="preserve"><value>Reformation Day</value></data>
+  <data name="Holiday.Region.BB" xml:space="preserve"><value>Brandenburg</value></data>
+  <data name="Holiday.Region.BE" xml:space="preserve"><value>Berlin</value></data>
+  <data name="Holiday.Region.BW" xml:space="preserve"><value>Baden-Württemberg</value></data>
+  <data name="Holiday.Region.BY" xml:space="preserve"><value>Bavaria</value></data>
+  <data name="Holiday.Region.HB" xml:space="preserve"><value>Bremen</value></data>
+  <data name="Holiday.Region.HE" xml:space="preserve"><value>Hesse</value></data>
+  <data name="Holiday.Region.HH" xml:space="preserve"><value>Hamburg</value></data>
+  <data name="Holiday.Region.MV" xml:space="preserve"><value>Mecklenburg-Western Pomerania</value></data>
+  <data name="Holiday.Region.NI" xml:space="preserve"><value>Lower Saxony</value></data>
+  <data name="Holiday.Region.NW" xml:space="preserve"><value>North Rhine-Westphalia</value></data>
+  <data name="Holiday.Region.RP" xml:space="preserve"><value>Rhineland-Palatinate</value></data>
+  <data name="Holiday.Region.SH" xml:space="preserve"><value>Schleswig-Holstein</value></data>
+  <data name="Holiday.Region.SL" xml:space="preserve"><value>Saarland</value></data>
+  <data name="Holiday.Region.SN" xml:space="preserve"><value>Saxony</value></data>
+  <data name="Holiday.Region.ST" xml:space="preserve"><value>Saxony-Anhalt</value></data>
+  <data name="Holiday.Region.TH" xml:space="preserve"><value>Thuringia</value></data>
+  <data name="Holiday.Repentance" xml:space="preserve"><value>Day of Repentance and Prayer</value></data>
+  <data name="Holiday.UnityDay" xml:space="preserve"><value>German Unity Day</value></data>
+  <data name="Holiday.WhitMonday" xml:space="preserve"><value>Whit Monday</value></data>
+  <data name="Holiday.WhitSunday" xml:space="preserve"><value>Whit Sunday</value></data>
+  <data name="Holiday.WomensDay" xml:space="preserve"><value>International Women's Day</value></data>
+  <data name="Holidays.Error.Region" xml:space="preserve"><value>Unknown state "{0}". Allowed: {1}.</value></data>
+  <data name="Label.Category.address" xml:space="preserve"><value>Address</value></data>
+  <data name="Label.Category.email" xml:space="preserve"><value>Email</value></data>
+  <data name="Label.Category.phone" xml:space="preserve"><value>Phone</value></data>
+  <data name="Label.Error.BuiltinDelete" xml:space="preserve"><value>The built-in label &quot;{0}&quot; cannot be deleted. Hide it instead.</value></data>
+  <data name="Label.Error.Category" xml:space="preserve"><value>&quot;{0}&quot; is not a label list (allowed: phone, email, address).</value></data>
+  <data name="Label.Error.DefaultHidden" xml:space="preserve"><value>&quot;{0}&quot; is hidden. Show it first to make it the default.</value></data>
+  <data name="Label.Error.DeleteDefault" xml:space="preserve"><value>&quot;{0}&quot; is the default and cannot be deleted. Choose another default first.</value></data>
+  <data name="Label.Error.Empty" xml:space="preserve"><value>Please enter a name for the label.</value></data>
+  <data name="Label.Error.Exists" xml:space="preserve"><value>There is already a label &quot;{0}&quot; in this list.</value></data>
+  <data name="Label.Error.HideDefault" xml:space="preserve"><value>&quot;{0}&quot; is the default and cannot be hidden. Choose another default first.</value></data>
+  <data name="Label.Error.InUse" xml:space="preserve"><value>&quot;{0}&quot; is used {1} times and cannot be deleted. Hide it instead.</value></data>
+  <data name="Label.Error.NotFound" xml:space="preserve"><value>The label &quot;{0}&quot; does not exist.</value></data>
+  <data name="Label.Error.TooLong" xml:space="preserve"><value>A label may have at most {0} characters.</value></data>
+  <data name="Language.Error.Value" xml:space="preserve"><value>"{0}" is not a language. Allowed: system, en, de.</value></data>
+  <data name="Language.Name" xml:space="preserve"><value>English</value></data>
+  <data name="Mail.Error.BadAddress" xml:space="preserve"><value>"{0}" is not a valid email address.</value></data>
+  <data name="Mail.Error.NoAddress" xml:space="preserve"><value>The email address is missing.</value></data>
+  <data name="Merge.Error.Deleted" xml:space="preserve"><value>Contact {0} is in the recycle bin and cannot be merged.</value></data>
+  <data name="Merge.Error.Duplicate" xml:space="preserve"><value>A contact appears more than once in the list.</value></data>
+  <data name="Merge.Error.Empty" xml:space="preserve"><value>Please give at least one more contact to merge.</value></data>
+  <data name="Merge.Error.Field" xml:space="preserve"><value>The field "{0}" does not exist (allowed: {1}).</value></data>
+  <data name="Merge.Error.KeepInMerge" xml:space="preserve"><value>The contact that stays cannot be merged with itself.</value></data>
+  <data name="Merge.Error.NotFound" xml:space="preserve"><value>Contact {0} does not exist.</value></data>
+  <data name="Merge.Error.Source" xml:space="preserve"><value>Contact {0} is not part of this merge.</value></data>
+  <data name="Merge.Field.Company" xml:space="preserve"><value>Company</value></data>
+  <data name="Merge.Field.Department" xml:space="preserve"><value>Department</value></data>
+  <data name="Merge.Field.FirstName" xml:space="preserve"><value>First name</value></data>
+  <data name="Merge.Field.JobTitle" xml:space="preserve"><value>Job title</value></data>
+  <data name="Merge.Field.Kind" xml:space="preserve"><value>Kind</value></data>
+  <data name="Merge.Field.LastName" xml:space="preserve"><value>Last name</value></data>
+  <data name="Merge.Field.LastResult" xml:space="preserve"><value>Last result</value></data>
+  <data name="Merge.Field.ReferredBy" xml:space="preserve"><value>Referred by</value></data>
+  <data name="Merge.Field.Salutation" xml:space="preserve"><value>Salutation</value></data>
+  <data name="Merge.Field.Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Merge.Field.Title" xml:space="preserve"><value>Title</value></data>
+  <data name="Phone.Kind.business" xml:space="preserve"><value>Business</value></data>
+  <data name="Phone.Kind.central" xml:space="preserve"><value>Main line</value></data>
+  <data name="Phone.Kind.fax" xml:space="preserve"><value>Fax</value></data>
+  <data name="Phone.Kind.mobile" xml:space="preserve"><value>Mobile</value></data>
+  <data name="Phone.Kind.private" xml:space="preserve"><value>Private</value></data>
+  <data name="Priority.high" xml:space="preserve"><value>High</value></data>
+  <data name="Priority.low" xml:space="preserve"><value>Low</value></data>
+  <data name="Priority.normal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Quality.Detail.AddressWithout" xml:space="preserve"><value>Address without {0}</value></data>
+  <data name="Quality.Detail.BadEmail" xml:space="preserve"><value>Email address "{0}" is not valid</value></data>
+  <data name="Quality.Detail.BadPhone" xml:space="preserve"><value>Phone number "{0}" is not plausible</value></data>
+  <data name="Quality.Detail.City" xml:space="preserve"><value>city</value></data>
+  <data name="Quality.Detail.LastHistory" xml:space="preserve"><value>Last history entry: {0:MM/yyyy}</value></data>
+  <data name="Quality.Detail.NoAddress" xml:space="preserve"><value>No address</value></data>
+  <data name="Quality.Detail.NoEmail" xml:space="preserve"><value>No email address</value></data>
+  <data name="Quality.Detail.NoFirstName" xml:space="preserve"><value>First name is missing</value></data>
+  <data name="Quality.Detail.NoHistory" xml:space="preserve"><value>No history entry, created {0:MM/yyyy}</value></data>
+  <data name="Quality.Detail.NoNameNoCompany" xml:space="preserve"><value>Neither last name nor company given</value></data>
+  <data name="Quality.Detail.NoPhone" xml:space="preserve"><value>No phone number</value></data>
+  <data name="Quality.Detail.NoStatus" xml:space="preserve"><value>No status set</value></data>
+  <data name="Quality.Detail.NoSubject" xml:space="preserve"><value>(no subject)</value></data>
+  <data name="Quality.Detail.Overdue" xml:space="preserve"><value>{0} of {1:MM/dd/yyyy}</value></data>
+  <data name="Quality.Detail.Zip" xml:space="preserve"><value>ZIP code</value></data>
+  <data name="Quality.Detail.ZipAndCity" xml:space="preserve"><value>ZIP code and city</value></data>
+  <data name="Quality.Error.Contact" xml:space="preserve"><value>Contact {0} was not found.</value></data>
+  <data name="Status.customer" xml:space="preserve"><value>Customer</value></data>
+  <data name="Status.Error.Code" xml:space="preserve"><value>Please enter a status code.</value></data>
+  <data name="Status.Error.CodeFormat" xml:space="preserve"><value>The code may only contain letters and digits (at most 8 characters).</value></data>
+  <data name="Status.Error.Color" xml:space="preserve"><value>The colour must be given as #RRGGBB (for example #2E7D32).</value></data>
+  <data name="Status.Error.Label" xml:space="preserve"><value>Please enter a name.</value></data>
+  <data name="Status.other" xml:space="preserve"><value>Other</value></data>
+  <data name="Status.partner" xml:space="preserve"><value>Partner</value></data>
+  <data name="Status.prospect" xml:space="preserve"><value>Prospect</value></data>
+  <data name="Status.supplier" xml:space="preserve"><value>Supplier</value></data>
+</root>

@@ -1,0 +1,21 @@
+<ContentDialog
+    x:Class="Regard.App.Views.ContactExportDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="using:Regard.App.ViewModels"
+    x:Uid="Export_Dialog"
+    DefaultButton="Primary">
+
+  <StackPanel Spacing="10" MinWidth="360">
+    <TextBlock x:Name="Info" TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+    <TextBlock x:Uid="Export_ColumnsHeader" Style="{StaticResource BodyStrongTextBlockStyle}" />
+    <ItemsControl ItemsSource="{x:Bind Columns}">
+      <ItemsControl.ItemTemplate>
+        <DataTemplate x:DataType="vm:ExportColumnOption">
+          <CheckBox Content="{x:Bind Label}" IsChecked="{x:Bind IsSelected, Mode=TwoWay}" Checked="Column_Changed" Unchecked="Column_Changed" />
+        </DataTemplate>
+      </ItemsControl.ItemTemplate>
+    </ItemsControl>
+    <TextBlock x:Name="NoColumn" x:Uid="Export_NoColumn" Foreground="{ThemeResource SystemFillColorCriticalBrush}" Visibility="Collapsed" />
+  </StackPanel>
+</ContentDialog>

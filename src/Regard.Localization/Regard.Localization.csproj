@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Shared UI language handling and the .resx string tables (English = neutral, German = Messages.de.resx) for everything outside the
+    WinUI window: Regard.Core (user messages), Regard.Cli (help, output, errors) and texts the app shows that come from Core.
+    The window itself uses .resw files (Regard.App\Strings).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Regard.Localization</RootNamespace>
+    <AssemblyName>Regard.Localization</AssemblyName>
+    <NeutralLanguage>en</NeutralLanguage>
+  </PropertyGroup>
+
+</Project>

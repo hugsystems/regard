@@ -1,0 +1,316 @@
+<Page
+    x:Class="Regard.App.Views.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:Regard.App.Helpers"
+    xmlns:local="using:Regard.App.Views"
+    xmlns:vm="using:Regard.App.ViewModels"
+    NavigationCacheMode="Enabled">
+
+  <ScrollViewer x:Name="PageScroll" VerticalScrollBarVisibility="Auto">
+    <StackPanel Padding="16,4,16,24" Spacing="24" MaxWidth="760" HorizontalAlignment="Left">
+      <TextBlock x:Uid="Settings_Title" Style="{StaticResource TitleTextBlockStyle}" />
+
+      <StackPanel Spacing="8">
+        <TextBlock x:Uid="Settings_DataHeader" Style="{StaticResource BodyStrongTextBlockStyle}" />
+        <Border CornerRadius="6" BorderThickness="1" Padding="12,10"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+          <Grid ColumnSpacing="12">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Spacing="2">
+              <TextBlock x:Uid="Settings_DataFolder" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+              <TextBlock Text="{x:Bind ViewModel.DataFolder}" IsTextSelectionEnabled="True" TextWrapping="Wrap" />
+              <TextBlock x:Uid="Settings_DemoHint" Margin="0,6,0,0" TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                         Visibility="{x:Bind helpers:Ui.Show(ViewModel.IsDemo)}" />
+            </StackPanel>
+            <Button Grid.Column="1" x:Uid="Settings_OpenFolder" VerticalAlignment="Top" Click="OpenFolder_Click" />
+          </Grid>
+        </Border>
+      </StackPanel>
+
+      <!-- Language of the app: saved at once, takes effect after a restart (the bar says so and offers the restart) -->
+      <StackPanel Spacing="8">
+        <TextBlock x:Uid="Settings_LanguageHeader" Style="{StaticResource BodyStrongTextBlockStyle}" />
+        <ComboBox x:Name="LanguageCombo" x:Uid="Settings_Language" Width="300" SelectionChanged="LanguageCombo_SelectionChanged">
+          <ComboBoxItem x:Uid="Settings_LangSystem" />
+          <ComboBoxItem x:Uid="Settings_LangEn" />
+          <ComboBoxItem x:Uid="Settings_LangDe" />
+        </ComboBox>
+        <TextBlock x:Uid="Settings_LanguageHint" TextWrapping="Wrap" Style="{StaticResource MetaTextStyle}" />
+        <InfoBar x:Uid="Settings_LanguageRestart" Severity="Informational" IsClosable="False" IsOpen="{x:Bind ViewModel.RestartRequired, Mode=OneWay}">
+          <InfoBar.ActionButton>
+            <Button x:Uid="Settings_LanguageRestartButton" Click="LanguageRestart_Click" />
+          </InfoBar.ActionButton>
+        </InfoBar>
+      </StackPanel>
+
+      <!-- Automatic backup: on by default, every day, the newest ones are kept. No question, but fully adjustable. -->
+      <StackPanel Spacing="8">
+        <TextBlock x:Uid="Settings_AutoHeader" Style="{StaticResource BodyStrongTextBlockStyle}" />
+        <Border CornerRadius="6" BorderThickness="1" Padding="12,10"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+          <StackPanel Spacing="12">
+            <ToggleSwitch x:Name="AutoToggle" x:Uid="Settings_AutoToggle" Toggled="AutoToggle_Toggled" />
+
+            <Grid ColumnSpacing="12">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <StackPanel Spacing="2">
+                <TextBlock x:Uid="Settings_AutoTarget" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                <TextBlock x:Name="AutoTargetText" Text="{x:Bind ViewModel.AutoTarget, Mode=OneWay}" TextWrapping="Wrap" IsTextSelectionEnabled="True" />
+              </StackPanel>
+              <Button Grid.Column="1" x:Uid="Settings_AutoChange" VerticalAlignment="Top" Click="AutoChange_Click" />
+              <Button Grid.Column="2" x:Uid="Settings_AutoOpen" VerticalAlignment="Top" Click="AutoOpen_Click" />
+            </Grid>
+
+            <!-- Advice about the target (same disk as the data, synchronized cloud folder) and the fact that backups are not encrypted -->
+            <ItemsControl ItemsSource="{x:Bind ViewModel.TargetWarnings}" Visibility="{x:Bind helpers:Ui.Show(ViewModel.HasTargetWarnings), Mode=OneWay}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="x:String">
+                  <InfoBar Severity="Warning" IsOpen="True" IsClosable="False" Message="{x:Bind}" Margin="0,0,0,6" />
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            <TextBlock x:Uid="Settings_AutoEncryptHint" TextWrapping="Wrap" Style="{StaticResource MetaTextStyle}" />
+
+            <NumberBox x:Name="AutoKeepBox" x:Uid="Settings_AutoKeep" Minimum="1" Maximum="100" SmallChange="1" LargeChange="5" Value="10"
+                       SpinButtonPlacementMode="Compact" HorizontalAlignment="Left" Width="280" ValueChanged="AutoKeep_ValueChanged" />
+
+            <StackPanel Spacing="2">
+              <TextBlock Text="{x:Bind ViewModel.LastBackupText, Mode=OneWay}" FontWeight="SemiBold" TextWrapping="Wrap" />
+              <TextBlock Text="{x:Bind ViewModel.LastResultText, Mode=OneWay}" TextWrapping="Wrap" Visibility="{x:Bind helpers:Ui.Show(ViewModel.HasLastResult), Mode=OneWay}"
+                         Foreground="{x:Bind local:SettingsPage.ResultBrush(ViewModel.LastResultIsError), Mode=OneWay}" />
+            </StackPanel>
+
+            <TextBlock x:Uid="Settings_AutoHint" TextWrapping="Wrap" Style="{StaticResource MetaTextStyle}" />
+            <StackPanel Orientation="Horizontal" Spacing="8">
+              <Button x:Uid="Settings_BackupNow" Style="{StaticResource AccentButtonStyle}" Click="BackupNow_Click" IsEnabled="{x:Bind ViewModel.IsIdle, Mode=OneWay}" />
+            </StackPanel>
+
+            <!-- The backups in the target folder, newest first; "Wiederherstellen…" per row (asks first, keeps the current data as a copy, restarts) -->
+            <StackPanel Spacing="6" Margin="0,4,0,0">
+              <TextBlock x:Uid="Settings_BackupListHeader" Style="{StaticResource BodyStrongTextBlockStyle}" />
+              <TextBlock x:Uid="Settings_BackupListEmpty" TextWrapping="Wrap" Style="{StaticResource MetaTextStyle}"
+                         Visibility="{x:Bind helpers:Ui.Show(ViewModel.NoBackups), Mode=OneWay}" />
+              <ScrollViewer MaxHeight="260" VerticalScrollBarVisibility="Auto" Visibility="{x:Bind helpers:Ui.Show(ViewModel.HasBackups), Mode=OneWay}">
+                <ItemsControl x:Name="BackupList" ItemsSource="{x:Bind ViewModel.Backups}">
+                  <ItemsControl.ItemTemplate>
+                    <DataTemplate x:DataType="vm:BackupFileRow">
+                      <Grid ColumnSpacing="12" Padding="0,4" ToolTipService.ToolTip="{x:Bind Path}">
+                        <Grid.ColumnDefinitions>
+                          <ColumnDefinition Width="*" />
+                          <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel VerticalAlignment="Center">
+                          <TextBlock Text="{x:Bind DateText}" FontWeight="SemiBold" />
+                          <TextBlock Text="{x:Bind InfoText}" Style="{StaticResource MetaTextStyle}" />
+                        </StackPanel>
+                        <Button Grid.Column="1" x:Uid="Settings_RestoreRow" Tag="{x:Bind}" Click="RestoreRow_Click" VerticalAlignment="Center"
+                                AutomationProperties.Name="{x:Bind RestoreName}" />
+                      </Grid>
+                    </DataTemplate>
+                  </ItemsControl.ItemTemplate>
+                </ItemsControl>
+              </ScrollViewer>
+            </StackPanel>
+          </StackPanel>
+        </Border>
+        <InfoBar x:Name="MessageBar" IsOpen="{x:Bind ViewModel.HasMessage, Mode=OneWay}" Message="{x:Bind ViewModel.Message, Mode=OneWay}"
+                 Severity="Success" IsClosable="False">
+          <InfoBar.ActionButton>
+            <Button x:Name="OpenBackupFolder" x:Uid="Settings_OpenBackupFolder" Click="OpenBackupFolder_Click" Visibility="Collapsed" />
+          </InfoBar.ActionButton>
+        </InfoBar>
+      </StackPanel>
+
+      <!-- Manual backup to a file of your choice and restore -->
+      <StackPanel Spacing="8">
+        <TextBlock x:Uid="Settings_BackupHeader" Style="{StaticResource BodyStrongTextBlockStyle}" />
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <Button x:Uid="Settings_BackupCreate" Click="BackupCreate_Click" IsEnabled="{x:Bind ViewModel.IsIdle, Mode=OneWay}" />
+          <Button x:Uid="Settings_BackupRestore" Click="BackupRestore_Click" IsEnabled="{x:Bind ViewModel.IsIdle, Mode=OneWay}" />
+        </StackPanel>
+        <TextBlock x:Uid="Settings_BackupHint" TextWrapping="Wrap" Style="{StaticResource MetaTextStyle}" />
+      </StackPanel>
+
+      <!-- Calendar: whose public holidays are marked -->
+      <StackPanel Spacing="8">
+        <TextBlock x:Uid="Settings_CalendarHeader" Style="{StaticResource BodyStrongTextBlockStyle}" />
+        <ComboBox x:Name="HolidayCombo" x:Uid="Settings_HolidayRegion" Width="300" DisplayMemberPath="Name" SelectionChanged="HolidayCombo_SelectionChanged" />
+        <TextBlock x:Uid="Settings_HolidayHint" TextWrapping="Wrap" Style="{StaticResource MetaTextStyle}" />
+      </StackPanel>
+
+      <!-- W3 P-D: Status verwalten -->
+      <StackPanel Spacing="8">
+        <TextBlock x:Uid="Status_Header" Style="{StaticResource BodyStrongTextBlockStyle}" />
+        <TextBlock x:Uid="Status_Hint" TextWrapping="Wrap" Style="{StaticResource MetaTextStyle}" />
+        <ItemsControl ItemsSource="{x:Bind StatusViewModel.Items}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="vm:StatusEditRow">
+              <StackPanel Margin="0,2">
+                <Grid ColumnSpacing="8">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="56" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="110" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                  </Grid.ColumnDefinitions>
+                  <local:StatusColorButton Hex="{x:Bind Color, Mode=TwoWay}" />
+                  <TextBlock Grid.Column="1" Text="{x:Bind Code}" FontWeight="SemiBold" VerticalAlignment="Center" />
+                  <TextBox Grid.Column="2" Text="{x:Bind Label, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                  <TextBlock Grid.Column="3" Text="{x:Bind UsageText}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
+                             Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                  <Button Grid.Column="4" x:Uid="Status_Save" Tag="{x:Bind}" Click="StatusSave_Click"
+                          IsEnabled="{x:Bind IsDirty, Mode=OneWay}" />
+                  <Button Grid.Column="5" x:Uid="Status_Delete" Tag="{x:Bind}" Click="StatusDelete_Click"
+                          IsEnabled="{x:Bind CanDelete}" ToolTipService.ToolTip="{x:Bind DeleteTip}" />
+                </Grid>
+                <TextBlock Text="{x:Bind ContrastWarning, Mode=OneWay}" TextWrapping="Wrap" Margin="32,2,0,0"
+                           Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                           Visibility="{x:Bind helpers:Ui.Show(HasContrastWarning), Mode=OneWay}" />
+              </StackPanel>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+        <TextBlock x:Uid="Status_NewHeader" Margin="0,8,0,0" Style="{StaticResource MetaTextStyle}" />
+        <Grid ColumnSpacing="8">
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="80" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+          </Grid.ColumnDefinitions>
+          <local:StatusColorButton Hex="{x:Bind StatusViewModel.NewColor, Mode=TwoWay}" />
+          <TextBox Grid.Column="1" x:Uid="Status_NewCode" Text="{x:Bind StatusViewModel.NewCode, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" MaxLength="8" />
+          <TextBox Grid.Column="2" x:Uid="Status_NewLabel" Text="{x:Bind StatusViewModel.NewLabel, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+          <Button Grid.Column="3" x:Uid="Status_Add" Click="StatusAdd_Click" />
+        </Grid>
+        <TextBlock Text="{x:Bind StatusViewModel.NewColorWarning, Mode=OneWay}" TextWrapping="Wrap"
+                   Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                   Visibility="{x:Bind helpers:Ui.Show(StatusViewModel.HasNewColorWarning), Mode=OneWay}" />
+        <InfoBar x:Name="StatusBar" IsOpen="{x:Bind StatusViewModel.HasMessage, Mode=OneWay}" Message="{x:Bind StatusViewModel.Message, Mode=OneWay}"
+                 Severity="Success" IsClosable="False" />
+      </StackPanel>
+
+      <!-- W8: Labels (kinds) of phone numbers, email addresses and addresses: default per list, order, hide, rename, own labels -->
+      <StackPanel x:Name="LabelsSection" Spacing="8">
+        <TextBlock x:Uid="Labels_Header" Style="{StaticResource BodyStrongTextBlockStyle}" />
+        <TextBlock x:Uid="Labels_Hint" TextWrapping="Wrap" Style="{StaticResource MetaTextStyle}" />
+        <ItemsControl ItemsSource="{x:Bind LabelsViewModel.Groups}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="vm:LabelGroup">
+              <StackPanel Spacing="2" Margin="0,8,0,0">
+                <TextBlock Text="{x:Bind Title}" FontWeight="SemiBold" />
+                <!-- column headers; the same column widths as the rows below -->
+                <Grid ColumnSpacing="6" Margin="0,2,0,0">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="64" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="156" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="112" />
+                    <ColumnDefinition Width="Auto" />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock x:Uid="Labels_DefaultHeader" Style="{StaticResource MetaTextStyle}" />
+                  <TextBlock Grid.Column="1" x:Uid="Labels_NameHeader" Style="{StaticResource MetaTextStyle}" />
+                </Grid>
+                <ItemsControl ItemsSource="{x:Bind Rows}">
+                  <ItemsControl.ItemTemplate>
+                    <DataTemplate x:DataType="vm:LabelEditRow">
+                      <Grid ColumnSpacing="6" Margin="0,1">
+                        <Grid.ColumnDefinitions>
+                          <ColumnDefinition Width="64" />
+                          <ColumnDefinition Width="*" />
+                          <ColumnDefinition Width="156" />
+                          <ColumnDefinition Width="Auto" />
+                          <ColumnDefinition Width="Auto" />
+                          <ColumnDefinition Width="112" />
+                          <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <RadioButton x:Uid="Labels_Default" Tag="{x:Bind}" IsChecked="{x:Bind IsDefault}" Click="LabelDefault_Click" MinWidth="0" Padding="8,0,0,0" />
+                        <TextBox Grid.Column="1" x:Uid="Labels_Name" Tag="{x:Bind}" Text="{x:Bind Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 MaxLength="40" LostFocus="LabelName_LostFocus" KeyDown="LabelName_KeyDown" Opacity="{x:Bind RowOpacity}" />
+                        <TextBlock Grid.Column="2" Text="{x:Bind UsageText}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Opacity="{x:Bind RowOpacity}"
+                                   ToolTipService.ToolTip="{x:Bind HiddenText}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                        <Button Grid.Column="3" x:Uid="Labels_MoveUp" Tag="{x:Bind}" Click="LabelUp_Click" IsEnabled="{x:Bind CanMoveUp}" Style="{StaticResource SubtleButtonStyle}">
+                          <FontIcon Glyph="&#xE70E;" FontSize="12" />
+                        </Button>
+                        <Button Grid.Column="4" x:Uid="Labels_MoveDown" Tag="{x:Bind}" Click="LabelDown_Click" IsEnabled="{x:Bind CanMoveDown}" Style="{StaticResource SubtleButtonStyle}">
+                          <FontIcon Glyph="&#xE70D;" FontSize="12" />
+                        </Button>
+                        <Button Grid.Column="5" Tag="{x:Bind}" Content="{x:Bind HideText}" Click="LabelHide_Click" IsEnabled="{x:Bind CanHide}" HorizontalAlignment="Stretch"
+                                ToolTipService.ToolTip="{x:Bind HideTip}" />
+                        <Button Grid.Column="6" x:Uid="Labels_Delete" Tag="{x:Bind}" Click="LabelDelete_Click" IsEnabled="{x:Bind CanDelete}"
+                                ToolTipService.ToolTip="{x:Bind DeleteTip}" />
+                      </Grid>
+                    </DataTemplate>
+                  </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <Grid ColumnSpacing="8" Margin="0,4,0,0">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                  </Grid.ColumnDefinitions>
+                  <TextBox x:Uid="Labels_NewName" Tag="{x:Bind}" Text="{x:Bind NewName, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" MaxLength="40"
+                           KeyDown="LabelNew_KeyDown" />
+                  <Button Grid.Column="1" x:Uid="Labels_Add" Tag="{x:Bind}" Click="LabelAdd_Click" IsEnabled="{x:Bind HasNewName, Mode=OneWay}" />
+                </Grid>
+              </StackPanel>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+        <InfoBar x:Name="LabelsBar" IsOpen="{x:Bind LabelsViewModel.HasMessage, Mode=OneWay}" Message="{x:Bind LabelsViewModel.Message, Mode=OneWay}"
+                 Severity="Success" IsClosable="False" />
+      </StackPanel>
+
+      <!-- Updates: check for a new version, download in the background, apply on restart (own control, W7-C) -->
+      <local:UpdateSection />
+
+      <!-- About: version, licence, repository, third-party notices, data folder -->
+      <StackPanel Spacing="8">
+        <TextBlock x:Uid="Settings_AboutHeader" Style="{StaticResource BodyStrongTextBlockStyle}" />
+        <Border CornerRadius="6" BorderThickness="1" Padding="12,10"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+          <StackPanel Spacing="10">
+            <StackPanel Spacing="2">
+              <TextBlock Text="Regard" FontWeight="SemiBold" />
+              <TextBlock Text="{x:Bind ViewModel.VersionText}" IsTextSelectionEnabled="True" />
+              <TextBlock x:Uid="Settings_AboutText" TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+            </StackPanel>
+            <TextBlock x:Uid="Settings_AboutLicense" TextWrapping="Wrap" />
+            <StackPanel Orientation="Horizontal" Spacing="8">
+              <Button x:Uid="Settings_AboutLicenseButton" Click="AboutLicense_Click" />
+              <Button x:Uid="Settings_AboutNotices" Click="AboutNotices_Click" />
+              <HyperlinkButton x:Uid="Settings_AboutRepo" NavigateUri="https://github.com/hugsystems/regard" />
+            </StackPanel>
+            <Grid ColumnSpacing="12">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <StackPanel Spacing="2">
+                <TextBlock x:Uid="Settings_DataFolder" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                <TextBlock Text="{x:Bind ViewModel.DataFolder}" IsTextSelectionEnabled="True" TextWrapping="Wrap" />
+              </StackPanel>
+              <Button Grid.Column="1" x:Uid="Settings_OpenFolder" VerticalAlignment="Top" Click="OpenFolder_Click" />
+            </Grid>
+          </StackPanel>
+        </Border>
+      </StackPanel>
+
+      <StackPanel Spacing="8">
+        <TextBlock x:Uid="Settings_ShortcutsHeader" Style="{StaticResource BodyStrongTextBlockStyle}" />
+        <TextBlock x:Uid="Settings_ShortcutsText" TextWrapping="Wrap" Style="{StaticResource MetaTextStyle}" />
+      </StackPanel>
+    </StackPanel>
+  </ScrollViewer>
+</Page>

@@ -1,0 +1,35 @@
+<UserControl
+    x:Class="Regard.App.Views.UpdateSection"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+  <!-- Settings > Updates. Inserted into the Settings page with one line: <local:UpdateSection />. -->
+  <StackPanel Spacing="8">
+    <TextBlock x:Uid="Update_Header" Style="{StaticResource BodyStrongTextBlockStyle}" />
+    <Border CornerRadius="6" BorderThickness="1" Padding="12,10"
+            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+      <StackPanel Spacing="10">
+        <TextBlock x:Name="StatusText" TextWrapping="Wrap" IsTextSelectionEnabled="True"
+                   AutomationProperties.LiveSetting="Polite" AutomationProperties.AutomationId="UpdateStatus" />
+        <ProgressBar x:Name="DownloadBar" Minimum="0" Maximum="100" Visibility="Collapsed" />
+
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <Button x:Name="CheckButton" x:Uid="Update_Check" Click="Check_Click" />
+          <Button x:Name="DownloadButton" x:Uid="Update_Download" Click="Download_Click" Visibility="Collapsed" Style="{StaticResource AccentButtonStyle}" />
+          <Button x:Name="RestartButton" x:Uid="Update_Restart" Click="Restart_Click" Visibility="Collapsed" Style="{StaticResource AccentButtonStyle}" />
+        </StackPanel>
+
+        <Expander x:Name="NotesExpander" x:Uid="Update_Notes" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Visibility="Collapsed">
+          <ScrollViewer MaxHeight="220">
+            <TextBlock x:Name="NotesText" TextWrapping="Wrap" IsTextSelectionEnabled="True" />
+          </ScrollViewer>
+        </Expander>
+
+        <ToggleSwitch x:Name="AutoCheckToggle" x:Uid="Update_AutoCheck" Toggled="AutoCheck_Toggled" />
+        <ToggleSwitch x:Name="AutoInstallToggle" x:Uid="Update_AutoInstall" Toggled="AutoInstall_Toggled" />
+        <TextBlock x:Uid="Update_PrivacyHint" TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" />
+        <HyperlinkButton x:Uid="Update_ReleasesLink" NavigateUri="https://github.com/hugsystems/regard/releases" Padding="0" />
+      </StackPanel>
+    </Border>
+  </StackPanel>
+</UserControl>

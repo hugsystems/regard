@@ -1,0 +1,65 @@
+<UserControl
+    x:Class="Regard.App.Views.Parts.ContactActivitiesTab"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:Regard.App.Helpers"
+    xmlns:vm="using:Regard.App.ViewModels"
+    Loaded="Tab_Loaded" Unloaded="Tab_Unloaded">
+
+  <UserControl.Resources>
+    <DataTemplate x:Key="ActivityItemTemplate" x:DataType="vm:ActivityRow">
+      <Border CornerRadius="6" BorderThickness="1" Padding="8,6,4,6" Margin="0,0,0,4" Background="Transparent"
+              BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" Opacity="{x:Bind ItemOpacity}"
+              Tapped="Item_Tapped" Loaded="Item_Loaded">
+        <Grid ColumnSpacing="8">
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+          </Grid.ColumnDefinitions>
+          <FontIcon Glyph="{x:Bind Glyph}" FontSize="15" VerticalAlignment="Top" Margin="0,2,0,0"
+                    Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+          <StackPanel Grid.Column="1" Spacing="1">
+            <TextBlock Text="{x:Bind Subject}" TextWrapping="Wrap" FontWeight="SemiBold" />
+            <TextBlock Text="{x:Bind DateTimeText}" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+            <TextBlock Text="{x:Bind Result}" TextWrapping="Wrap" MaxLines="3" TextTrimming="CharacterEllipsis"
+                       Style="{StaticResource CaptionTextBlockStyle}" Visibility="{x:Bind helpers:Ui.Show(HasResult)}" />
+          </StackPanel>
+          <Button Grid.Column="2" x:Uid="ActivityTab_Complete" Style="{StaticResource SubtleButtonStyle}" Padding="6,4" VerticalAlignment="Top"
+                  Visibility="{x:Bind helpers:Ui.Hide(IsDone)}" Click="Complete_Click">
+            <FontIcon Glyph="&#xE73E;" FontSize="14" />
+          </Button>
+        </Grid>
+      </Border>
+    </DataTemplate>
+  </UserControl.Resources>
+
+  <Grid RowSpacing="8">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+
+    <Button HorizontalAlignment="Right" Click="New_Click">
+      <StackPanel Orientation="Horizontal" Spacing="6">
+        <FontIcon Glyph="&#xE710;" FontSize="13" />
+        <TextBlock x:Uid="ActivityTab_NewText" />
+      </StackPanel>
+    </Button>
+
+    <Grid Grid.Row="1">
+      <TextBlock x:Uid="ActivityTab_Empty" TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                 Visibility="{x:Bind helpers:Ui.Show(ViewModel.IsEmpty), Mode=OneWay}" />
+      <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Spacing="6" Padding="0,0,8,0">
+          <TextBlock x:Uid="ActivityTab_OpenHeader" Style="{StaticResource BodyStrongTextBlockStyle}"
+                     Visibility="{x:Bind helpers:Ui.Show(ViewModel.HasOpen), Mode=OneWay}" />
+          <ItemsControl ItemsSource="{x:Bind ViewModel.Open}" ItemTemplate="{StaticResource ActivityItemTemplate}" />
+          <TextBlock x:Uid="ActivityTab_DoneHeader" Style="{StaticResource BodyStrongTextBlockStyle}" Margin="0,8,0,0"
+                     Visibility="{x:Bind helpers:Ui.Show(ViewModel.HasDone), Mode=OneWay}" />
+          <ItemsControl ItemsSource="{x:Bind ViewModel.Done}" ItemTemplate="{StaticResource ActivityItemTemplate}" />
+        </StackPanel>
+      </ScrollViewer>
+    </Grid>
+  </Grid>
+</UserControl>

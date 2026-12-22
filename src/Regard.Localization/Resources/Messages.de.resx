@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Activity.Error.Contact" xml:space="preserve"><value>Kontakt {0} nicht gefunden oder im Papierkorb.</value></data>
+  <data name="Activity.Error.End" xml:space="preserve"><value>Das Ende darf nicht vor dem Beginn liegen.</value></data>
+  <data name="Activity.Error.Priority" xml:space="preserve"><value>Die Priorität „{0}“ ist ungültig. Erlaubt: {1}.</value></data>
+  <data name="Activity.Error.Subject" xml:space="preserve"><value>Bitte gib einen Betreff ein.</value></data>
+  <data name="Activity.Error.Type" xml:space="preserve"><value>Die Art „{0}“ ist ungültig. Erlaubt: {1}.</value></data>
+  <data name="Activity.Type.call" xml:space="preserve"><value>Anruf</value></data>
+  <data name="Activity.Type.meeting" xml:space="preserve"><value>Besprechung</value></data>
+  <data name="Activity.Type.task" xml:space="preserve"><value>Aufgabe</value></data>
+  <data name="Address.Kind.business" xml:space="preserve"><value>Geschäft</value></data>
+  <data name="Address.Kind.delivery" xml:space="preserve"><value>Lieferung</value></data>
+  <data name="Address.Kind.invoice" xml:space="preserve"><value>Rechnung</value></data>
+  <data name="Address.Kind.private" xml:space="preserve"><value>Privat</value></data>
+  <data name="Attachment.Error.StoredName" xml:space="preserve"><value>Der gespeicherte Dateiname des Anhangs ist ungültig („{0}“). Die Datenbank könnte beschädigt oder verändert sein.</value></data>
+  <data name="AutoBackup.Error.Interval" xml:space="preserve"><value>Der Abstand muss zwischen 1 und {0} Stunden liegen.</value></data>
+  <data name="AutoBackup.Error.Keep" xml:space="preserve"><value>Die Anzahl der aufbewahrten Sicherungen muss zwischen 1 und {0} liegen.</value></data>
+  <data name="AutoBackup.Error.Target" xml:space="preserve"><value>Bitte gib einen Zielordner an.</value></data>
+  <data name="AutoBackup.Skipped.Busy" xml:space="preserve"><value>Eine andere Sicherung in diesen Ordner läuft gerade.</value></data>
+  <data name="AutoBackup.Skipped.NotDue" xml:space="preserve"><value>Es ist noch keine Sicherung fällig.</value></data>
+  <data name="AutoBackup.Skipped.Off" xml:space="preserve"><value>Die automatische Sicherung ist ausgeschaltet.</value></data>
+  <data name="Backup.Error.BadAttachmentName" xml:space="preserve"><value>Die Sicherung enthält einen ungültigen Anhangsnamen („{0}“) und wird nicht wiederhergestellt.</value></data>
+  <data name="Backup.Error.Damaged" xml:space="preserve"><value>Die Sicherung ist beschädigt oder größer als angegeben. Sie wird nicht wiederhergestellt.</value></data>
+  <data name="Backup.Error.DbDamaged" xml:space="preserve"><value>Die Datenbank in der Sicherung ist beschädigt ({0}).</value></data>
+  <data name="Backup.Error.DuplicateEntry" xml:space="preserve"><value>Die Sicherung enthält den Eintrag „{0}“ mehrfach. Sie wird nicht wiederhergestellt.</value></data>
+  <data name="Backup.Error.ForeignEntry" xml:space="preserve"><value>Die Sicherung enthält einen Eintrag, den Regard nie schreibt („{0}“). Sie wird nicht wiederhergestellt.</value></data>
+  <data name="Backup.Error.ForeignFolder" xml:space="preserve"><value>Der Zielordner {0} enthält Dateien, die nicht zu Regard gehören. Es wird nichts verändert. Bitte wähle einen leeren oder neuen Ordner.</value></data>
+  <data name="Backup.Error.InsideDataFolder" xml:space="preserve"><value>Das Ziel liegt im Datenordner ({0}). Bitte wähle einen Ordner außerhalb, sonst steckt die Sicherung in der nächsten Sicherung.</value></data>
+  <data name="Backup.Error.Newer" xml:space="preserve"><value>Die Sicherung stammt aus einer neueren Regard-Version (Schema {0}, diese Version kennt {1}). Bitte aktualisiere Regard.</value></data>
+  <data name="Backup.Error.NoSpace" xml:space="preserve"><value>Auf dem Laufwerk {0} ist zu wenig Platz frei (gebraucht werden etwa {1:N0} MB, frei sind {2:N0} MB). Es wird nichts verändert.</value></data>
+  <data name="Backup.Error.NotABackup" xml:space="preserve"><value>Die Datei ist keine Regard-Sicherung (regard.db fehlt).</value></data>
+  <data name="Backup.Error.NotRegardDb" xml:space="preserve"><value>Die Datenbank in der Sicherung ist keine Regard-Datenbank.</value></data>
+  <data name="Backup.Error.Ratio" xml:space="preserve"><value>Die Sicherung ist auffällig stark komprimiert (möglicherweise eine manipulierte Datei). Sie wird nicht wiederhergestellt.</value></data>
+  <data name="Backup.Error.TargetHasData" xml:space="preserve"><value>Der Zielordner enthält schon Daten.</value></data>
+  <data name="Backup.Error.TooBig" xml:space="preserve"><value>Die Sicherung wäre entpackt größer als {0}. Sie wird nicht wiederhergestellt.</value></data>
+  <data name="Backup.Error.TooManyEntries" xml:space="preserve"><value>Die Sicherung enthält {0:N0} Einträge (erlaubt sind höchstens {1:N0}). Sie wird nicht wiederhergestellt.</value></data>
+  <data name="Backup.Error.Unreadable" xml:space="preserve"><value>Die Datei regard.db in der Sicherung ist keine lesbare Datenbank.</value></data>
+  <data name="Backup.Error.UnsafePath" xml:space="preserve"><value>Unsicherer Pfad in der Sicherung: {0}</value></data>
+  <data name="Backup.Target.CannotCreate" xml:space="preserve"><value>Der Ordner {0} kann nicht angelegt werden.</value></data>
+  <data name="Backup.Target.Cloud" xml:space="preserve"><value>Dieser Ordner wird mit {0} synchronisiert. Deine Sicherungen sind unverschlüsselt und landen dann in der Cloud.</value></data>
+  <data name="Backup.Target.IsFile" xml:space="preserve"><value>{0} ist eine Datei, kein Ordner.</value></data>
+  <data name="Backup.Target.NotAbsolute" xml:space="preserve"><value>„{0}“ ist kein vollständiger Pfad. Bitte gib den ganzen Pfad an, zum Beispiel D:\Sicherungen oder \\nas\regard.</value></data>
+  <data name="Backup.Target.NotWritable" xml:space="preserve"><value>In diesen Ordner kann Regard nicht schreiben.</value></data>
+  <data name="Backup.Target.SameDrive" xml:space="preserve"><value>Liegt auf derselben Festplatte wie deine Daten – bei einem Defekt wären beide weg. Besser: USB-Stick, NAS oder Netzlaufwerk.</value></data>
+  <data name="Backup.Target.Unreachable" xml:space="preserve"><value>Das Laufwerk oder die Netzwerkfreigabe {0} ist nicht erreichbar. Ist es angeschlossen und verbunden?</value></data>
+  <data name="Cli.Activity.AllDay" xml:space="preserve"><value> (ganztägig)</value></data>
+  <data name="Cli.Activity.AppointmentChanged" xml:space="preserve"><value>Termin {0} geändert.</value></data>
+  <data name="Cli.Activity.AppointmentCompletedHistoryEntriesCreated" xml:space="preserve"><value>Termin {0} erledigt; {1} Verlaufseinträge angelegt.</value></data>
+  <data name="Cli.Activity.AppointmentDeleted" xml:space="preserve"><value>Termin {0} gelöscht.</value></data>
+  <data name="Cli.Activity.AppointmentId" xml:space="preserve"><value>Termin-Id</value></data>
+  <data name="Cli.Activity.AppointmentIsAlreadyDone" xml:space="preserve"><value>Termin {0} ist schon erledigt.</value></data>
+  <data name="Cli.Activity.AppointmentNotFound" xml:space="preserve"><value>Termin {0} nicht gefunden.</value></data>
+  <data name="Cli.Activity.Attachment" xml:space="preserve"><value>  Anhang {0}: {1} ({2})</value></data>
+  <data name="Cli.Activity.Cancelled" xml:space="preserve"><value>Abgebrochen.</value></data>
+  <data name="Cli.Activity.City" xml:space="preserve"><value>Ort</value></data>
+  <data name="Cli.Activity.ContactId" xml:space="preserve"><value>Kontakt-Id</value></data>
+  <data name="Cli.Activity.Contacts" xml:space="preserve"><value>Kontakte</value></data>
+  <data name="Cli.Activity.Created" xml:space="preserve"><value>{0} {1} angelegt: {2} ({3})</value></data>
+  <data name="Cli.Activity.DeletePermanently" xml:space="preserve"><value>{0} {1} "{2}" endgültig löschen?</value></data>
+  <data name="Cli.Activity.Done" xml:space="preserve"><value>erledigt </value></data>
+  <data name="Cli.Activity.DoneAndOpenExcludeEach" xml:space="preserve"><value>--done und --open schließen sich aus.</value></data>
+  <data name="Cli.Activity.DoneOn" xml:space="preserve"><value>erledigt am </value></data>
+  <data name="Cli.Activity.DurationGiveTheMinutesAs" xml:space="preserve"><value>--duration: Minuten als positive Zahl angeben.</value></data>
+  <data name="Cli.Activity.End" xml:space="preserve"><value>Ende</value></data>
+  <data name="Cli.Activity.Entries" xml:space="preserve"><value>{0} Einträge</value></data>
+  <data name="Cli.Activity.Kind" xml:space="preserve"><value>Art</value></data>
+  <data name="Cli.Activity.Location" xml:space="preserve"><value>Ort</value></data>
+  <data name="Cli.Activity.NoAppointmentsFound" xml:space="preserve"><value>Keine Termine gefunden.</value></data>
+  <data name="Cli.Activity.NoChangeGivenForExample" xml:space="preserve"><value>Keine Änderung angegeben (z. B. --subject Neu).</value></data>
+  <data name="Cli.Activity.Open" xml:space="preserve"><value>offen</value></data>
+  <data name="Cli.Activity.Priority" xml:space="preserve"><value>Priorität</value></data>
+  <data name="Cli.Activity.Result" xml:space="preserve"><value>Ergebnis</value></data>
+  <data name="Cli.Activity.Start" xml:space="preserve"><value>Beginn</value></data>
+  <data name="Cli.Activity.State" xml:space="preserve"><value>Stand</value></data>
+  <data name="Cli.Activity.Subject" xml:space="preserve"><value>Betreff</value></data>
+  <data name="Cli.Aliases.Columns" xml:space="preserve"><value>firma=company;plz=zip;ort=city;telefon=phone;telefonlabel=phonelabel;emaillabel=emaillabel;erreicht=lastreached</value></data>
+  <data name="Cli.Aliases.Fields" xml:space="preserve"><value>plz=zip;firma=company;ort=city;telefon=phone;schlagwort=tag;schlagworte=tag;erreicht=lastreached</value></data>
+  <data name="Cli.Aliases.Sorts" xml:space="preserve"><value>firma=company;plz=zip;ort=city;telefon=phone;telefonlabel=phonelabel;emaillabel=emaillabel;erreicht=lastreached</value></data>
+  <data name="Cli.Attach.Appointment" xml:space="preserve"><value>Termin </value></data>
+  <data name="Cli.Attach.AttachmentCreated" xml:space="preserve"><value>Anhang {0} angelegt: {1} ({2})</value></data>
+  <data name="Cli.Attach.AttachmentId" xml:space="preserve"><value>Anhang-Id</value></data>
+  <data name="Cli.Attach.AttachmentNotFound" xml:space="preserve"><value>Anhang {0} nicht gefunden.</value></data>
+  <data name="Cli.Attach.AttachmentRemoved" xml:space="preserve"><value>Anhang {0} entfernt.</value></data>
+  <data name="Cli.Attach.BelongsTo" xml:space="preserve"><value>Gehört zu</value></data>
+  <data name="Cli.Attach.Created" xml:space="preserve"><value>Angelegt</value></data>
+  <data name="Cli.Attach.EntryId" xml:space="preserve"><value>Eintrags-Id</value></data>
+  <data name="Cli.Attach.File" xml:space="preserve"><value>Datei</value></data>
+  <data name="Cli.Attach.FileIsMissingForAttachment" xml:space="preserve"><value>Datei fehlt zu Anhang {0} ({1}, {2}{3}).</value></data>
+  <data name="Cli.Attach.FileNotFound" xml:space="preserve"><value>Datei nicht gefunden: {0}</value></data>
+  <data name="Cli.Attach.GiveExactlyOneOfActivity" xml:space="preserve"><value>Genau eines von --activity oder --history angeben.</value></data>
+  <data name="Cli.Attach.GiveExactlyOneOfActivity2" xml:space="preserve"><value>Genau eines von --activity, --history oder --contact angeben.</value></data>
+  <data name="Cli.Attach.History" xml:space="preserve"><value>Verlauf </value></data>
+  <data name="Cli.Attach.HistoryEntryNotFound" xml:space="preserve"><value>Verlaufseintrag {0} nicht gefunden.</value></data>
+  <data name="Cli.Attach.IsAProgramOrScript" xml:space="preserve"><value>"{0}" ist ein Programm oder Skript und könnte Schaden anrichten. Trotzdem öffnen? (Nur anzeigen: regard attach reveal {1})</value></data>
+  <data name="Cli.Attach.NoAttachments" xml:space="preserve"><value>Keine Anhänge vorhanden.</value></data>
+  <data name="Cli.Attach.NoOrphanedFilesInThe" xml:space="preserve"><value>Keine verwaisten Dateien im Anhangordner.</value></data>
+  <data name="Cli.Attach.OfOrphanedFilesDeleted" xml:space="preserve"><value>{0} von {1} verwaisten Dateien gelöscht.</value></data>
+  <data name="Cli.Attach.Opened" xml:space="preserve"><value>Geöffnet: {0}</value></data>
+  <data name="Cli.Attach.OrphanedFilesWithoutAnEntry" xml:space="preserve"><value>{0} verwaiste Dateien (ohne Eintrag in der Datenbank):</value></data>
+  <data name="Cli.Attach.RemoveAttachment" xml:space="preserve"><value>Anhang {0} ({1}) entfernen?</value></data>
+  <data name="Cli.Attach.ShownInTheFolder" xml:space="preserve"><value>Im Ordner angezeigt: {0}</value></data>
+  <data name="Cli.Attach.Size" xml:space="preserve"><value>Größe</value></data>
+  <data name="Cli.Attach.TheStoredFileIsMissing" xml:space="preserve"><value>Die gespeicherte Datei fehlt: {0}</value></data>
+  <data name="Cli.Attach.ToDeleteRegardAttachCleanup" xml:space="preserve"><value>Zum Löschen: regard attach cleanup --yes</value></data>
+  <data name="Cli.Backup.AttentionTheBackupNeedsAttention" xml:space="preserve"><value>Achtung:                Die Sicherung braucht Aufmerksamkeit (letzter Versuch fehlgeschlagen oder die letzte Sicherung ist zu alt).</value></data>
+  <data name="Cli.Backup.AutomaticBackup" xml:space="preserve"><value>Automatische Sicherung: {0}</value></data>
+  <data name="Cli.Backup.AutomaticBackupFailed" xml:space="preserve"><value>Automatische Sicherung fehlgeschlagen: </value></data>
+  <data name="Cli.Backup.BackupCreated" xml:space="preserve"><value>Sicherung erstellt: {0} ({1})</value></data>
+  <data name="Cli.Backup.BackupNotFound" xml:space="preserve"><value>Sicherung nicht gefunden: {0}</value></data>
+  <data name="Cli.Backup.BackupRestoredTo" xml:space="preserve"><value>Sicherung wiederhergestellt nach {0}</value></data>
+  <data name="Cli.Backup.DaysMustBeANumber" xml:space="preserve"><value>--days muss eine Zahl ab 0 sein.</value></data>
+  <data name="Cli.Backup.Due" xml:space="preserve"><value>Fällig:                </value></data>
+  <data name="Cli.Backup.EarlierDataStatesDeleted" xml:space="preserve"><value>{0} frühere Datenstände gelöscht.</value></data>
+  <data name="Cli.Backup.EnableAndDisableDoNot" xml:space="preserve"><value>--enable und --disable passen nicht zusammen.</value></data>
+  <data name="Cli.Backup.ExistingBackups" xml:space="preserve"><value>Vorhandene Sicherungen:  {0}</value></data>
+  <data name="Cli.Backup.FoldersWouldBeDeletedWithout" xml:space="preserve"><value>{0} Ordner würden gelöscht (ohne --dry-run mit --yes).</value></data>
+  <data name="Cli.Backup.IntervalHours" xml:space="preserve"><value>Abstand:                {0} Stunden</value></data>
+  <data name="Cli.Backup.IntervalHoursMustBeA" xml:space="preserve"><value>--interval-hours muss eine Zahl sein.</value></data>
+  <data name="Cli.Backup.KeepMustBeANumber" xml:space="preserve"><value>--keep muss eine Zahl sein.</value></data>
+  <data name="Cli.Backup.KeepMustBeANumber2" xml:space="preserve"><value>--keep muss eine Zahl ab 1 sein.</value></data>
+  <data name="Cli.Backup.KeepOnlyRotatesFilesNamed" xml:space="preserve"><value>--keep rotiert nur Dateien mit dem Namen {0} (z. B. regard-backup-2026-03-02_0805.zip). Ziel: einen Ordner angeben oder diesen Namen verwenden.</value></data>
+  <data name="Cli.Backup.KeepTheLastBackups" xml:space="preserve"><value>Aufbewahren:            die letzten {0} Sicherungen</value></data>
+  <data name="Cli.Backup.LastBackup" xml:space="preserve"><value>Letzte Sicherung:      </value></data>
+  <data name="Cli.Backup.LastResult" xml:space="preserve"><value>Letztes Ergebnis:      </value></data>
+  <data name="Cli.Backup.Newest" xml:space="preserve"><value> (neueste: {0})</value></data>
+  <data name="Cli.Backup.NoEarlierDataStatesOlder" xml:space="preserve"><value>Keine früheren Datenstände älter als {0} Tage gefunden.</value></data>
+  <data name="Cli.Backup.NoneYet" xml:space="preserve"><value>noch keine</value></data>
+  <data name="Cli.Backup.Note" xml:space="preserve"><value>Hinweis: </value></data>
+  <data name="Cli.Backup.NothingToDo" xml:space="preserve"><value>Nichts zu tun.</value></data>
+  <data name="Cli.Backup.OldBackupDeleted" xml:space="preserve"><value>Alte Sicherung gelöscht: {0}</value></data>
+  <data name="Cli.Backup.PermanentlyDeleteEarlierDataStates" xml:space="preserve"><value>{0} frühere Datenstände (Kontakte, Verlauf und Anhänge von vor einer Wiederherstellung) endgültig löschen?</value></data>
+  <data name="Cli.Backup.TargetFolder" xml:space="preserve"><value>Zielordner:             {0}</value></data>
+  <data name="Cli.Backup.TargetFolderProblem" xml:space="preserve"><value>Zielordner:             Problem – </value></data>
+  <data name="Cli.Backup.TheDataFolderWillBe" xml:space="preserve"><value>Der Datenordner {0} wird durch die Sicherung ersetzt.</value></data>
+  <data name="Cli.Backup.TheFileExistsAndWill" xml:space="preserve"><value>Die Datei {0} existiert und wird überschrieben.</value></data>
+  <data name="Cli.Backup.ToReplaceItGiveOverwrite" xml:space="preserve"><value> Zum Ersetzen --overwrite --yes angeben.</value></data>
+  <data name="Cli.CliContext.ContactNotFound" xml:space="preserve"><value>Kontakt {0} nicht gefunden.</value></data>
+  <data name="Cli.CliContext.ContinueYN" xml:space="preserve"><value>{0} Fortfahren? [j/N] </value></data>
+  <data name="Cli.CliContext.IsMissingHelpRegardHelp" xml:space="preserve"><value>--{0} fehlt. Hilfe: regard help {1}</value></data>
+  <data name="Cli.CliContext.IsMissingUsageRegard" xml:space="preserve"><value>{0} fehlt. Aufruf: regard {1}</value></data>
+  <data name="Cli.CliContext.IsNotADateAllowed" xml:space="preserve"><value>--{0}: '{1}' ist kein Datum (erlaubt: {2}).</value></data>
+  <data name="Cli.CliContext.IsNotValidAllowed" xml:space="preserve"><value>--{0}: '{1}' ist ungültig. Erlaubt: {2}.</value></data>
+  <data name="Cli.CliContext.MustBeANumberWas" xml:space="preserve"><value>{0} muss eine Zahl sein (war: '{1}').</value></data>
+  <data name="Cli.CliContext.ToConfirmAddYesUsage" xml:space="preserve"><value>{0} Zur Bestätigung --yes angeben (Aufruf: regard {1}).</value></data>
+  <data name="Cli.CliContext.UnexpectedArgumentUsageRegard" xml:space="preserve"><value>Unerwartetes Argument '{0}'. Aufruf: regard {1}</value></data>
+  <data name="Cli.CliEntry.CheckThePathOrCreate" xml:space="preserve"><value> Pfad prüfen oder mit --create einen neuen Datenordner anlegen.</value></data>
+  <data name="Cli.CliEntry.Error" xml:space="preserve"><value>Fehler: </value></data>
+  <data name="Cli.CliEntry.SubcommandMissingOrUnknownHelp" xml:space="preserve"><value>{0}: Unterbefehl fehlt oder unbekannt ({1}). Hilfe: regard help {2}</value></data>
+  <data name="Cli.CliEntry.UnknownCommand" xml:space="preserve"><value>Unbekannter Befehl '{0}'.</value></data>
+  <data name="Cli.CliEntry.UnknownCommandHelpRegardHelp" xml:space="preserve"><value>Unbekannter Befehl '{0}'. Hilfe: regard help</value></data>
+  <data name="Cli.CliHelp.CommandsDetailsRegardHelpCommand" xml:space="preserve"><value>Befehle (Details: regard help &lt;Befehl&gt;):</value></data>
+  <data name="Cli.CliHelp.Example" xml:space="preserve"><value>  Beispiel: regard </value></data>
+  <data name="Cli.CliHelp.Flags" xml:space="preserve"><value>  Schalter: </value></data>
+  <data name="Cli.CliHelp.Options" xml:space="preserve"><value>  Optionen: </value></data>
+  <data name="Cli.CliHelp.RegardContactManagementUsageRegard" xml:space="preserve"><value>Regard – Kontaktverwaltung. Aufruf: regard &lt;Befehl&gt; [Optionen]</value></data>
+  <data name="Cli.CliHelp.ShowHelp" xml:space="preserve"><value>  {0}  Hilfe anzeigen</value></data>
+  <data name="Cli.CliHelp.ShowTheVersion" xml:space="preserve"><value>  {0}  Version anzeigen</value></data>
+  <data name="Cli.CliHelp.UnknownCommandOverviewRegardHelp" xml:space="preserve"><value>Unbekannter Befehl '{0}'. Übersicht: regard help</value></data>
+  <data name="Cli.CliParser.DataDirNeedsAFolder" xml:space="preserve"><value>--data-dir braucht einen Ordner.</value></data>
+  <data name="Cli.CliParser.NeedsAValue" xml:space="preserve"><value>--{0} braucht einen Wert.</value></data>
+  <data name="Cli.CliParser.UnknownOptionForHelpRegard" xml:space="preserve"><value>Unbekannte Option --{0} für '{1}'. Hilfe: regard help {2}</value></data>
+  <data name="Cli.CliParser.UnknownOptionHelpRegardHelp" xml:space="preserve"><value>Unbekannte Option {0}. Hilfe: regard help {1}</value></data>
+  <data name="Cli.Contact.Addresses" xml:space="preserve"><value>Adressen</value></data>
+  <data name="Cli.Contact.Changed" xml:space="preserve"><value>  {0,-14}{1}   geändert {2}</value></data>
+  <data name="Cli.Contact.Company" xml:space="preserve"><value>Firma</value></data>
+  <data name="Cli.Contact.Contact" xml:space="preserve"><value>Kontakt {0}: {1}</value></data>
+  <data name="Cli.Contact.ContactAlreadyExistsNothingCreated" xml:space="preserve"><value>Kontakt existiert bereits: {0} {1} (nichts angelegt).</value></data>
+  <data name="Cli.Contact.ContactChanged" xml:space="preserve"><value>Kontakt {0} geändert.</value></data>
+  <data name="Cli.Contact.ContactCreated" xml:space="preserve"><value>Kontakt {0} angelegt: {1}</value></data>
+  <data name="Cli.Contact.ContactDeletedPermanently" xml:space="preserve"><value>Kontakt {0} ({1}) endgültig gelöscht.</value></data>
+  <data name="Cli.Contact.ContactIsAlreadyInThe" xml:space="preserve"><value>Kontakt {0} ({1}) ist bereits im Papierkorb.</value></data>
+  <data name="Cli.Contact.ContactIsInTheRecycle" xml:space="preserve"><value>Kontakt {0} ({1}) im Papierkorb. Wiederherstellen: regard contact restore {2}</value></data>
+  <data name="Cli.Contact.ContactIsNotInThe" xml:space="preserve"><value>Kontakt {0} ist nicht im Papierkorb.</value></data>
+  <data name="Cli.Contact.ContactIsNotInThe2" xml:space="preserve"><value>Kontakt {0} ({1}) ist nicht im Papierkorb. Zuerst: regard contact delete {2} --yes</value></data>
+  <data name="Cli.Contact.ContactPersons" xml:space="preserve"><value>Kontaktpersonen</value></data>
+  <data name="Cli.Contact.ContactRestored" xml:space="preserve"><value>Kontakt {0} wiederhergestellt.</value></data>
+  <data name="Cli.Contact.Contacts" xml:space="preserve"><value>{0} Kontakte</value></data>
+  <data name="Cli.Contact.ContactsDeletedPermanently" xml:space="preserve"><value>{0} Kontakte endgültig gelöscht.</value></data>
+  <data name="Cli.Contact.ContactsInTheRecycleBin" xml:space="preserve"><value>{0} Kontakte im Papierkorb</value></data>
+  <data name="Cli.Contact.Department" xml:space="preserve"><value>Abteilung</value></data>
+  <data name="Cli.Contact.Email" xml:space="preserve"><value>E-Mail</value></data>
+  <data name="Cli.Contact.EmptyTheRecycleBinContacts" xml:space="preserve"><value>Den Papierkorb leeren? {0} Kontakte werden endgültig gelöscht, samt Verlauf, Notizen, Terminen und Anhängen.</value></data>
+  <data name="Cli.Contact.FirstName" xml:space="preserve"><value>Vorname</value></data>
+  <data name="Cli.Contact.InTheRecycleBinSince" xml:space="preserve"><value>  [im Papierkorb seit </value></data>
+  <data name="Cli.Contact.KindAllowedArePersonAnd" xml:space="preserve"><value>--kind: erlaubt sind person und company.</value></data>
+  <data name="Cli.Contact.LastName" xml:space="preserve"><value>Nachname</value></data>
+  <data name="Cli.Contact.LastResult" xml:space="preserve"><value>Letztes Ergebnis</value></data>
+  <data name="Cli.Contact.MoveContactToTheRecycle" xml:space="preserve"><value>Kontakt {0} ({1}) in den Papierkorb verschieben?</value></data>
+  <data name="Cli.Contact.NoChangeGivenForExample" xml:space="preserve"><value>Keine Änderung angegeben (z. B. --city Freiburg).</value></data>
+  <data name="Cli.Contact.NoContactsFound" xml:space="preserve"><value>Keine Kontakte gefunden.</value></data>
+  <data name="Cli.Contact.PermanentlyDeleteContactWithIts" xml:space="preserve"><value>Kontakt {0} ({1}) endgültig löschen, samt Verlauf, Notizen, Terminen und Anhängen? Das lässt sich nicht rückgängig machen.</value></data>
+  <data name="Cli.Contact.Phone" xml:space="preserve"><value>Telefon</value></data>
+  <data name="Cli.Contact.Reached" xml:space="preserve"><value>Erreicht</value></data>
+  <data name="Cli.Contact.ReferredBy" xml:space="preserve"><value>Empfohlen von</value></data>
+  <data name="Cli.Contact.Salutation" xml:space="preserve"><value>Anrede</value></data>
+  <data name="Cli.Contact.Tags" xml:space="preserve"><value>Schlagworte</value></data>
+  <data name="Cli.Contact.TheRecycleBinIsEmpty" xml:space="preserve"><value>Der Papierkorb ist leer.</value></data>
+  <data name="Cli.Contact.Title" xml:space="preserve"><value>Titel</value></data>
+  <data name="Cli.Contact.ZIP" xml:space="preserve"><value>PLZ</value></data>
+  <data name="Cli.ContactPart.Address" xml:space="preserve"><value>Adresse</value></data>
+  <data name="Cli.ContactPart.Address2" xml:space="preserve"><value>Adresse ({0})</value></data>
+  <data name="Cli.ContactPart.AddressAddedContact" xml:space="preserve"><value>Adresse ({0}) hinzugefügt (Kontakt {1}).</value></data>
+  <data name="Cli.ContactPart.AddressIsNotAnE" xml:space="preserve"><value>--address '{0}' ist keine E-Mail-Adresse.</value></data>
+  <data name="Cli.ContactPart.Contact" xml:space="preserve"><value>{0} {1} (Kontakt {2}).</value></data>
+  <data name="Cli.ContactPart.ContactPerson" xml:space="preserve"><value>Kontaktperson</value></data>
+  <data name="Cli.ContactPart.ContactPerson2" xml:space="preserve"><value>Kontaktperson {0}</value></data>
+  <data name="Cli.ContactPart.ContactPersonAddedContact" xml:space="preserve"><value>Kontaktperson {0} hinzugefügt (Kontakt {1}).</value></data>
+  <data name="Cli.ContactPart.EMailAddedContact" xml:space="preserve"><value>E-Mail {0} ({1}) hinzugefügt (Kontakt {2}).</value></data>
+  <data name="Cli.ContactPart.EmailValue" xml:space="preserve"><value>E-Mail {0}</value></data>
+  <data name="Cli.ContactPart.GiveAtLeastStreetZip" xml:space="preserve"><value>Mindestens --street, --zip, --city oder --country angeben.</value></data>
+  <data name="Cli.ContactPart.GiveIndexIdOrUsage" xml:space="preserve"><value>--index, --id oder --{0} angeben. Aufruf: regard {1}</value></data>
+  <data name="Cli.ContactPart.NoDoesNotExistAvailable" xml:space="preserve"><value>{0} Nr. {1} gibt es nicht (vorhanden: {2}).</value></data>
+  <data name="Cli.ContactPart.NotFound" xml:space="preserve"><value>{0} '{1}' nicht gefunden.</value></data>
+  <data name="Cli.ContactPart.PhoneNumber" xml:space="preserve"><value>Telefonnummer</value></data>
+  <data name="Cli.ContactPart.PhoneNumber2" xml:space="preserve"><value>Telefonnummer {0}</value></data>
+  <data name="Cli.ContactPart.PhoneNumberAddedContact" xml:space="preserve"><value>Telefonnummer {0} ({1}) hinzugefügt (Kontakt {2}).</value></data>
+  <data name="Cli.ContactPart.WithIdNotFound" xml:space="preserve"><value>{0} mit id {1} nicht gefunden.</value></data>
+  <data name="Cli.DataCare.AddressMissing" xml:space="preserve"><value>Adresse fehlt</value></data>
+  <data name="Cli.DataCare.AGroupNeedsAtLeast" xml:space="preserve"><value>Eine Gruppe braucht mindestens zwei Kontakt-Ids. Aufruf: regard {0}</value></data>
+  <data name="Cli.DataCare.AndWithCareHints" xml:space="preserve"><value> und {0} mit Pflegehinweisen.</value></data>
+  <data name="Cli.DataCare.AttachmentFilesAreMissing" xml:space="preserve"><value>, {0} Anhangdateien fehlen</value></data>
+  <data name="Cli.DataCare.CareHint" xml:space="preserve"><value>Pflegehinweis</value></data>
+  <data name="Cli.DataCare.Certainty" xml:space="preserve"><value>Sicher</value></data>
+  <data name="Cli.DataCare.ChosenValueChangeWithTake" xml:space="preserve"><value>  (* = gewählter Wert; ändern mit --take Feld=Kontakt-Id)</value></data>
+  <data name="Cli.DataCare.Contact" xml:space="preserve"><value>Kontakt</value></data>
+  <data name="Cli.DataCare.ContactIdKeep" xml:space="preserve"><value>Kontakt-Id (bleibt)</value></data>
+  <data name="Cli.DataCare.ContactSMergedIntoContact" xml:space="preserve"><value>{0} Kontakt(e) in Kontakt {1} ({2}) zusammengeführt. Die übrigen liegen im Papierkorb (Wiederherstellen: regard contact restore &lt;id&gt;).</value></data>
+  <data name="Cli.DataCare.Count" xml:space="preserve"><value>Anzahl</value></data>
+  <data name="Cli.DataCare.DataOfContactWrittenTo" xml:space="preserve"><value>Daten von Kontakt {0} ({1}) nach {2} ausgegeben ({3} Anhänge</value></data>
+  <data name="Cli.DataCare.DataQuality" xml:space="preserve"><value>Datenqualität</value></data>
+  <data name="Cli.DataCare.DataQualityOf100Contacts" xml:space="preserve"><value>Datenqualität: {0} von 100 – {1} Kontakte, davon {2} mit Datenqualitätsmängeln</value></data>
+  <data name="Cli.DataCare.Detail" xml:space="preserve"><value>Einzelheit</value></data>
+  <data name="Cli.DataCare.EMailInvalid" xml:space="preserve"><value>E-Mail ungültig</value></data>
+  <data name="Cli.DataCare.EMailMissing" xml:space="preserve"><value>E-Mail fehlt</value></data>
+  <data name="Cli.DataCare.FirstNameMissing" xml:space="preserve"><value>Vorname fehlt</value></data>
+  <data name="Cli.DataCare.GoToTheRecycleBin" xml:space="preserve"><value>In den Papierkorb kommen: </value></data>
+  <data name="Cli.DataCare.Group" xml:space="preserve"><value>Gruppe</value></data>
+  <data name="Cli.DataCare.GroupIsNoLongerShown" xml:space="preserve"><value>Gruppe {0} wird nicht mehr als mögliche Dublette angezeigt. Zurücknehmen: regard duplicates unignore {1}</value></data>
+  <data name="Cli.DataCare.GroupIsShownAgain" xml:space="preserve"><value>Gruppe {0} wird wieder angezeigt.</value></data>
+  <data name="Cli.DataCare.GroupsMergeRegardContactMerge" xml:space="preserve"><value>{0} Gruppen. Zusammenführen: regard contact merge &lt;bleibt&gt; &lt;id&gt;... --yes; keine Dubletten: regard duplicates ignore &lt;id&gt; &lt;id&gt;...</value></data>
+  <data name="Cli.DataCare.Hint" xml:space="preserve"><value>Hinweis</value></data>
+  <data name="Cli.DataCare.HintAtContactIsIgnored" xml:space="preserve"><value>Hinweis „{0}“ bei Kontakt {1} ({2}) wird ignoriert. Zurücknehmen: regard check unignore {3} {4}</value></data>
+  <data name="Cli.DataCare.HintAtContactIsShown" xml:space="preserve"><value>Hinweis „{0}“ bei Kontakt {1} wird wieder angezeigt.</value></data>
+  <data name="Cli.DataCare.Ignored" xml:space="preserve"><value> (ignoriert)</value></data>
+  <data name="Cli.DataCare.IgnoredHints" xml:space="preserve"><value> {0} ignorierte Hinweise.</value></data>
+  <data name="Cli.DataCare.KindIsUnknownAllowed" xml:space="preserve"><value>--kind: '{0}' unbekannt. Erlaubt: {1}.</value></data>
+  <data name="Cli.DataCare.KindUnknownAllowed" xml:space="preserve"><value>Art '{0}' unbekannt. Erlaubt: {1}.</value></data>
+  <data name="Cli.DataCare.LimitMustBeANumber" xml:space="preserve"><value>--limit muss eine Zahl ab 0 sein (0 = alle Hinweise anzeigen).</value></data>
+  <data name="Cli.DataCare.MergeContactStays" xml:space="preserve"><value>Zusammenführen: Kontakt {0} ({1}) bleibt.</value></data>
+  <data name="Cli.DataCare.MergeTheseContactsNow" xml:space="preserve"><value>Diese Kontakte jetzt zusammenführen?</value></data>
+  <data name="Cli.DataCare.MoreAllCheckLimit0" xml:space="preserve"><value>… {0} weitere (alle: check --limit 0)</value></data>
+  <data name="Cli.DataCare.NeitherLastNameNorCompany" xml:space="preserve"><value>Weder Nachname noch Firma</value></data>
+  <data name="Cli.DataCare.No" xml:space="preserve"><value>Nr</value></data>
+  <data name="Cli.DataCare.NoHistoryForYears" xml:space="preserve"><value>Seit {0} Jahren kein Verlauf</value></data>
+  <data name="Cli.DataCare.NoPossibleDuplicatesFound" xml:space="preserve"><value>Keine möglichen Dubletten gefunden.</value></data>
+  <data name="Cli.DataCare.NoStatus" xml:space="preserve"><value>Kein Status</value></data>
+  <data name="Cli.DataCare.OverdueOpenAppointment" xml:space="preserve"><value>Überfälliger offener Termin</value></data>
+  <data name="Cli.DataCare.PhoneNumberImplausible" xml:space="preserve"><value>Telefonnummer unplausibel</value></data>
+  <data name="Cli.DataCare.PhoneNumberMissing" xml:space="preserve"><value>Telefonnummer fehlt</value></data>
+  <data name="Cli.DataCare.PhonesEMailsAddressesContact" xml:space="preserve"><value>Telefon, E-Mail, Adressen, Kontaktpersonen, Schlagworte, Verlauf, Notizen, Termine und Anhänge wandern zum bleibenden Kontakt.</value></data>
+  <data name="Cli.DataCare.PreviewNothingWasChangedAdd" xml:space="preserve"><value>Vorschau – nichts wurde geändert. Zum Ausführen --yes angeben.</value></data>
+  <data name="Cli.DataCare.Reason" xml:space="preserve"><value>Grund</value></data>
+  <data name="Cli.DataCare.Score100ShareOfDamaged" xml:space="preserve"><value>Wert = 100 − Anteil beschädigter Kontakte in % (Gewicht je Hinweis: 1 Schönheitsfehler, 2 unvollständig, 3 falsch; ein Kontakt zählt mit Summe÷4, höchstens 1). Pflegehinweise zählen nicht.</value></data>
+  <data name="Cli.DataCare.TakeExpectsFieldContactId" xml:space="preserve"><value>--take erwartet Feld=Kontakt-Id (war: '{0}'). Felder: {1}.</value></data>
+  <data name="Cli.DataCare.TakeFieldIsUnknownFields" xml:space="preserve"><value>--take: Feld '{0}' unbekannt. Felder: {1}.</value></data>
+  <data name="Cli.DataCare.TheContactThatStaysAnd" xml:space="preserve"><value>Es braucht den Kontakt, der bleibt, und mindestens einen weiteren. Aufruf: regard {0}</value></data>
+  <data name="Cli.DataCare.ThisGroupWasNotIgnored" xml:space="preserve"><value>Diese Gruppe war nicht ignoriert.</value></data>
+  <data name="Cli.DataCare.ThisHintWasNotIgnored" xml:space="preserve"><value>Dieser Hinweis war nicht ignoriert.</value></data>
+  <data name="Cli.DataCare.ZIPCodeOrCityMissing" xml:space="preserve"><value>PLZ oder Ort fehlt</value></data>
+  <data name="Cli.Demo.DemoDataCreatedAgainIn" xml:space="preserve"><value>Demo-Daten neu erzeugt in {0}: {1} Kontakte, {2} Verlaufseinträge, {3} Termine.</value></data>
+  <data name="Cli.Demo.DemoResetOnlyWorksIn" xml:space="preserve"><value>demo reset arbeitet nur im Demo-Modus: --demo angeben. Echte Daten werden nie zurückgesetzt.</value></data>
+  <data name="Cli.Demo.TheDemoDataInWill" xml:space="preserve"><value>Die Demo-Daten in {0} werden gelöscht und neu erzeugt.</value></data>
+  <data name="Cli.Describe.Status" xml:space="preserve"><value>Status {0}</value></data>
+  <data name="Cli.Describe.Text" xml:space="preserve"><value>Text „{0}“</value></data>
+  <data name="Cli.Error.Language" xml:space="preserve"><value>--lang: „{0}“ ist keine Sprache. Erlaubt: en, de.</value></data>
+  <data name="Cli.Export.ContactsExportedTo" xml:space="preserve"><value>{0} Kontakte nach {1} exportiert ({2}).</value></data>
+  <data name="Cli.Export.UnknownColumn" xml:space="preserve"><value>--columns: „{0}“ ist unbekannt. Erlaubt: {1}.</value></data>
+  <data name="Cli.GlobalText" xml:space="preserve"><value>Globale Optionen (bei jedem Befehl):
+  --demo            Demo-Daten verwenden (Ordner %LOCALAPPDATA%\Regard\Demo, wird bei Bedarf erzeugt)
+  --data-dir &lt;dir&gt;  Datenordner festlegen (sonst Umgebungsvariable REGARD_DATA_DIR, sonst %LOCALAPPDATA%\Regard);
+                    ein so gewählter Ordner muss Regard-Daten (regard.db) enthalten, außer mit --create
+  --create          Einen neuen, leeren Datenordner anlegen (bei --data-dir oder REGARD_DATA_DIR)
+  --json            Maschinenlesbare Ausgabe (JSON, camelCase)
+  --yes, -y         Bestätigt Löschen und Überschreiben ohne Rückfrage
+  --lang en|de      Sprache der Ausgabe (sonst Umgebungsvariable REGARD_LANG, die Einstellung, die Windows-Sprache)
+Datumsangaben: 31.01.2026, 31.01.26, 2026-01-31, jeweils mit Uhrzeit (31.01.2026 14:30), heute, morgen, jetzt.
+Rückgabewerte: 0 = ok, 1 = Fehler, 2 = falscher Aufruf, 3 = Bestätigung fehlt (Löschen/Überschreiben ohne --yes; nichts wurde geändert),
+               4 = braucht Aufmerksamkeit (nur backup auto status: letzte Sicherung fehlgeschlagen oder zu alt).</value></data>
+  <data name="Cli.History.Date" xml:space="preserve"><value>Datum</value></data>
+  <data name="Cli.History.DeleteHistoryEntry" xml:space="preserve"><value>Verlaufseintrag {0} "{1}" löschen?</value></data>
+  <data name="Cli.History.HistoryEntryChanged" xml:space="preserve"><value>Verlaufseintrag {0} geändert.</value></data>
+  <data name="Cli.History.HistoryEntryCreatedContact" xml:space="preserve"><value>Verlaufseintrag {0} angelegt (Kontakt {1}).</value></data>
+  <data name="Cli.History.HistoryEntryDeleted" xml:space="preserve"><value>Verlaufseintrag {0} gelöscht.</value></data>
+  <data name="Cli.History.NoHistory" xml:space="preserve"><value>Kein Verlauf vorhanden.</value></data>
+  <data name="Cli.Labels.Added" xml:space="preserve"><value>Label „{0}“ zu {1} hinzugefügt (Schlüssel {2}).</value></data>
+  <data name="Cli.Labels.Category" xml:space="preserve"><value>Bereich</value></data>
+  <data name="Cli.Labels.Default" xml:space="preserve"><value>Standard</value></data>
+  <data name="Cli.Labels.Deleted" xml:space="preserve"><value>Label „{0}“ gelöscht.</value></data>
+  <data name="Cli.Labels.DeleteQuestion" xml:space="preserve"><value>Das Label „{0}“ ({1}) löschen?</value></data>
+  <data name="Cli.Labels.Hidden" xml:space="preserve"><value>ausgeblendet</value></data>
+  <data name="Cli.Labels.InUse" xml:space="preserve"><value>Verwendet</value></data>
+  <data name="Cli.Labels.IsDefault" xml:space="preserve"><value>„{0}“ ist jetzt das Standard-Label für {1}.</value></data>
+  <data name="Cli.Labels.Label" xml:space="preserve"><value>Label</value></data>
+  <data name="Cli.Labels.Moved" xml:space="preserve"><value>Das Label „{0}“ steht jetzt an Position {1}.</value></data>
+  <data name="Cli.Labels.NewName" xml:space="preserve"><value>Der neue Name</value></data>
+  <data name="Cli.Labels.Renamed" xml:space="preserve"><value>Das Label „{0}“ heißt jetzt „{1}“.</value></data>
+  <data name="Cli.Labels.State" xml:space="preserve"><value>Zustand</value></data>
+  <data name="Cli.Labels.WasHidden" xml:space="preserve"><value>Das Label „{0}“ wird in den Auswahllisten nicht mehr angeboten.</value></data>
+  <data name="Cli.Labels.WasShown" xml:space="preserve"><value>Das Label „{0}“ wird wieder angeboten.</value></data>
+  <data name="Cli.Mail.Logged" xml:space="preserve"><value>Verlaufseintrag {0} geschrieben.</value></data>
+  <data name="Cli.Mail.NoEmail" xml:space="preserve"><value>Kontakt {0} hat keine E-Mail-Adresse.</value></data>
+  <data name="Cli.Mail.NoMailApp" xml:space="preserve"><value>Für {0} konnte kein Mailprogramm gestartet werden. Lege in Windows ein Standard-Mailprogramm fest oder nutze --print, um den Link auszugeben.</value></data>
+  <data name="Cli.Mail.NoSuchEmail" xml:space="preserve"><value>Kontakt {0} hat keine E-Mail-Adresse Nr. {1} (vorhanden: {2}).</value></data>
+  <data name="Cli.Mail.Opened" xml:space="preserve"><value>E-Mail an {0} im Mailprogramm geöffnet (Kontakt {1}).</value></data>
+  <data name="Cli.No" xml:space="preserve"><value>nein</value></data>
+  <data name="Cli.Note.Changed" xml:space="preserve"><value> (geändert {0})</value></data>
+  <data name="Cli.Note.DeleteNote" xml:space="preserve"><value>Notiz {0} löschen?</value></data>
+  <data name="Cli.Note.NoNotes" xml:space="preserve"><value>Keine Notizen vorhanden.</value></data>
+  <data name="Cli.Note.NoteChanged" xml:space="preserve"><value>Notiz {0} geändert.</value></data>
+  <data name="Cli.Note.NoteCreatedContact" xml:space="preserve"><value>Notiz {0} angelegt (Kontakt {1}).</value></data>
+  <data name="Cli.Note.NoteDeleted" xml:space="preserve"><value>Notiz {0} gelöscht.</value></data>
+  <data name="Cli.Note.NoteId" xml:space="preserve"><value>Notiz-Id</value></data>
+  <data name="Cli.Note.NoteNotFound" xml:space="preserve"><value>Notiz {0} nicht gefunden.</value></data>
+  <data name="Cli.Off" xml:space="preserve"><value>aus</value></data>
+  <data name="Cli.On" xml:space="preserve"><value>an</value></data>
+  <data name="Cli.Parser.LangNeedsValue" xml:space="preserve"><value>--lang braucht eine Sprache (en oder de).</value></data>
+  <data name="Cli.QueryOptions.AllContacts" xml:space="preserve"><value>alle Kontakte</value></data>
+  <data name="Cli.QueryOptions.SortIsUnknownAllowed" xml:space="preserve"><value>--sort: '{0}' unbekannt. Erlaubt: {1}.</value></data>
+  <data name="Cli.QueryOptions.StatusIsNotAStatus" xml:space="preserve"><value>--status: '{0}' ist kein Status. Vorhanden: {1}.</value></data>
+  <data name="Cli.QueryOptions.WhereFieldIsUnknownAllowed" xml:space="preserve"><value>--where: Feld '{0}' unbekannt. Erlaubt: {1}.</value></data>
+  <data name="Cli.QueryOptions.WhereIsNotValidForm" xml:space="preserve"><value>--where '{0}' ist ungültig. Form: feld^=wert (beginnt mit), feld~=wert (enthält), feld==wert (ist), feld? (ist leer).</value></data>
+  <data name="Cli.QueryOptions.WhereValueMissing" xml:space="preserve"><value>--where '{0}': Wert fehlt.</value></data>
+  <data name="Cli.Search.DeleteSavedSearch" xml:space="preserve"><value>Gespeicherte Suche {0} "{1}" löschen?</value></data>
+  <data name="Cli.Search.IdOrName" xml:space="preserve"><value>Id oder Name</value></data>
+  <data name="Cli.Search.NoSavedSearches" xml:space="preserve"><value>Keine gespeicherten Suchen.</value></data>
+  <data name="Cli.Search.SavedSearchDeleted" xml:space="preserve"><value>Gespeicherte Suche {0} gelöscht.</value></data>
+  <data name="Cli.Search.SavedSearchNotFound" xml:space="preserve"><value>Gespeicherte Suche '{0}' nicht gefunden.</value></data>
+  <data name="Cli.Search.Search" xml:space="preserve"><value>Suche "{0}": {1}</value></data>
+  <data name="Cli.Search.SearchSaved" xml:space="preserve"><value>Suche {0} gespeichert: {1} ({2})</value></data>
+  <data name="Cli.Settings.Code" xml:space="preserve"><value>Kürzel</value></data>
+  <data name="Cli.Settings.Holiday" xml:space="preserve"><value>Feiertag</value></data>
+  <data name="Cli.Settings.HolidaysInTheCalendar" xml:space="preserve"><value>Feiertage im Kalender: {0} ({1})</value></data>
+  <data name="Cli.Settings.Language" xml:space="preserve"><value>Spracheinstellung: {0} (wirksam: {1})</value></data>
+  <data name="Cli.Settings.LanguageChanged" xml:space="preserve"><value>Die Spracheinstellung wurde auf {0} geändert. Das Fenster verwendet sie nach einem Neustart, die Befehlszeile ab sofort.</value></data>
+  <data name="Cli.Settings.State" xml:space="preserve"><value>Bundesland</value></data>
+  <data name="Cli.Stats.Attachments" xml:space="preserve"><value>Anhänge:            {0} ({1})</value></data>
+  <data name="Cli.Stats.ContactsRecycleBin" xml:space="preserve"><value>Kontakte:           {0} (Papierkorb: {1})</value></data>
+  <data name="Cli.Stats.DataFolder" xml:space="preserve"><value>Datenordner:        {0}</value></data>
+  <data name="Cli.Stats.Demo" xml:space="preserve"><value>  (Demo)</value></data>
+  <data name="Cli.Stats.HistoryEntriesInTheLast" xml:space="preserve"><value>Verlauf:            {0} Einträge, {1} in den letzten 30 Tagen</value></data>
+  <data name="Cli.Stats.NoStatus" xml:space="preserve"><value>ohne Status</value></data>
+  <data name="Cli.Stats.OpenAppointmentsOverdueTodayNext" xml:space="preserve"><value>Offene Termine:     {0} (überfällig {1}, heute {2}, nächste 7 Tage {3})</value></data>
+  <data name="Cli.Status.Colour" xml:space="preserve"><value>Farbe</value></data>
+  <data name="Cli.Status.DeleteStatus" xml:space="preserve"><value>Status {0} ({1}) löschen?</value></data>
+  <data name="Cli.Status.Name" xml:space="preserve"><value>Bezeichnung</value></data>
+  <data name="Cli.Status.NoChangeGivenForExample" xml:space="preserve"><value>Keine Änderung angegeben (z. B. --label Neu).</value></data>
+  <data name="Cli.Status.Order" xml:space="preserve"><value>Reihenfolge</value></data>
+  <data name="Cli.Status.SortAWholeNumberIs" xml:space="preserve"><value>--sort: ganze Zahl erwartet.</value></data>
+  <data name="Cli.Status.StatusAlreadyExistsChangeStatus" xml:space="preserve"><value>Status {0} gibt es schon (ändern: status edit {1}).</value></data>
+  <data name="Cli.Status.StatusChanged" xml:space="preserve"><value>Status {0} geändert.</value></data>
+  <data name="Cli.Status.StatusCode" xml:space="preserve"><value>Status-Code</value></data>
+  <data name="Cli.Status.StatusCreated" xml:space="preserve"><value>Status {0} angelegt: {1}</value></data>
+  <data name="Cli.Status.StatusDeleted" xml:space="preserve"><value>Status {0} gelöscht.</value></data>
+  <data name="Cli.Status.StatusIsStillUsedBy" xml:space="preserve"><value>Status {0} wird noch von Kontakten benutzt und kann nicht gelöscht werden.</value></data>
+  <data name="Cli.Status.StatusNotFound" xml:space="preserve"><value>Status {0} nicht gefunden.</value></data>
+  <data name="Cli.Summary.activity.add" xml:space="preserve"><value>Termin oder Aufgabe anlegen</value></data>
+  <data name="Cli.Summary.activity.complete" xml:space="preserve"><value>Erledigen: Ergebnistext wird zum Verlaufseintrag (mit denselben Anhängen)</value></data>
+  <data name="Cli.Summary.activity.delete" xml:space="preserve"><value>Termin oder Aufgabe löschen (samt Anhängen)</value></data>
+  <data name="Cli.Summary.activity.edit" xml:space="preserve"><value>Termin oder Aufgabe ändern (--contact ersetzt die Kontaktliste; leerer Wert löscht ein Feld)</value></data>
+  <data name="Cli.Summary.activity.list" xml:space="preserve"><value>Termine und Aufgaben auflisten (offene, eines Kontakts oder eines Zeitraums)</value></data>
+  <data name="Cli.Summary.activity.show" xml:space="preserve"><value>Termin oder Aufgabe mit Kontakten und Anhängen anzeigen</value></data>
+  <data name="Cli.Summary.address.add" xml:space="preserve"><value>Adresse zu einem Kontakt hinzufügen</value></data>
+  <data name="Cli.Summary.address.remove" xml:space="preserve"><value>Adresse entfernen (nach --index oder --id)</value></data>
+  <data name="Cli.Summary.attach.add" xml:space="preserve"><value>Datei an einen Termin oder Verlaufseintrag anhängen (wird kopiert)</value></data>
+  <data name="Cli.Summary.attach.cleanup" xml:space="preserve"><value>Verwaiste Dateien im Anhangordner finden (ohne --yes nur anzeigen) und mit --yes löschen; Einträge ohne Datei werden nur gemeldet</value></data>
+  <data name="Cli.Summary.attach.list" xml:space="preserve"><value>Anhänge eines Termins, Verlaufseintrags oder aller Anhänge eines Kontakts</value></data>
+  <data name="Cli.Summary.attach.open" xml:space="preserve"><value>Anhang mit dem zugeordneten Programm öffnen (--path-only gibt nur den Pfad aus); Programme und Skripte (.exe, .bat, .ps1 …) nur mit --yes</value></data>
+  <data name="Cli.Summary.attach.remove" xml:space="preserve"><value>Anhang entfernen (die Datei wird gelöscht, wenn sie sonst nirgends benutzt wird)</value></data>
+  <data name="Cli.Summary.attach.reveal" xml:space="preserve"><value>Anhang im Explorer anzeigen (Datei markiert, ohne sie zu öffnen; --path-only gibt nur den Pfad aus)</value></data>
+  <data name="Cli.Summary.backup.auto" xml:space="preserve"><value>Automatische Sicherung anzeigen oder einstellen (Standard: an, täglich, die letzten 10 behalten, Ordner Dokumente\Regard Backups)</value></data>
+  <data name="Cli.Summary.backup.auto.run" xml:space="preserve"><value>Automatische Sicherung ausführen, wenn sie fällig ist; mit --force sofort (in den eingestellten Ordner, mit Rotation). Ein fehlgeschlagener Lauf endet mit Exit 1 und wird beim nächsten Aufruf sofort wiederholt</value></data>
+  <data name="Cli.Summary.backup.auto.status" xml:space="preserve"><value>Zustand der automatischen Sicherung für Überwachung und Aufgabenplanung: fällig, braucht Aufmerksamkeit, letztes Ergebnis. Exit 0 = in Ordnung, 4 = braucht Aufmerksamkeit (letzter Versuch fehlgeschlagen oder die letzte Sicherung ist zu alt)</value></data>
+  <data name="Cli.Summary.backup.cleanup" xml:space="preserve"><value>Frühere Datenstände löschen, die eine Wiederherstellung neben dem Datenordner zurückgelassen hat (Ordner *.pre-restore-*, älter als --days, Standard 30)</value></data>
+  <data name="Cli.Summary.backup.create" xml:space="preserve"><value>Datenbank und Anhänge in eine Zip-Datei sichern. --out darf {date}, {time} und {datetime} enthalten oder ein Ordner sein (dann regard-backup-{datetime}.zip); --keep N behält nur die neuesten N Sicherungen mit diesem Namen</value></data>
+  <data name="Cli.Summary.backup.restore" xml:space="preserve"><value>Sicherung wiederherstellen: nur in einen leeren oder neuen Ordner oder in einen Regard-Datenordner; enthält der Datenordner schon Daten, ist --overwrite und --yes nötig. Ein Ordner mit fremden Dateien wird nie angefasst</value></data>
+  <data name="Cli.Summary.calendar" xml:space="preserve"><value>Kalender: Termine eines Zeitraums (Standard: heute bis in 7 Tagen)</value></data>
+  <data name="Cli.Summary.check" xml:space="preserve"><value>Datenqualität prüfen: Wert 0–100 (nur Datenqualität zählt), Hinweise je Art; Pflegehinweise (kein Verlauf seit Jahren, überfällige Termine) stehen getrennt. Ignorierte Hinweise nur mit --include-ignored</value></data>
+  <data name="Cli.Summary.check.ignore" xml:space="preserve"><value>Eine Art von Hinweis bei einem Kontakt ignorieren (zählt nicht mehr für den Wert)</value></data>
+  <data name="Cli.Summary.check.unignore" xml:space="preserve"><value>Das Ignorieren eines Hinweises zurücknehmen</value></data>
+  <data name="Cli.Summary.contact.add" xml:space="preserve"><value>Kontakt anlegen (Nachname oder Firma ist Pflicht)</value></data>
+  <data name="Cli.Summary.contact.delete" xml:space="preserve"><value>Kontakt in den Papierkorb verschieben (wiederherstellbar)</value></data>
+  <data name="Cli.Summary.contact.deleted" xml:space="preserve"><value>Papierkorb anzeigen</value></data>
+  <data name="Cli.Summary.contact.edit" xml:space="preserve"><value>Kontaktfelder ändern (leerer Wert löscht das Feld); schreibt einen Verlaufseintrag "Kontakt geändert"</value></data>
+  <data name="Cli.Summary.contact.export" xml:space="preserve"><value>Alle Daten einer Person (Stammdaten, Notizen, Verlauf, Termine, Anhänge) als Zip oder in einen Ordner ausgeben (Auskunft/Übertragbarkeit)</value></data>
+  <data name="Cli.Summary.contact.list" xml:space="preserve"><value>Kontakte auflisten (filtern und sortieren)</value></data>
+  <data name="Cli.Summary.contact.mail" xml:space="preserve"><value>E-Mail an einen Kontakt schreiben: öffnet das Standard-Mailprogramm (mailto:-Link); --print gibt nur den Link aus, --log legt einen Verlaufseintrag an</value></data>
+  <data name="Cli.Summary.contact.merge" xml:space="preserve"><value>Kontakte zusammenführen: Alles wandert zum ersten Kontakt, die anderen kommen in den Papierkorb. Ohne --yes nur Vorschau (Exit 3)</value></data>
+  <data name="Cli.Summary.contact.purge" xml:space="preserve"><value>Kontakt endgültig löschen (nur aus dem Papierkorb) samt Verlauf, Notizen, Terminen und Anhängen; --all leert den Papierkorb</value></data>
+  <data name="Cli.Summary.contact.restore" xml:space="preserve"><value>Kontakt aus dem Papierkorb wiederherstellen</value></data>
+  <data name="Cli.Summary.contact.search" xml:space="preserve"><value>Schnellsuche über alle Felder (Name, Firma, Ort, PLZ, Telefon, E-Mail, Notizen, Schlagworte)</value></data>
+  <data name="Cli.Summary.contact.show" xml:space="preserve"><value>Einen Kontakt mit allen Feldern anzeigen</value></data>
+  <data name="Cli.Summary.demo.reset" xml:space="preserve"><value>Demo-Daten neu erzeugen (nur mit --demo; echte Daten werden nie angefasst)</value></data>
+  <data name="Cli.Summary.duplicates.ignore" xml:space="preserve"><value>Eine Gruppe von Kontakten als „keine Dubletten“ merken (sie erscheint nicht mehr in der Liste)</value></data>
+  <data name="Cli.Summary.duplicates.list" xml:space="preserve"><value>Mögliche Dubletten auflisten (gleiche Firma und PLZ, E-Mail, Telefonnummer, Name und Ort). Kollegen derselben Firma, Sammeladressen (info@) und Zentralnummern zählen nicht; ignorierte Gruppen nur mit --include-ignored</value></data>
+  <data name="Cli.Summary.duplicates.unignore" xml:space="preserve"><value>Das Ignorieren einer Gruppe zurücknehmen</value></data>
+  <data name="Cli.Summary.email.add" xml:space="preserve"><value>E-Mail-Adresse zu einem Kontakt hinzufügen</value></data>
+  <data name="Cli.Summary.email.remove" xml:space="preserve"><value>E-Mail-Adresse entfernen (nach --index, --id oder --address)</value></data>
+  <data name="Cli.Summary.export.xlsx" xml:space="preserve"><value>Kontaktliste (gefiltert und sortiert wie contact list) als Excel-Datei speichern</value></data>
+  <data name="Cli.Summary.history.add" xml:space="preserve"><value>Verlaufseintrag hinzufügen</value></data>
+  <data name="Cli.Summary.history.delete" xml:space="preserve"><value>Verlaufseintrag löschen (samt Anhängen)</value></data>
+  <data name="Cli.Summary.history.edit" xml:space="preserve"><value>Verlaufseintrag ändern (Eintrags-Id aus history list)</value></data>
+  <data name="Cli.Summary.history.list" xml:space="preserve"><value>Verlauf eines Kontakts, neueste zuerst (nach Art filterbar)</value></data>
+  <data name="Cli.Summary.labels.add" xml:space="preserve"><value>Eigenes Label anlegen</value></data>
+  <data name="Cli.Summary.labels.default" xml:space="preserve"><value>Label wählen, mit dem neue Zeilen beginnen</value></data>
+  <data name="Cli.Summary.labels.delete" xml:space="preserve"><value>Eigenes Label löschen, das niemand verwendet (sonst ausblenden)</value></data>
+  <data name="Cli.Summary.labels.hide" xml:space="preserve"><value>Label in den Auswahllisten ausblenden (Kontakte, die es haben, behalten es)</value></data>
+  <data name="Cli.Summary.labels.list" xml:space="preserve"><value>Labels von Telefonnummern, E-Mail-Adressen und Adressen anzeigen (Standard, ausgeblendet, Anzahl)</value></data>
+  <data name="Cli.Summary.labels.move" xml:space="preserve"><value>Label an eine Position seiner Liste setzen (1 = oben)</value></data>
+  <data name="Cli.Summary.labels.rename" xml:space="preserve"><value>Label umbenennen (auch mitgelieferte; Kontakte behalten es)</value></data>
+  <data name="Cli.Summary.labels.unhide" xml:space="preserve"><value>Ausgeblendetes Label wieder anbieten</value></data>
+  <data name="Cli.Summary.note.add" xml:space="preserve"><value>Notiz hinzufügen</value></data>
+  <data name="Cli.Summary.note.delete" xml:space="preserve"><value>Notiz löschen</value></data>
+  <data name="Cli.Summary.note.edit" xml:space="preserve"><value>Notiz ändern (Notiz-Id aus note list)</value></data>
+  <data name="Cli.Summary.note.list" xml:space="preserve"><value>Notizen eines Kontakts, neueste zuerst</value></data>
+  <data name="Cli.Summary.person.add" xml:space="preserve"><value>Weitere Kontaktperson hinzufügen</value></data>
+  <data name="Cli.Summary.person.remove" xml:space="preserve"><value>Weitere Kontaktperson entfernen (nach --index, --id oder --name)</value></data>
+  <data name="Cli.Summary.phone.add" xml:space="preserve"><value>Telefonnummer zu einem Kontakt hinzufügen</value></data>
+  <data name="Cli.Summary.phone.remove" xml:space="preserve"><value>Telefonnummer entfernen (nach --index, --id oder --number)</value></data>
+  <data name="Cli.Summary.search.saved.delete" xml:space="preserve"><value>Gespeicherte Suche löschen</value></data>
+  <data name="Cli.Summary.search.saved.list" xml:space="preserve"><value>Gespeicherte Suchen anzeigen</value></data>
+  <data name="Cli.Summary.search.saved.run" xml:space="preserve"><value>Gespeicherte Suche ausführen (Id oder Name)</value></data>
+  <data name="Cli.Summary.search.saved.save" xml:space="preserve"><value>Aktuelle Suche unter einem Namen speichern (gleicher Name überschreibt)</value></data>
+  <data name="Cli.Summary.settings.holidays" xml:space="preserve"><value>Bundesland für die Feiertage im Kalender anzeigen oder setzen (Standard BW); --list zeigt alle Bundesländer</value></data>
+  <data name="Cli.Summary.settings.language" xml:space="preserve"><value>Sprache von Regard anzeigen oder setzen (system, en, de); --lang ändert sie nur für einen Aufruf</value></data>
+  <data name="Cli.Summary.stats" xml:space="preserve"><value>Zähler (Kontakte, Verlauf, Termine, Anhänge) und Datenordner anzeigen</value></data>
+  <data name="Cli.Summary.status.add" xml:space="preserve"><value>Status anlegen</value></data>
+  <data name="Cli.Summary.status.delete" xml:space="preserve"><value>Status löschen (nur wenn kein Kontakt ihn benutzt)</value></data>
+  <data name="Cli.Summary.status.edit" xml:space="preserve"><value>Status ändern</value></data>
+  <data name="Cli.Summary.status.list" xml:space="preserve"><value>Kontakt-Status anzeigen (Code, Bezeichnung, Farbe, Anzahl Kontakte)</value></data>
+  <data name="Cli.Summary.tag.add" xml:space="preserve"><value>Schlagwort zu einem Kontakt hinzufügen</value></data>
+  <data name="Cli.Summary.tag.list" xml:space="preserve"><value>Alle Schlagworte mit Anzahl der Kontakte anzeigen</value></data>
+  <data name="Cli.Summary.tag.remove" xml:space="preserve"><value>Schlagwort von einem Kontakt entfernen</value></data>
+  <data name="Cli.Summary.tasks" xml:space="preserve"><value>Aufgabenliste: überfällig, heute, nächste 7 Tage (oder ein Bereich mit --bucket)</value></data>
+  <data name="Cli.Summary.update.apply" xml:space="preserve"><value>Die neuere Version herunterladen und installieren, wenn dieser Befehl endet</value></data>
+  <data name="Cli.Summary.update.check" xml:space="preserve"><value>Auf GitHub nach einer neueren Version von Regard suchen</value></data>
+  <data name="Cli.Summary.update.settings" xml:space="preserve"><value>Update-Einstellungen anzeigen oder ändern (die tägliche Suche beim Start von Regard)</value></data>
+  <data name="Cli.Tag.ContactAlreadyHasTheTag" xml:space="preserve"><value>Kontakt {0} hat das Schlagwort {1} schon.</value></data>
+  <data name="Cli.Tag.ContactDoesNotHaveThe" xml:space="preserve"><value>Kontakt {0} hat das Schlagwort '{1}' nicht.</value></data>
+  <data name="Cli.Tag.NoTags" xml:space="preserve"><value>Keine Schlagworte vorhanden.</value></data>
+  <data name="Cli.Tag.Tag" xml:space="preserve"><value>Schlagwort</value></data>
+  <data name="Cli.Tag.TagAddedContact" xml:space="preserve"><value>Schlagwort {0} hinzugefügt (Kontakt {1}).</value></data>
+  <data name="Cli.Tag.TagRemovedContact" xml:space="preserve"><value>Schlagwort {0} entfernt (Kontakt {1}).</value></data>
+  <data name="Cli.Task.AllOpen" xml:space="preserve"><value>Alle offenen</value></data>
+  <data name="Cli.Task.BucketIsUnknownAllowedOverdue" xml:space="preserve"><value>--bucket: '{0}' unbekannt. Erlaubt: overdue, today, week, later, open.</value></data>
+  <data name="Cli.Task.Calendar" xml:space="preserve"><value>Kalender {0} – {1}:</value></data>
+  <data name="Cli.Task.Later" xml:space="preserve"><value>Später</value></data>
+  <data name="Cli.Task.Next7Days" xml:space="preserve"><value>Nächste 7 Tage</value></data>
+  <data name="Cli.Task.NoAppointmentsInThePeriod" xml:space="preserve"><value>Keine Termine im Zeitraum.</value></data>
+  <data name="Cli.Task.NothingOpen" xml:space="preserve"><value>  Nichts offen.</value></data>
+  <data name="Cli.Task.Overdue" xml:space="preserve"><value>Überfällig</value></data>
+  <data name="Cli.Task.Today" xml:space="preserve"><value>Heute</value></data>
+  <data name="Cli.Task.ToMustBeAfterFrom" xml:space="preserve"><value>--to muss nach --from liegen.</value></data>
+  <data name="Cli.Update.AutoCheck" xml:space="preserve"><value>Beim Start von Regard nach Updates suchen (höchstens einmal am Tag): </value></data>
+  <data name="Cli.Update.AutoCheckValue" xml:space="preserve"><value>--auto-check muss on oder off sein (war: „{0}“).</value></data>
+  <data name="Cli.Update.AutoInstall" xml:space="preserve"><value>Updates ohne Rückfrage installieren, wenn Regard das nächste Mal startet: </value></data>
+  <data name="Cli.Update.AutoInstallValue" xml:space="preserve"><value>--auto-install muss on oder off sein (war: „{0}“).</value></data>
+  <data name="Cli.Update.Critical" xml:space="preserve"><value>Das ist ein kritisches Update und kann nicht übersprungen werden.</value></data>
+  <data name="Cli.Update.CriticalNoSkip" xml:space="preserve"><value>Regard {0} ist ein kritisches Update und kann nicht übersprungen werden.</value></data>
+  <data name="Cli.Update.NothingToSkip" xml:space="preserve"><value>Es gibt kein Update zum Überspringen.</value></data>
+  <data name="Cli.Update.Reminder" xml:space="preserve"><value>Regard fragt vor {0} nicht nach Updates.</value></data>
+  <data name="Cli.Update.Skipped" xml:space="preserve"><value>Regard {0} wird übersprungen. Eine neuere Version wird wieder angeboten.</value></data>
+  <data name="Cli.Update.SkippedNote" xml:space="preserve"><value>Du hast diese Version übersprungen, deshalb fragt Regard nicht von selbst danach.</value></data>
+  <data name="Cli.Update.SkippedVersion" xml:space="preserve"><value>Übersprungene Version: {0}</value></data>
+  <data name="Cli.Update.Available" xml:space="preserve"><value>Regard {0} ist verfügbar (installiert: {1}).</value></data>
+  <data name="Cli.Update.CheckFailed" xml:space="preserve"><value>Die Suche nach Updates ist fehlgeschlagen: </value></data>
+  <data name="Cli.Update.DownloadFrom" xml:space="preserve"><value>Lade die neueste Version herunter von</value></data>
+  <data name="Cli.Update.Downloading" xml:space="preserve"><value>Lade {0} herunter: {1} %</value></data>
+  <data name="Cli.Update.Failed" xml:space="preserve"><value>Das Update ist fehlgeschlagen: </value></data>
+  <data name="Cli.Update.InstallWith" xml:space="preserve"><value>Installieren mit: regard update apply</value></data>
+  <data name="Cli.Update.LastCheck" xml:space="preserve"><value>Letzte Suche: </value></data>
+  <data name="Cli.Update.Never" xml:space="preserve"><value>noch nie</value></data>
+  <data name="Cli.Update.NotInstalled" xml:space="preserve"><value>Diese Kopie von Regard wurde nicht mit dem Installationsprogramm installiert und kann sich deshalb nicht selbst aktualisieren.</value></data>
+  <data name="Cli.Update.Running" xml:space="preserve"><value>Regard läuft. Schließe es zuerst und wiederhole den Befehl, oder wiederhole ihn mit --yes, um trotzdem zu aktualisieren.</value></data>
+  <data name="Cli.Update.UpToDate" xml:space="preserve"><value>Regard {0} ist auf dem neuesten Stand.</value></data>
+  <data name="Cli.Update.WillInstall" xml:space="preserve"><value>Regard {0} wird installiert, wenn dieser Befehl endet.</value></data>
+  <data name="Cli.Verb.Removed" xml:space="preserve"><value>entfernt</value></data>
+  <data name="Cli.Yes" xml:space="preserve"><value>ja</value></data>
+  <data name="Cli.YesAnswers" xml:space="preserve"><value>j;ja</value></data>
+  <data name="Contact.Error.Empty" xml:space="preserve"><value>Bitte fülle mindestens ein Feld aus.</value></data>
+  <data name="Contact.Error.Kind" xml:space="preserve"><value>Die Kontaktart „{0}“ ist ungültig (erlaubt: person, company).</value></data>
+  <data name="Contact.Error.Status" xml:space="preserve"><value>Den Status „{0}“ gibt es nicht.</value></data>
+  <data name="Contact.Kind.company" xml:space="preserve"><value>Firma</value></data>
+  <data name="Contact.Kind.person" xml:space="preserve"><value>Person</value></data>
+  <data name="Contact.NoName" xml:space="preserve"><value>(ohne Namen)</value></data>
+  <data name="Data.Error.ForeignDb" xml:space="preserve"><value>Die Datei {0} im Ordner {1}{2} ist keine Regard-Datenbank. Es wird nichts verändert.</value></data>
+  <data name="Data.Error.IsFile" xml:space="preserve"><value>Der Datenordner{0} {1} ist eine Datei.</value></data>
+  <data name="Data.Error.Missing" xml:space="preserve"><value>Den Datenordner{0} {1} gibt es nicht.</value></data>
+  <data name="Data.Error.NoRegardData" xml:space="preserve"><value>Im Ordner {0}{1} liegen keine Regard-Daten.</value></data>
+  <data name="Data.Error.Origin" xml:space="preserve"><value> (aus der Umgebungsvariable {0})</value></data>
+  <data name="Database.Error.MigrationRolledBack" xml:space="preserve"><value>Die Datenbank-Aktualisierung hätte Verweise zwischen Kontakten, Verlauf und Terminen zerstört und wurde zurückgenommen. Es wurde nichts verändert.</value></data>
+  <data name="DateInput.Formats" xml:space="preserve"><value>31.01.2026, 31.01.26, 2026-01-31, jeweils mit Uhrzeit (31.01.2026 14:30, 2026-01-31T14:30), heute, morgen, jetzt</value></data>
+  <data name="DateInput.Words.DayAfter" xml:space="preserve"><value>übermorgen|uebermorgen</value></data>
+  <data name="DateInput.Words.Now" xml:space="preserve"><value>jetzt</value></data>
+  <data name="DateInput.Words.Today" xml:space="preserve"><value>heute</value></data>
+  <data name="DateInput.Words.Tomorrow" xml:space="preserve"><value>morgen</value></data>
+  <data name="Demo.Calc.Header" xml:space="preserve"><value>Position;Menge</value></data>
+  <data name="Demo.Calc.Rows" xml:space="preserve"><value>Starterpaket;Standardpaket;Premiumpaket;Servicepaket</value></data>
+  <data name="Demo.Calc.Sheet" xml:space="preserve"><value>Demo</value></data>
+  <data name="Demo.Country" xml:space="preserve"><value>Deutschland</value></data>
+  <data name="Demo.Departments" xml:space="preserve"><value>Einkauf;Produktion;Technik;Instandhaltung;Vertrieb;Qualität;Geschäftsleitung</value></data>
+  <data name="Demo.Error.NoMarker" xml:space="preserve"><value>Der Datenordner {0} hat zwar die Demo-Kennzeichnung in der Datenbank, aber keine Datei {1}. Zurücksetzen wird abgelehnt; lösche den Ordner bei Bedarf von Hand.</value></data>
+  <data name="Demo.Error.NotFlagged" xml:space="preserve"><value>Der Datenordner {0} enthält Kontakte, ist aber nicht als Demo-Datenbestand gekennzeichnet. Der Demo-Modus startet dort nicht, damit keine echten Daten verändert werden. Starte ohne --demo oder verwende für die Demo einen leeren Ordner.</value></data>
+  <data name="Demo.Error.RealFolder" xml:space="preserve"><value>Der Demo-Modus arbeitet nie im echten Datenordner ({0}). Starte ohne --demo oder gib einen anderen Datenordner an.</value></data>
+  <data name="Demo.File.Calculation" xml:space="preserve"><value>Kalkulation {0}.xlsx</value></data>
+  <data name="Demo.File.CalculationTitle" xml:space="preserve"><value>Kalkulation {0} Demo</value></data>
+  <data name="Demo.File.Offer" xml:space="preserve"><value>Angebot {0}.pdf</value></data>
+  <data name="Demo.File.OfferTitle" xml:space="preserve"><value>Angebot {0} Demo</value></data>
+  <data name="Demo.JobTitles" xml:space="preserve"><value>Geschäftsführer/Geschäftsführerin;Einkaufsleiter/Einkaufsleiterin;Produktionsleiter/Produktionsleiterin;Instandhaltungsleiter/Instandhaltungsleiterin;Technischer Leiter/Technische Leiterin;Werksleiter/Werksleiterin;Werkstattleiter/Werkstattleiterin;Vertriebsleiter/Vertriebsleiterin;Konstrukteur/Konstrukteurin;Qualitätsmanager/Qualitätsmanagerin;Einkauf;Vertrieb</value></data>
+  <data name="Demo.NoteTexts" xml:space="preserve"><value>Bevorzugt Rückruf vormittags.;Anlage steht in Halle 2, Ansprechpartner Werkstatt.;Interesse an einer Automationszelle, Budget 2027.;Einkauf läuft über die Zentrale.;Wünscht Rechnungen nur per E-Mail.;Hat zwei Maschinen im Einsatz, Wartung jährlich.;Messekontakt, Visitenkarte liegt vor.;Zahlungsziel 30 Tage vereinbart.</value></data>
+  <data name="Demo.PersonNote" xml:space="preserve"><value>Vertretung bei Abwesenheit</value></data>
+  <data name="Demo.PlanNotes" xml:space="preserve"><value>Unterlagen vorab bereitlegen.|Ansprechpartner vorher kurz informieren.|Ergebnis anschließend im Verlauf festhalten.</value></data>
+  <data name="Demo.QuotePrefix" xml:space="preserve"><value>AN-</value></data>
+  <data name="Demo.Salutation.Female" xml:space="preserve"><value>Frau</value></data>
+  <data name="Demo.Salutation.Male" xml:space="preserve"><value>Herr</value></data>
+  <data name="Salutation.Mr" xml:space="preserve"><value>Herr</value></data>
+  <data name="Salutation.Ms" xml:space="preserve"><value>Frau</value></data>
+  <data name="Salutation.Mx" xml:space="preserve"><value>Divers</value></data>
+  <data name="Country.Germany" xml:space="preserve"><value>Deutschland</value></data>
+  <data name="Demo.Search.KeyAccount" xml:space="preserve"><value>Key-Account-Kunden</value></data>
+  <data name="Demo.Search.Prospects" xml:space="preserve"><value>Interessenten</value></data>
+  <data name="Demo.Search.Zip" xml:space="preserve"><value>PLZ 777xx</value></data>
+  <data name="Demo.Tags.Interest" xml:space="preserve"><value>Wartungsvertrag;Ersatzteile;Messe-Interesse;Newsletter;Automation;Schulung;Finanzierung</value></data>
+  <data name="Demo.Tags.Primary" xml:space="preserve"><value>Key-Account;Wiederverkäufer;Webshop-Kunde;Messekontakt;Empfehlung;Großkunde;Kleinbetrieb;Gebrauchtgeräte</value></data>
+  <data name="Demo.Topic.call.appointment.Details" xml:space="preserve"><value>Termin für nächste Woche vereinbart.|Terminvorschlag bestätigt, Einladung folgt per E-Mail.|Kunde ist bis Monatsende im Urlaub, Termin danach.</value></data>
+  <data name="Demo.Topic.call.appointment.Subjects" xml:space="preserve"><value>Terminabstimmung Vor-Ort-Besuch|Terminabstimmung Abnahme</value></data>
+  <data name="Demo.Topic.call.complaint.Details" xml:space="preserve"><value>Beschädigte Verpackung gemeldet, Ersatzlieferung veranlasst.|Teil entspricht nicht der Bestellung, Austausch vereinbart.</value></data>
+  <data name="Demo.Topic.call.complaint.Subjects" xml:space="preserve"><value>Reklamation Lieferung|Rückruf Reklamation</value></data>
+  <data name="Demo.Topic.call.delivery.Details" xml:space="preserve"><value>Ersatzteil ab Lager lieferbar, Versand morgen.|Lieferzeit ca. 12 Wochen besprochen.|Teil wird beim Hersteller bestellt, Lieferzeit drei Wochen.</value></data>
+  <data name="Demo.Topic.call.delivery.Subjects" xml:space="preserve"><value>Anfrage Ersatzteile|Rückfrage Lieferzeit</value></data>
+  <data name="Demo.Topic.call.fault.Details" xml:space="preserve"><value>Fehlerbild am Telefon eingegrenzt, Techniker kommt am Folgetag.|Steuerung neu gestartet, Anlage läuft wieder.|Verdacht auf Defekt an einem Lager, Serviceeinsatz geplant.</value></data>
+  <data name="Demo.Topic.call.fault.Subjects" xml:space="preserve"><value>Störungsmeldung|Rückruf Störung</value></data>
+  <data name="Demo.Topic.call.followup.Details" xml:space="preserve"><value>Interesse an Wartungsvertrag, Unterlagen werden angefordert.|Kein Bedarf in diesem Jahr, Wiedervorlage im Frühjahr.|Kunde meldet sich nach der Inventur.</value></data>
+  <data name="Demo.Topic.call.followup.Subjects" xml:space="preserve"><value>Nachfassen Wartungsvertrag|Nachfassen Messekontakt</value></data>
+  <data name="Demo.Topic.call.payment.Details" xml:space="preserve"><value>Rechnung liegt in der Buchhaltung, Zahlung diese Woche.|Zahlungsziel auf 30 Tage abgestimmt.</value></data>
+  <data name="Demo.Topic.call.payment.Subjects" xml:space="preserve"><value>Rückfrage Rechnung|Zahlungseingang geklärt</value></data>
+  <data name="Demo.Topic.call.quote.Details" xml:space="preserve"><value>Angebot telefonisch besprochen, Entscheidung bis Quartalsende.|Kunde wünscht Variante mit erweitertem Service.|Preis akzeptiert, Auftragsbestätigung folgt.|Angebot liegt noch bei der Geschäftsleitung.</value></data>
+  <data name="Demo.Topic.call.quote.Subjects" xml:space="preserve"><value>Rückruf zum Angebot {n}|Nachfassen Angebot {n}</value></data>
+  <data name="Demo.Topic.email.appointment.Details" xml:space="preserve"><value>Termin schriftlich bestätigt.|Teilnehmerliste und Anfahrt gesendet.</value></data>
+  <data name="Demo.Topic.email.appointment.Subjects" xml:space="preserve"><value>Terminbestätigung Vor-Ort-Besuch</value></data>
+  <data name="Demo.Topic.email.calculation.Details" xml:space="preserve"><value>Kalkulation der Geräteliste angehängt.|Kostenaufstellung für Wartung und Ersatzteile übermittelt.</value></data>
+  <data name="Demo.Topic.email.calculation.Subjects" xml:space="preserve"><value>Kalkulation {n} gesendet</value></data>
+  <data name="Demo.Topic.email.delivery.Details" xml:space="preserve"><value>Versand für Dienstag angekündigt.|Lieferung verzögert sich um eine Woche.</value></data>
+  <data name="Demo.Topic.email.delivery.Subjects" xml:space="preserve"><value>Lieferavis Ersatzteile|Lieferzeit bestätigt</value></data>
+  <data name="Demo.Topic.email.order.Details" xml:space="preserve"><value>Auftrag bestätigt, Liefertermin genannt.|Auftragsbestätigung mit Lieferzeit 12 Wochen gesendet.</value></data>
+  <data name="Demo.Topic.email.order.Subjects" xml:space="preserve"><value>Auftragsbestätigung {n}</value></data>
+  <data name="Demo.Topic.email.payment.Details" xml:space="preserve"><value>Rechnung als PDF per E-Mail versendet.|Freundliche Erinnerung an offene Rechnung gesendet.</value></data>
+  <data name="Demo.Topic.email.payment.Subjects" xml:space="preserve"><value>Rechnung zur Lieferung|Zahlungserinnerung</value></data>
+  <data name="Demo.Topic.email.quote.Details" xml:space="preserve"><value>Angebot mit Datenblatt als PDF gesendet.|Angebot mit einer Automations-Variante angehängt.|Angebot überarbeitet und erneut gesendet.</value></data>
+  <data name="Demo.Topic.email.quote.Subjects" xml:space="preserve"><value>Angebot {n} versendet</value></data>
+  <data name="Demo.Topic.email.technical.Details" xml:space="preserve"><value>Technische Rückfrage zu einer Komponente geklärt.|Datenblatt zur Automationszelle angefordert und gesendet.</value></data>
+  <data name="Demo.Topic.email.technical.Subjects" xml:space="preserve"><value>Rückfrage zur Konfiguration|Datenblatt gesendet</value></data>
+  <data name="Demo.Topic.letter.complaint.Details" xml:space="preserve"><value>Schriftliche Stellungnahme zur Reklamation versendet.</value></data>
+  <data name="Demo.Topic.letter.complaint.Subjects" xml:space="preserve"><value>Antwort auf Reklamation</value></data>
+  <data name="Demo.Topic.letter.contract.Details" xml:space="preserve"><value>Vertrag in zweifacher Ausfertigung versendet.</value></data>
+  <data name="Demo.Topic.letter.contract.Subjects" xml:space="preserve"><value>Wartungsvertrag zur Unterschrift</value></data>
+  <data name="Demo.Topic.letter.quote.Details" xml:space="preserve"><value>Angebotsmappe per Post versendet.</value></data>
+  <data name="Demo.Topic.letter.quote.Subjects" xml:space="preserve"><value>Angebot {n} per Post</value></data>
+  <data name="Demo.Topic.letter.reminder.Details" xml:space="preserve"><value>Schriftliche Erinnerung an offene Rechnung gesendet.</value></data>
+  <data name="Demo.Topic.letter.reminder.Subjects" xml:space="preserve"><value>Zahlungserinnerung freundlich</value></data>
+  <data name="Demo.Topic.meeting.acceptance.Details" xml:space="preserve"><value>Abnahme ohne Beanstandung, Protokoll unterschrieben.|Kleine Restpunkte notiert, Nacharbeit in zwei Wochen.</value></data>
+  <data name="Demo.Topic.meeting.acceptance.Subjects" xml:space="preserve"><value>Abnahme</value></data>
+  <data name="Demo.Topic.meeting.calculation.Details" xml:space="preserve"><value>Wirtschaftlichkeit der Automationszelle gemeinsam durchgerechnet.</value></data>
+  <data name="Demo.Topic.meeting.calculation.Subjects" xml:space="preserve"><value>Kalkulation besprechen {n}</value></data>
+  <data name="Demo.Topic.meeting.fair.Details" xml:space="preserve"><value>Messekontakt, Interesse an einer Automationszelle.|Messegespräch am Stand, Unterlagen werden nachgesendet.</value></data>
+  <data name="Demo.Topic.meeting.fair.Subjects" xml:space="preserve"><value>Besuch auf der Messe</value></data>
+  <data name="Demo.Topic.meeting.quote.Details" xml:space="preserve"><value>Angebot Punkt für Punkt durchgesprochen.|Konfiguration angepasst, überarbeitetes Angebot folgt.</value></data>
+  <data name="Demo.Topic.meeting.quote.Subjects" xml:space="preserve"><value>Angebotsbesprechung {n}</value></data>
+  <data name="Demo.Topic.meeting.service.Details" xml:space="preserve"><value>Lager getauscht, Anlage läuft wieder.|Steuerungsfehler behoben, Testlauf erfolgreich.</value></data>
+  <data name="Demo.Topic.meeting.service.Subjects" xml:space="preserve"><value>Serviceeinsatz Störung</value></data>
+  <data name="Demo.Topic.meeting.training.Details" xml:space="preserve"><value>Drei Mitarbeiter geschult, Unterlagen übergeben.|Grundschulung Steuerung durchgeführt.</value></data>
+  <data name="Demo.Topic.meeting.training.Subjects" xml:space="preserve"><value>Schulung Bedienpersonal</value></data>
+  <data name="Demo.Topic.meeting.visit.Details" xml:space="preserve"><value>Anlagenpark besichtigt, Bedarf an einer zweiten Maschine.|Gespräch mit Einkauf und Produktionsleitung geführt.|Budget für nächstes Jahr eingeplant.</value></data>
+  <data name="Demo.Topic.meeting.visit.Subjects" xml:space="preserve"><value>Vor-Ort-Termin {c}|Beratungsgespräch Automationszelle|Jahresgespräch</value></data>
+  <data name="Demo.Topic.note.note.Details" xml:space="preserve"><value>Bevorzugt Rückruf vormittags.|Ansprechpartner für Technik ist die Werkstattleitung.|Einkauf läuft über die Zentrale.|Wünscht Rechnungen nur per E-Mail.</value></data>
+  <data name="Demo.Topic.note.note.Subjects" xml:space="preserve"><value>Hinweis|Interne Notiz|Gesprächsnotiz</value></data>
+  <data name="Demo.Topic.other.masterdata.Details" xml:space="preserve"><value>Neue Anschrift laut Kunde übernommen.|Neuer Ansprechpartner im Einkauf eingetragen.|Durchwahl aktualisiert.</value></data>
+  <data name="Demo.Topic.other.masterdata.Subjects" xml:space="preserve"><value>Adresse aktualisiert|Ansprechpartner gewechselt|Telefonnummer geändert</value></data>
+  <data name="Demo.Topic.task.documents.Details" xml:space="preserve"><value>Unterlagen per Post gesendet.|Datenblätter per E-Mail übermittelt.</value></data>
+  <data name="Demo.Topic.task.documents.Subjects" xml:space="preserve"><value>Unterlagen senden|Datenblätter zusammenstellen</value></data>
+  <data name="Demo.Topic.task.maintenance.Details" xml:space="preserve"><value>Wartungsplan aktualisiert und abgelegt.</value></data>
+  <data name="Demo.Topic.task.maintenance.Subjects" xml:space="preserve"><value>Wartungsplan aktualisieren</value></data>
+  <data name="Demo.Topic.task.quote.Details" xml:space="preserve"><value>Angebot erstellt und zur Prüfung vorgelegt.|Angebot kalkuliert, Versand folgt.</value></data>
+  <data name="Demo.Topic.task.quote.Subjects" xml:space="preserve"><value>Angebot {n} erstellen</value></data>
+  <data name="Demo.Topic.task.spareparts.Details" xml:space="preserve"><value>Ersatzteilliste geprüft, drei Positionen ergänzt.</value></data>
+  <data name="Demo.Topic.task.spareparts.Subjects" xml:space="preserve"><value>Ersatzteilliste prüfen</value></data>
+  <data name="Duplicates.Error.Contact" xml:space="preserve"><value>Kontakt {0} nicht gefunden.</value></data>
+  <data name="Duplicates.Error.Group" xml:space="preserve"><value>Eine Gruppe braucht mindestens zwei Kontakte.</value></data>
+  <data name="Duplicates.Rule.companyZip" xml:space="preserve"><value>Gleiche Firma und PLZ</value></data>
+  <data name="Duplicates.Rule.email" xml:space="preserve"><value>Gleiche E-Mail-Adresse</value></data>
+  <data name="Duplicates.Rule.nameCity" xml:space="preserve"><value>Gleicher Name und Ort</value></data>
+  <data name="Duplicates.Rule.phone" xml:space="preserve"><value>Gleiche Telefonnummer</value></data>
+  <data name="Email.Kind.business" xml:space="preserve"><value>Geschäft</value></data>
+  <data name="Email.Kind.private" xml:space="preserve"><value>Privat</value></data>
+  <data name="Err.AccessDenied" xml:space="preserve"><value>Auf diesen Ort darf nicht geschrieben werden{0}.</value></data>
+  <data name="Err.AccessDeniedLong" xml:space="preserve"><value>Auf diesen Ort darf nicht geschrieben werden{0}. Bitte wähle einen anderen Ordner oder prüfe die Berechtigung.</value></data>
+  <data name="Err.Cancelled" xml:space="preserve"><value>Abgebrochen.</value></data>
+  <data name="Err.DatabaseCorrupt" xml:space="preserve"><value>Die Datenbank ist beschädigt oder keine Regard-Datenbank.</value></data>
+  <data name="Err.DatabaseLocked" xml:space="preserve"><value>Die Datenbank ist gerade von einem anderen Programm gesperrt. Bitte versuche es später noch einmal.</value></data>
+  <data name="Err.DatabaseOther" xml:space="preserve"><value>Datenbankfehler: {0}</value></data>
+  <data name="Err.DirectoryNotEmpty" xml:space="preserve"><value>Der Ordner ist nicht leer{0}.</value></data>
+  <data name="Err.DirectoryNotFound" xml:space="preserve"><value>Der Ordner wurde nicht gefunden{0}. Ist das Laufwerk oder die Netzwerkfreigabe verbunden?</value></data>
+  <data name="Err.DiskFull" xml:space="preserve"><value>Der Datenträger ist voll{0}. Bitte schaffe Platz oder wähle ein anderes Ziel.</value></data>
+  <data name="Err.DiskFullPlain" xml:space="preserve"><value>Der Datenträger ist voll{0}.</value></data>
+  <data name="Err.DiskFullShort" xml:space="preserve"><value>Der Datenträger ist voll.</value></data>
+  <data name="Err.DriveNotReady" xml:space="preserve"><value>Das Laufwerk ist nicht bereit{0}. Ist der Datenträger angeschlossen?</value></data>
+  <data name="Err.FileInUse" xml:space="preserve"><value>Die Datei wird gerade von einem anderen Programm benutzt{0}.</value></data>
+  <data name="Err.FileInUseLong" xml:space="preserve"><value>Die Datei wird gerade von einem anderen Programm benutzt{0}. Bitte schließe es und versuche es noch einmal.</value></data>
+  <data name="Err.FileNotFound" xml:space="preserve"><value>Die Datei wurde nicht gefunden{0}.</value></data>
+  <data name="Err.IoOther" xml:space="preserve"><value>Ein Datei- oder Laufwerksfehler ist aufgetreten{0} (Fehlercode {1}).</value></data>
+  <data name="Err.NameExists" xml:space="preserve"><value>Dort gibt es schon eine Datei oder einen Ordner mit diesem Namen{0}, die den Zielordner blockiert.</value></data>
+  <data name="Err.NetworkUnreachable" xml:space="preserve"><value>Das Netzwerkziel ist nicht erreichbar{0}. Ist die Freigabe verbunden?</value></data>
+  <data name="Err.PathInvalid" xml:space="preserve"><value>Der Pfad ist ungültig{0}.</value></data>
+  <data name="Err.PathTooLong" xml:space="preserve"><value>Der Pfad ist zu lang{0}. Bitte wähle einen kürzeren Ordnernamen oder einen Ordner näher am Laufwerksanfang.</value></data>
+  <data name="Err.Unexpected" xml:space="preserve"><value>Unerwarteter Fehler: {0}</value></data>
+  <data name="Err.WriteProtected" xml:space="preserve"><value>Der Datenträger ist schreibgeschützt{0}.</value></data>
+  <data name="Export.Column.City" xml:space="preserve"><value>Ort</value></data>
+  <data name="Export.Column.Company" xml:space="preserve"><value>Firma</value></data>
+  <data name="Export.Column.Email" xml:space="preserve"><value>E-Mail</value></data>
+  <data name="Export.Column.EmailLabel" xml:space="preserve"><value>E-Mail-Label</value></data>
+  <data name="Export.Column.LastReached" xml:space="preserve"><value>Zuletzt erreicht</value></data>
+  <data name="Export.Column.Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Export.Column.Phone" xml:space="preserve"><value>Telefon</value></data>
+  <data name="Export.Column.PhoneLabel" xml:space="preserve"><value>Telefon-Label</value></data>
+  <data name="Export.Column.Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Export.Column.Zip" xml:space="preserve"><value>PLZ</value></data>
+  <data name="Export.Error.InsideDataFolder" xml:space="preserve"><value>Das Ziel liegt im Datenordner ({0}). Bitte wähle einen Ordner außerhalb.</value></data>
+  <data name="Export.Error.NotEmpty" xml:space="preserve"><value>Der Zielordner ist nicht leer.</value></data>
+  <data name="Export.Error.NotFound" xml:space="preserve"><value>Kontakt {0} gibt es nicht.</value></data>
+  <data name="Export.Sheet" xml:space="preserve"><value>Kontakte</value></data>
+  <data name="Format.Date" xml:space="preserve"><value>dd.MM.yyyy</value></data>
+  <data name="Format.DateTime" xml:space="preserve"><value>dd.MM.yyyy HH:mm</value></data>
+  <data name="Format.DayShort" xml:space="preserve"><value>ddd dd.MM.</value></data>
+  <data name="History.ContactChanged" xml:space="preserve"><value>Kontakt geändert</value></data>
+  <data name="History.ContactsMerged" xml:space="preserve"><value>Kontakte zusammengeführt</value></data>
+  <data name="History.EmailWritten" xml:space="preserve"><value>E-Mail geschrieben</value></data>
+  <data name="History.Type.call" xml:space="preserve"><value>Anruf</value></data>
+  <data name="History.Type.email" xml:space="preserve"><value>E-Mail</value></data>
+  <data name="History.Type.letter" xml:space="preserve"><value>Brief</value></data>
+  <data name="History.Type.meeting" xml:space="preserve"><value>Besprechung</value></data>
+  <data name="History.Type.note" xml:space="preserve"><value>Notiz</value></data>
+  <data name="History.Type.other" xml:space="preserve"><value>Sonstiges</value></data>
+  <data name="History.Type.task" xml:space="preserve"><value>Aufgabe</value></data>
+  <data name="History.Type.visit" xml:space="preserve"><value>Besuch</value></data>
+  <data name="Holiday.AllSaints" xml:space="preserve"><value>Allerheiligen</value></data>
+  <data name="Holiday.Ascension" xml:space="preserve"><value>Christi Himmelfahrt</value></data>
+  <data name="Holiday.Assumption" xml:space="preserve"><value>Mariä Himmelfahrt</value></data>
+  <data name="Holiday.ChildrensDay" xml:space="preserve"><value>Weltkindertag</value></data>
+  <data name="Holiday.Christmas1" xml:space="preserve"><value>1. Weihnachtstag</value></data>
+  <data name="Holiday.Christmas2" xml:space="preserve"><value>2. Weihnachtstag</value></data>
+  <data name="Holiday.CorpusChristi" xml:space="preserve"><value>Fronleichnam</value></data>
+  <data name="Holiday.EasterMonday" xml:space="preserve"><value>Ostermontag</value></data>
+  <data name="Holiday.EasterSunday" xml:space="preserve"><value>Ostersonntag</value></data>
+  <data name="Holiday.Epiphany" xml:space="preserve"><value>Heilige Drei Könige</value></data>
+  <data name="Holiday.GoodFriday" xml:space="preserve"><value>Karfreitag</value></data>
+  <data name="Holiday.LabourDay" xml:space="preserve"><value>Tag der Arbeit</value></data>
+  <data name="Holiday.NewYear" xml:space="preserve"><value>Neujahr</value></data>
+  <data name="Holiday.Reformation" xml:space="preserve"><value>Reformationstag</value></data>
+  <data name="Holiday.Region.BB" xml:space="preserve"><value>Brandenburg</value></data>
+  <data name="Holiday.Region.BE" xml:space="preserve"><value>Berlin</value></data>
+  <data name="Holiday.Region.BW" xml:space="preserve"><value>Baden-Württemberg</value></data>
+  <data name="Holiday.Region.BY" xml:space="preserve"><value>Bayern</value></data>
+  <data name="Holiday.Region.HB" xml:space="preserve"><value>Bremen</value></data>
+  <data name="Holiday.Region.HE" xml:space="preserve"><value>Hessen</value></data>
+  <data name="Holiday.Region.HH" xml:space="preserve"><value>Hamburg</value></data>
+  <data name="Holiday.Region.MV" xml:space="preserve"><value>Mecklenburg-Vorpommern</value></data>
+  <data name="Holiday.Region.NI" xml:space="preserve"><value>Niedersachsen</value></data>
+  <data name="Holiday.Region.NW" xml:space="preserve"><value>Nordrhein-Westfalen</value></data>
+  <data name="Holiday.Region.RP" xml:space="preserve"><value>Rheinland-Pfalz</value></data>
+  <data name="Holiday.Region.SH" xml:space="preserve"><value>Schleswig-Holstein</value></data>
+  <data name="Holiday.Region.SL" xml:space="preserve"><value>Saarland</value></data>
+  <data name="Holiday.Region.SN" xml:space="preserve"><value>Sachsen</value></data>
+  <data name="Holiday.Region.ST" xml:space="preserve"><value>Sachsen-Anhalt</value></data>
+  <data name="Holiday.Region.TH" xml:space="preserve"><value>Thüringen</value></data>
+  <data name="Holiday.Repentance" xml:space="preserve"><value>Buß- und Bettag</value></data>
+  <data name="Holiday.UnityDay" xml:space="preserve"><value>Tag der Deutschen Einheit</value></data>
+  <data name="Holiday.WhitMonday" xml:space="preserve"><value>Pfingstmontag</value></data>
+  <data name="Holiday.WhitSunday" xml:space="preserve"><value>Pfingstsonntag</value></data>
+  <data name="Holiday.WomensDay" xml:space="preserve"><value>Internationaler Frauentag</value></data>
+  <data name="Holidays.Error.Region" xml:space="preserve"><value>Unbekanntes Bundesland „{0}“. Erlaubt: {1}.</value></data>
+  <data name="Label.Category.address" xml:space="preserve"><value>Adresse</value></data>
+  <data name="Label.Category.email" xml:space="preserve"><value>E-Mail</value></data>
+  <data name="Label.Category.phone" xml:space="preserve"><value>Telefon</value></data>
+  <data name="Label.Error.BuiltinDelete" xml:space="preserve"><value>Das mitgelieferte Label „{0}“ lässt sich nicht löschen. Blende es stattdessen aus.</value></data>
+  <data name="Label.Error.Category" xml:space="preserve"><value>„{0}“ ist keine Label-Liste (erlaubt: phone, email, address).</value></data>
+  <data name="Label.Error.DefaultHidden" xml:space="preserve"><value>„{0}“ ist ausgeblendet. Blende es zuerst wieder ein, um es zum Standard zu machen.</value></data>
+  <data name="Label.Error.DeleteDefault" xml:space="preserve"><value>„{0}“ ist der Standard und lässt sich nicht löschen. Wähle zuerst einen anderen Standard.</value></data>
+  <data name="Label.Error.Empty" xml:space="preserve"><value>Bitte gib einen Namen für das Label ein.</value></data>
+  <data name="Label.Error.Exists" xml:space="preserve"><value>In dieser Liste gibt es schon ein Label „{0}“.</value></data>
+  <data name="Label.Error.HideDefault" xml:space="preserve"><value>„{0}“ ist der Standard und lässt sich nicht ausblenden. Wähle zuerst einen anderen Standard.</value></data>
+  <data name="Label.Error.InUse" xml:space="preserve"><value>„{0}“ wird {1}-mal verwendet und lässt sich nicht löschen. Blende es stattdessen aus.</value></data>
+  <data name="Label.Error.NotFound" xml:space="preserve"><value>Das Label „{0}“ gibt es nicht.</value></data>
+  <data name="Label.Error.TooLong" xml:space="preserve"><value>Ein Label darf höchstens {0} Zeichen haben.</value></data>
+  <data name="Language.Error.Value" xml:space="preserve"><value>„{0}“ ist keine Sprache. Erlaubt: system, en, de.</value></data>
+  <data name="Language.Name" xml:space="preserve"><value>Deutsch</value></data>
+  <data name="Mail.Error.BadAddress" xml:space="preserve"><value>„{0}“ ist keine gültige E-Mail-Adresse.</value></data>
+  <data name="Mail.Error.NoAddress" xml:space="preserve"><value>Die E-Mail-Adresse fehlt.</value></data>
+  <data name="Merge.Error.Deleted" xml:space="preserve"><value>Kontakt {0} liegt im Papierkorb und kann nicht zusammengeführt werden.</value></data>
+  <data name="Merge.Error.Duplicate" xml:space="preserve"><value>Ein Kontakt ist mehrfach in der Liste.</value></data>
+  <data name="Merge.Error.Empty" xml:space="preserve"><value>Bitte gib mindestens einen weiteren Kontakt zum Zusammenführen an.</value></data>
+  <data name="Merge.Error.Field" xml:space="preserve"><value>Das Feld „{0}“ gibt es nicht (erlaubt: {1}).</value></data>
+  <data name="Merge.Error.KeepInMerge" xml:space="preserve"><value>Der Kontakt, der bleibt, kann nicht mit sich selbst zusammengeführt werden.</value></data>
+  <data name="Merge.Error.NotFound" xml:space="preserve"><value>Kontakt {0} gibt es nicht.</value></data>
+  <data name="Merge.Error.Source" xml:space="preserve"><value>Der Kontakt {0} gehört nicht zu dieser Zusammenführung.</value></data>
+  <data name="Merge.Field.Company" xml:space="preserve"><value>Firma</value></data>
+  <data name="Merge.Field.Department" xml:space="preserve"><value>Abteilung</value></data>
+  <data name="Merge.Field.FirstName" xml:space="preserve"><value>Vorname</value></data>
+  <data name="Merge.Field.JobTitle" xml:space="preserve"><value>Position</value></data>
+  <data name="Merge.Field.Kind" xml:space="preserve"><value>Art</value></data>
+  <data name="Merge.Field.LastName" xml:space="preserve"><value>Nachname</value></data>
+  <data name="Merge.Field.LastResult" xml:space="preserve"><value>Letztes Ergebnis</value></data>
+  <data name="Merge.Field.ReferredBy" xml:space="preserve"><value>Empfohlen von</value></data>
+  <data name="Merge.Field.Salutation" xml:space="preserve"><value>Anrede</value></data>
+  <data name="Merge.Field.Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Merge.Field.Title" xml:space="preserve"><value>Titel</value></data>
+  <data name="Phone.Kind.business" xml:space="preserve"><value>Geschäft</value></data>
+  <data name="Phone.Kind.central" xml:space="preserve"><value>Zentrale</value></data>
+  <data name="Phone.Kind.fax" xml:space="preserve"><value>Fax</value></data>
+  <data name="Phone.Kind.mobile" xml:space="preserve"><value>Mobil</value></data>
+  <data name="Phone.Kind.private" xml:space="preserve"><value>Privat</value></data>
+  <data name="Priority.high" xml:space="preserve"><value>Hoch</value></data>
+  <data name="Priority.low" xml:space="preserve"><value>Niedrig</value></data>
+  <data name="Priority.normal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Quality.Detail.AddressWithout" xml:space="preserve"><value>Adresse ohne {0}</value></data>
+  <data name="Quality.Detail.BadEmail" xml:space="preserve"><value>E-Mail-Adresse „{0}“ ist ungültig</value></data>
+  <data name="Quality.Detail.BadPhone" xml:space="preserve"><value>Telefonnummer „{0}“ ist nicht plausibel</value></data>
+  <data name="Quality.Detail.City" xml:space="preserve"><value>Ort</value></data>
+  <data name="Quality.Detail.LastHistory" xml:space="preserve"><value>Letzter Verlaufseintrag: {0:MM.yyyy}</value></data>
+  <data name="Quality.Detail.NoAddress" xml:space="preserve"><value>Keine Adresse</value></data>
+  <data name="Quality.Detail.NoEmail" xml:space="preserve"><value>Keine E-Mail-Adresse</value></data>
+  <data name="Quality.Detail.NoFirstName" xml:space="preserve"><value>Vorname fehlt</value></data>
+  <data name="Quality.Detail.NoHistory" xml:space="preserve"><value>Kein Verlaufseintrag, angelegt {0:MM.yyyy}</value></data>
+  <data name="Quality.Detail.NoNameNoCompany" xml:space="preserve"><value>Weder Nachname noch Firma angegeben</value></data>
+  <data name="Quality.Detail.NoPhone" xml:space="preserve"><value>Keine Telefonnummer</value></data>
+  <data name="Quality.Detail.NoStatus" xml:space="preserve"><value>Kein Status gesetzt</value></data>
+  <data name="Quality.Detail.NoSubject" xml:space="preserve"><value>(ohne Betreff)</value></data>
+  <data name="Quality.Detail.Overdue" xml:space="preserve"><value>{0} vom {1:dd.MM.yyyy}</value></data>
+  <data name="Quality.Detail.Zip" xml:space="preserve"><value>PLZ</value></data>
+  <data name="Quality.Detail.ZipAndCity" xml:space="preserve"><value>PLZ und Ort</value></data>
+  <data name="Quality.Error.Contact" xml:space="preserve"><value>Kontakt {0} nicht gefunden.</value></data>
+  <data name="Status.customer" xml:space="preserve"><value>Kunde</value></data>
+  <data name="Status.Error.Code" xml:space="preserve"><value>Bitte gib einen Status-Code an.</value></data>
+  <data name="Status.Error.CodeFormat" xml:space="preserve"><value>Der Code darf nur aus Buchstaben und Ziffern bestehen (höchstens 8 Zeichen).</value></data>
+  <data name="Status.Error.Color" xml:space="preserve"><value>Die Farbe muss im Format #RRGGBB angegeben werden (zum Beispiel #2E7D32).</value></data>
+  <data name="Status.Error.Label" xml:space="preserve"><value>Bitte gib eine Bezeichnung an.</value></data>
+  <data name="Status.other" xml:space="preserve"><value>Sonstige</value></data>
+  <data name="Status.partner" xml:space="preserve"><value>Partner</value></data>
+  <data name="Status.prospect" xml:space="preserve"><value>Interessent</value></data>
+  <data name="Status.supplier" xml:space="preserve"><value>Lieferant</value></data>
+</root>

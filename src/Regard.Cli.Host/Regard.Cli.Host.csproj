@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Console companion of Regard.exe. The user types "regard"; Regard.com is a copy of this project's apphost (a console program).
+    A terminal looks for .com before .exe and waits for a console program, so redirection to a file and pipes
+    (regard tasks | findstr) behave normally. Regard.exe (the window program) runs the same commands in its own process when the
+    first word is a command. The assembly is not called "Regard": that name is the app (Regard.dll). Regard.App copies Regard.com
+    and the three Regard.Console.* files next to itself (build and publish); there is no other exe from this project in the output.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Regard.Cli.Host</RootNamespace>
+    <AssemblyName>Regard.Console</AssemblyName>
+    <ApplicationIcon>..\Regard.App\Assets\regard.ico</ApplicationIcon>
+    <!-- Self-contained like the app: it runs from the app's folder (which holds the app's own runtime). -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <UseRidGraph>true</UseRidGraph>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Regard.Cli\Regard.Cli.csproj" />
+  </ItemGroup>
+
+  <Target Name="CopyRegardCom" AfterTargets="Build" Condition="Exists('$(OutDir)Regard.Console.exe')">
+    <Copy SourceFiles="$(OutDir)Regard.Console.exe" DestinationFiles="$(OutDir)Regard.com" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

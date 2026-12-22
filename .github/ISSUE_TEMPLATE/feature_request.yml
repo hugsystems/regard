@@ -1,0 +1,25 @@
+name: Feature request
+description: An idea that would make Regard better for you
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Regard is a deliberately small contact manager for one person on Windows, with every function also on the command line. Ideas that fit that are most welcome. Larger ones (cloud sync, several users, mail integration) are out of scope for now; ask first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the situation, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Regard to do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do today instead?

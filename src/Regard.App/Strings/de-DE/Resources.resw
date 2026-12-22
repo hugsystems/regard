@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <!-- Main window and navigation -->
+  <data name="Editor.NeedOneField" xml:space="preserve"><value>Bitte fülle mindestens ein Feld aus.</value></data>
+  <data name="Editor.NewLabelItem" xml:space="preserve"><value>Neues Label …</value></data>
+  <data name="Editor.NewLabelUnavailable" xml:space="preserve"><value>Neue Labels lassen sich hier nicht anlegen.</value></data>
+  <data name="Editor_LabelCombo.AutomationProperties.Name" xml:space="preserve"><value>Label</value></data>
+  <data name="Labels.Added" xml:space="preserve"><value>Label „{0}“ angelegt.</value></data>
+  <data name="Labels.DefaultSet" xml:space="preserve"><value>„{0}“ ist jetzt der Standard für {1}.</value></data>
+  <data name="Labels.DeleteBlocked" xml:space="preserve"><value>Das Label wird noch verwendet und lässt sich nicht löschen. Blende es stattdessen aus.</value></data>
+  <data name="Labels.DeleteBuiltin" xml:space="preserve"><value>Mitgelieferte Labels lassen sich nicht löschen. Blende das Label stattdessen aus.</value></data>
+  <data name="Labels.DeleteConfirmNo" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Labels.DeleteConfirmText" xml:space="preserve"><value>Das Label „{0}“ wird gelöscht. Das lässt sich nicht rückgängig machen.</value></data>
+  <data name="Labels.DeleteConfirmTitle" xml:space="preserve"><value>Label löschen?</value></data>
+  <data name="Labels.DeleteConfirmYes" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Labels.Deleted" xml:space="preserve"><value>Label „{0}“ gelöscht.</value></data>
+  <data name="Labels.DeleteDefault" xml:space="preserve"><value>Der Standard lässt sich nicht löschen. Wähle zuerst einen anderen Standard.</value></data>
+  <data name="Labels.DeleteTip" xml:space="preserve"><value>Label löschen</value></data>
+  <data name="Labels.Hidden" xml:space="preserve"><value>ausgeblendet</value></data>
+  <data name="Labels.HiddenTip" xml:space="preserve"><value>Ausgeblendet: wird bei neuen Einträgen nicht mehr angeboten. Einträge, die es schon verwenden, behalten es.</value></data>
+  <data name="Labels.HideTip" xml:space="preserve"><value>Ausblenden: dieses Label bei neuen Einträgen nicht mehr anbieten</value></data>
+  <data name="Labels.ShowTip" xml:space="preserve"><value>Einblenden: dieses Label wieder anbieten</value></data>
+  <data name="Labels.HideDefault" xml:space="preserve"><value>Das Standard-Label kann nicht ausgeblendet werden. Wähle zuerst ein anderes Standard-Label.</value></data>
+  <data name="Labels_DefaultHeader.Text" xml:space="preserve"><value>Standard</value></data>
+  <data name="Labels_NameHeader.Text" xml:space="preserve"><value>Label</value></data>
+  <data name="Labels.Hide" xml:space="preserve"><value>Ausblenden</value></data>
+  <data name="Labels.Renamed" xml:space="preserve"><value>Label „{0}“ gespeichert.</value></data>
+  <data name="Labels.Show" xml:space="preserve"><value>Einblenden</value></data>
+  <data name="Labels.Unused" xml:space="preserve"><value>nicht verwendet</value></data>
+  <data name="Labels.Used" xml:space="preserve"><value>{0}× verwendet</value></data>
+  <data name="Labels.WasHidden" xml:space="preserve"><value>Label „{0}“ wird nicht mehr angeboten.</value></data>
+  <data name="Labels.WasShown" xml:space="preserve"><value>Label „{0}“ wird wieder angeboten.</value></data>
+  <data name="Labels_Add.Content" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="Labels_Default.AutomationProperties.Name" xml:space="preserve"><value>Als Standard für neue Einträge verwenden</value></data>
+  <data name="Labels_Default.ToolTipService.ToolTip" xml:space="preserve"><value>Neue Einträge beginnen mit diesem Label</value></data>
+  <data name="Labels_Delete.Content" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Labels_Header.Text" xml:space="preserve"><value>Labels</value></data>
+  <data name="Labels_Hint.Text" xml:space="preserve"><value>Labels sagen, was eine Telefonnummer, E-Mail-Adresse oder Adresse ist (geschäftlich, mobil, …). Wähle das Label, mit dem neue Einträge beginnen, benenne Labels um, ordne sie neu, blende sie aus oder lege eigene an.</value></data>
+  <data name="Labels_MoveDown.AutomationProperties.Name" xml:space="preserve"><value>Label nach unten schieben</value></data>
+  <data name="Labels_MoveDown.ToolTipService.ToolTip" xml:space="preserve"><value>Nach unten</value></data>
+  <data name="Labels_MoveUp.AutomationProperties.Name" xml:space="preserve"><value>Label nach oben schieben</value></data>
+  <data name="Labels_MoveUp.ToolTipService.ToolTip" xml:space="preserve"><value>Nach oben</value></data>
+  <data name="Labels_Name.AutomationProperties.Name" xml:space="preserve"><value>Name des Labels</value></data>
+  <data name="Labels_NewHeader.Text" xml:space="preserve"><value>Neues Label</value></data>
+  <data name="Labels_NewName.PlaceholderText" xml:space="preserve"><value>Name des neuen Labels</value></data>
+  <data name="Main_DemoBadge.Text" xml:space="preserve"><value>Demo</value></data>
+  <data name="Main.TitleDemo" xml:space="preserve"><value>Regard (Demo)</value></data>
+  <data name="Nav_Contacts.Content" xml:space="preserve"><value>Kontakte</value></data>
+  <data name="Nav_Calendar.Content" xml:space="preserve"><value>Kalender</value></data>
+  <data name="Nav_Tasks.Content" xml:space="preserve"><value>Termine und Aufgaben</value></data>
+  <data name="Nav_Quality.Content" xml:space="preserve"><value>Datenpflege</value></data>
+  <data name="Nav.Settings" xml:space="preserve"><value>Einstellungen</value></data>
+
+  <!-- Info bars above every page (first start; automatic backup problem). Nothing asks for a backup: it runs by itself. -->
+  <data name="NewLabel_Cancel.Content" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="NewLabel_Create.Content" xml:space="preserve"><value>Anlegen</value></data>
+  <data name="NewLabel_Name.Header" xml:space="preserve"><value>Name</value></data>
+  <data name="NewLabel_Title.Text" xml:space="preserve"><value>Neues Label</value></data>
+  <data name="Notice.FirstStart" xml:space="preserve"><value>Deine Daten liegen auf diesem PC. Regard sichert sie jeden Tag automatisch.</value></data>
+  <data name="Notice.FirstStartFolderTip" xml:space="preserve"><value>Datenordner öffnen: {0}</value></data>
+  <data name="Notice_OpenFolder.Content" xml:space="preserve"><value>Datenordner</value></data>
+  <data name="Notice_OpenBackups.Content" xml:space="preserve"><value>Sicherungen</value></data>
+  <data name="Notice_OpenBackups.ToolTipService.ToolTip" xml:space="preserve"><value>Sicherungen ansehen und zurückholen</value></data>
+  <data name="Notice_FirstStartClose.AutomationProperties.Name" xml:space="preserve"><value>Hinweis schließen</value></data>
+  <data name="Notice.BackupFailed" xml:space="preserve"><value>Automatische Sicherung fehlgeschlagen: {0}</value></data>
+  <data name="Notice.BackupOld" xml:space="preserve"><value>Die letzte automatische Sicherung ist {0} Tage alt. Prüfe unter Einstellungen, ob das Ziel erreichbar ist.</value></data>
+  <data name="Notice_OpenSettings.Content" xml:space="preserve"><value>Einstellungen</value></data>
+
+  <!-- Contacts page -->
+  <data name="Contacts_SearchBox.PlaceholderText" xml:space="preserve"><value>Kontakte durchsuchen (Strg+F)</value></data>
+  <data name="Contacts_AddFilterText.Text" xml:space="preserve"><value>Filter hinzufügen</value></data>
+  <data name="Contacts_SavedSearchesText.Text" xml:space="preserve"><value>Gespeicherte Suchen</value></data>
+  <data name="Contacts_SavedNone.Text" xml:space="preserve"><value>Keine gespeicherten Suchen</value></data>
+  <data name="Contacts_ExportText.Text" xml:space="preserve"><value>Exportieren</value></data>
+  <data name="Contacts_NewText.Text" xml:space="preserve"><value>Neuer Kontakt</value></data>
+  <data name="Contacts_NoSelection.Text" xml:space="preserve"><value>Kontakt in der Liste auswählen</value></data>
+  <data name="Contacts_TabOverview.Text" xml:space="preserve"><value>Übersicht</value></data>
+  <data name="Contacts_TabHistory.Text" xml:space="preserve"><value>Verlauf</value></data>
+  <data name="Contacts_TabAppointments.Text" xml:space="preserve"><value>Termine</value></data>
+  <data name="Contacts_TabNotes.Text" xml:space="preserve"><value>Notizen</value></data>
+  <data name="Contacts_TabFiles.Text" xml:space="preserve"><value>Dateien</value></data>
+  <data name="Contacts.HistoryPlaceholder" xml:space="preserve"><value>Der Verlauf mit Anrufen, Besprechungen und Notizen wird hier angezeigt.</value></data>
+  <data name="Contacts.AppointmentsPlaceholder" xml:space="preserve"><value>Die Termine dieses Kontakts werden hier angezeigt.</value></data>
+  <data name="Contacts.FilesPlaceholder" xml:space="preserve"><value>Dateien zu diesem Kontakt werden hier angezeigt.</value></data>
+  <data name="Contacts_TrashText.Text" xml:space="preserve"><value>Papierkorb</value></data>
+  <data name="Contacts_ClearFilters.Content" xml:space="preserve"><value>Filter zurücksetzen</value></data>
+  <data name="Contacts_Edit.Content" xml:space="preserve"><value>Bearbeiten</value></data>
+  <data name="Contacts_Delete.Content" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Contacts_MenuDelete.Text" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Contacts_More.AutomationProperties.Name" xml:space="preserve"><value>Weitere Aktionen</value></data>
+  <data name="Contacts_More.ToolTipService.ToolTip" xml:space="preserve"><value>Weitere Aktionen (Löschen)</value></data>
+  <data name="Contacts.AllChip" xml:space="preserve"><value>Alle ({0})</value></data>
+  <data name="Contacts_Restore.Content" xml:space="preserve"><value>Wiederherstellen</value></data>
+  <data name="Contacts_UndoButton.Content" xml:space="preserve"><value>Rückgängig</value></data>
+  <data name="Contacts_OpenExport.Content" xml:space="preserve"><value>Öffnen</value></data>
+  <data name="Contacts_SavedHeader.Text" xml:space="preserve"><value>Gespeicherte Suchen</value></data>
+  <data name="Contacts_SaveCurrentHeader.Text" xml:space="preserve"><value>Aktuelle Suche speichern</value></data>
+  <data name="Contacts_SaveSearchName.PlaceholderText" xml:space="preserve"><value>Name der Suche</value></data>
+  <data name="Contacts_SaveSearchButton.Content" xml:space="preserve"><value>Speichern</value></data>
+  <data name="Contacts_SavedDelete.ToolTipService.ToolTip" xml:space="preserve"><value>Suche löschen</value></data>
+  <data name="Contacts_SavedDelete.AutomationProperties.Name" xml:space="preserve"><value>Suche löschen</value></data>
+  <data name="Contacts_RemoveCondition.ToolTipService.ToolTip" xml:space="preserve"><value>Filter entfernen</value></data>
+  <data name="Contacts_RemoveCondition.AutomationProperties.Name" xml:space="preserve"><value>Filter entfernen</value></data>
+  <!-- Empty states, quick actions, accessibility names -->
+  <data name="Contacts.EmptyNone" xml:space="preserve"><value>Noch keine Kontakte – leg den ersten an.</value></data>
+  <data name="Contacts_EmptyNew.Content" xml:space="preserve"><value>Neuer Kontakt</value></data>
+  <data name="Contacts_EmptyDemo.Content" xml:space="preserve"><value>Demo ansehen</value></data>
+  <data name="Contacts.DemoTitle" xml:space="preserve"><value>Demo ansehen</value></data>
+  <data name="Contacts.DemoText" xml:space="preserve"><value>Mit dem Startparameter --demo zeigt Regard erfundene Beispieldaten in einem eigenen Ordner. Deine echten Kontakte bleiben dabei unberührt.
+
+So startest du die Demo: Regard.exe --demo (zum Beispiel in einer Verknüpfung oder über Win+R). Mit --demo-reset werden die Beispieldaten neu erzeugt.</value></data>
+  <data name="Contacts.DemoClose" xml:space="preserve"><value>Schließen</value></data>
+  <data name="Contacts.EmptyNoMatches" xml:space="preserve"><value>Keine Treffer für „{0}“.</value></data>
+  <data name="Contacts.EmptyNoMatchesFilters" xml:space="preserve"><value>Keine Treffer für die gewählten Filter.</value></data>
+  <data name="Contacts.EmptyTrash" xml:space="preserve"><value>Der Papierkorb ist leer.</value></data>
+  <data name="Contacts_EmptyClear.Content" xml:space="preserve"><value>Filter zurücksetzen</value></data>
+  <data name="Contacts_QuickCall.Content" xml:space="preserve"><value>Anruf notieren</value></data>
+  <data name="Contacts_QuickCall.ToolTipService.ToolTip" xml:space="preserve"><value>Anruf notieren (Strg+Umschalt+A)</value></data>
+  <data name="Contacts_QuickAppointment.Content" xml:space="preserve"><value>Termin planen</value></data>
+  <data name="Contacts_QuickAppointment.ToolTipService.ToolTip" xml:space="preserve"><value>Termin planen (Strg+Umschalt+T)</value></data>
+  <data name="Contacts_QuickNote.Content" xml:space="preserve"><value>Notiz</value></data>
+  <data name="Contacts_QuickNote.ToolTipService.ToolTip" xml:space="preserve"><value>Notiz zu diesem Kontakt schreiben</value></data>
+  <data name="Contacts_QuickMail.ToolTipService.ToolTip" xml:space="preserve"><value>E-Mail schreiben (Strg+Umschalt+M)</value></data>
+  <data name="Contacts_QuickMail.AutomationProperties.Name" xml:space="preserve"><value>E-Mail schreiben</value></data>
+  <data name="Contacts_QuickMailText.Text" xml:space="preserve"><value>E-Mail</value></data>
+  <data name="Contacts_MenuMail.Text" xml:space="preserve"><value>E-Mail schreiben</value></data>
+  <data name="Mail_Write.ToolTipService.ToolTip" xml:space="preserve"><value>E-Mail schreiben</value></data>
+  <data name="Mail_Write.AutomationProperties.Name" xml:space="preserve"><value>E-Mail schreiben</value></data>
+  <data name="Mail.NoMailApp" xml:space="preserve"><value>Auf diesem PC ist kein E-Mail-Programm eingerichtet. Lege in Windows (Einstellungen › Apps › Standard-Apps) ein Standard-Programm für E-Mail fest.</value></data>
+  <data name="Mail.NoAddress" xml:space="preserve"><value>Dieser Kontakt hat keine E-Mail-Adresse.</value></data>
+  <data name="Keys.Ctrl" xml:space="preserve"><value>Strg</value></data>
+  <data name="Keys.Shift" xml:space="preserve"><value>Umschalt</value></data>
+  <data name="Contacts_PersonExport.Content" xml:space="preserve"><value>Daten dieser Person exportieren</value></data>
+  <data name="Contacts_PersonExport.ToolTipService.ToolTip" xml:space="preserve"><value>Alle gespeicherten Daten dieser Person samt Dateien als ZIP exportieren (Auskunft nach Art. 15 DSGVO)</value></data>
+  <data name="Contacts_DetailClose.AutomationProperties.Name" xml:space="preserve"><value>Details schließen</value></data>
+  <data name="Contacts_DetailClose.ToolTipService.ToolTip" xml:space="preserve"><value>Details schließen</value></data>
+  <data name="Contacts.Col.LastReachedTip" xml:space="preserve"><value>Wann dieser Kontakt zuletzt erreicht wurde: letzter Anruf, letzte Besprechung, letzter Brief oder letzte E-Mail im Verlauf.</value></data>
+  <data name="Contacts.Col.StatusTip" xml:space="preserve"><value>Status des Kontakts.</value></data>
+  <data name="Contacts.Row.Company" xml:space="preserve"><value>Firma {0}</value></data>
+  <data name="Contacts.Row.Person" xml:space="preserve"><value>Name {0}</value></data>
+  <data name="Contacts.Row.City" xml:space="preserve"><value>Ort {0}</value></data>
+  <data name="Contacts.Row.Status" xml:space="preserve"><value>Status {0}</value></data>
+  <data name="Contacts.Row.NoStatus" xml:space="preserve"><value>ohne Status</value></data>
+  <data name="Contacts.SortAsc" xml:space="preserve"><value>aufsteigend sortiert</value></data>
+  <data name="Contacts.SortDesc" xml:space="preserve"><value>absteigend sortiert</value></data>
+  <data name="Contacts.SortHint" xml:space="preserve"><value>Klicken zum Sortieren</value></data>
+  <data name="Quick.CallTitle" xml:space="preserve"><value>Anruf notieren: {0}</value></data>
+  <data name="Quick.CallDefaultSubject" xml:space="preserve"><value>Anruf</value></data>
+  <data name="Quick.CallTime" xml:space="preserve"><value>Zeitpunkt: {0}</value></data>
+  <data name="Quick.CallDone" xml:space="preserve"><value>Anruf bei „{0}“ notiert.</value></data>
+  <data name="Quick.NoteHint" xml:space="preserve"><value>Schreib die Notiz in das Feld „Neue Notiz“.</value></data>
+  <data name="QuickCall.PrimaryButtonText" xml:space="preserve"><value>Speichern</value></data>
+  <data name="QuickCall.CloseButtonText" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="QuickCall_Result.Header" xml:space="preserve"><value>Ergebnis des Anrufs</value></data>
+  <data name="QuickCall_Result.PlaceholderText" xml:space="preserve"><value>z. B. Rückruf vereinbart, Angebot besprochen</value></data>
+  <data name="Person.ExportDone" xml:space="preserve"><value>Die Daten von „{0}“ wurden exportiert: {1}</value></data>
+  <data name="Person.ExportFailed" xml:space="preserve"><value>Der Export der Personendaten ist fehlgeschlagen: {0}</value></data>
+  <data name="Person.ExportFileName" xml:space="preserve"><value>Daten {0}</value></data>
+  <data name="Person.ExportFileType" xml:space="preserve"><value>ZIP-Archiv</value></data>
+  <data name="Contacts.CountDeleted" xml:space="preserve"><value>{0} gelöschte Kontakte</value></data>
+  <data name="Contacts.Deleted" xml:space="preserve"><value>„{0}“ wurde in den Papierkorb verschoben.</value></data>
+
+  <!-- Contacts page: filter flyout -->
+  <data name="Filter_Field.Header" xml:space="preserve"><value>Feld</value></data>
+  <data name="Filter_Operator.Header" xml:space="preserve"><value>Bedingung</value></data>
+  <data name="Filter_Value.Header" xml:space="preserve"><value>Wert</value></data>
+  <data name="Filter_Apply.Content" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="Filter.Field.Plz" xml:space="preserve"><value>PLZ</value></data>
+  <data name="Filter.Field.Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Filter.Field.Firma" xml:space="preserve"><value>Firma</value></data>
+  <data name="Filter.Field.Ort" xml:space="preserve"><value>Ort</value></data>
+  <data name="Filter.Field.Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Filter.Field.Telefon" xml:space="preserve"><value>Telefon</value></data>
+  <data name="Filter.Field.Email" xml:space="preserve"><value>E-Mail</value></data>
+  <data name="Filter.Field.Schlagwort" xml:space="preserve"><value>Schlagwort</value></data>
+  <data name="Filter.Op.BeginsWith" xml:space="preserve"><value>beginnt mit</value></data>
+  <data name="Filter.Op.Contains" xml:space="preserve"><value>enthält</value></data>
+  <data name="Filter.Op.Equals" xml:space="preserve"><value>ist</value></data>
+  <data name="Filter.Op.IsEmpty" xml:space="preserve"><value>ist leer</value></data>
+
+  <!-- Contacts page: export -->
+  <data name="Export_Dialog.Title" xml:space="preserve"><value>Kontaktliste nach Excel exportieren</value></data>
+  <data name="Export_Dialog.PrimaryButtonText" xml:space="preserve"><value>Exportieren…</value></data>
+  <data name="Export_Dialog.CloseButtonText" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Export_ColumnsHeader.Text" xml:space="preserve"><value>Spalten</value></data>
+  <data name="Export_NoColumn.Text" xml:space="preserve"><value>Mindestens eine Spalte auswählen.</value></data>
+  <data name="Export.NoColumn" xml:space="preserve"><value>Mindestens eine Spalte auswählen.</value></data>
+  <data name="Export.Info" xml:space="preserve"><value>Exportiert wird die aktuelle Liste ({0} Kontakte) mit Filtern und Sortierung wie angezeigt.</value></data>
+  <data name="Export.FileName" xml:space="preserve"><value>Kontakte {0}</value></data>
+  <data name="Export.FileType" xml:space="preserve"><value>Excel-Arbeitsmappe</value></data>
+  <data name="Export.Done" xml:space="preserve"><value>{0} Kontakte exportiert: {1}</value></data>
+  <data name="Export.Failed" xml:space="preserve"><value>Der Export ist fehlgeschlagen: {0}</value></data>
+
+  <!-- Notes tab -->
+  <data name="Notes_New.PlaceholderText" xml:space="preserve"><value>Neue Notiz</value></data>
+  <data name="Notes_Add.Content" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="Notes_Empty.Text" xml:space="preserve"><value>Noch keine Notizen zu diesem Kontakt.</value></data>
+  <data name="Notes_Edit.ToolTipService.ToolTip" xml:space="preserve"><value>Notiz bearbeiten</value></data>
+  <data name="Notes_Edit.AutomationProperties.Name" xml:space="preserve"><value>Notiz bearbeiten</value></data>
+  <data name="Notes_Delete.ToolTipService.ToolTip" xml:space="preserve"><value>Notiz löschen</value></data>
+  <data name="Notes_Delete.AutomationProperties.Name" xml:space="preserve"><value>Notiz löschen</value></data>
+  <data name="Notes_Cancel.Content" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Notes_Save.Content" xml:space="preserve"><value>Speichern</value></data>
+  <data name="Notes.Edited" xml:space="preserve"><value>bearbeitet</value></data>
+
+  <!-- Contact editor -->
+  <data name="Editor_Dialog.PrimaryButtonText" xml:space="preserve"><value>Speichern</value></data>
+  <data name="Editor_Dialog.CloseButtonText" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Editor.TitleNew" xml:space="preserve"><value>Neuer Kontakt</value></data>
+  <data name="Editor.TitleEdit" xml:space="preserve"><value>Kontakt bearbeiten</value></data>
+  <data name="Editor.Kind.Person" xml:space="preserve"><value>Person</value></data>
+  <data name="Editor.Kind.Company" xml:space="preserve"><value>Firma</value></data>
+  <data name="Editor_SectionGeneral.Text" xml:space="preserve"><value>Allgemein</value></data>
+  <data name="Editor_Kind.Header" xml:space="preserve"><value>Art</value></data>
+  <data name="Editor_Company.Header" xml:space="preserve"><value>Firma</value></data>
+  <data name="Editor_Status.Header" xml:space="preserve"><value>Status</value></data>
+  <data name="Editor_Status.PlaceholderText" xml:space="preserve"><value>Kein Status</value></data>
+  <data name="Editor.NoStatus" xml:space="preserve"><value>Kein Status</value></data>
+  <data name="Editor_Salutation.Header" xml:space="preserve"><value>Anrede</value></data>
+  <data name="Editor_Title.Header" xml:space="preserve"><value>Titel</value></data>
+  <data name="Editor_FirstName.Header" xml:space="preserve"><value>Vorname</value></data>
+  <data name="Editor_LastName.Header" xml:space="preserve"><value>Nachname</value></data>
+  <data name="Editor_JobTitle.Header" xml:space="preserve"><value>Funktion</value></data>
+  <data name="Editor_Department.Header" xml:space="preserve"><value>Abteilung</value></data>
+  <data name="Editor_ReferredBy.Header" xml:space="preserve"><value>Vermittelt durch</value></data>
+  <data name="Editor_SectionPhones.Text" xml:space="preserve"><value>Telefonnummern</value></data>
+  <data name="Editor_Number.PlaceholderText" xml:space="preserve"><value>Nummer</value></data>
+  <data name="Editor_AddPhone.Content" xml:space="preserve"><value>Telefonnummer hinzufügen</value></data>
+  <data name="Editor_SectionEmails.Text" xml:space="preserve"><value>E-Mail-Adressen</value></data>
+  <data name="Editor_EmailAddress.PlaceholderText" xml:space="preserve"><value>E-Mail-Adresse</value></data>
+  <data name="Editor_AddEmail.Content" xml:space="preserve"><value>E-Mail-Adresse hinzufügen</value></data>
+  <data name="Editor_SectionAddresses.Text" xml:space="preserve"><value>Adressen</value></data>
+  <data name="Editor_Street.PlaceholderText" xml:space="preserve"><value>Straße und Hausnummer</value></data>
+  <data name="Editor_Zip.PlaceholderText" xml:space="preserve"><value>PLZ</value></data>
+  <data name="Editor_City.PlaceholderText" xml:space="preserve"><value>Ort</value></data>
+  <data name="Editor_Country.PlaceholderText" xml:space="preserve"><value>Land</value></data>
+  <data name="Editor_AddAddress.Content" xml:space="preserve"><value>Adresse hinzufügen</value></data>
+  <data name="Editor_SectionPersons.Text" xml:space="preserve"><value>Weitere Ansprechpartner</value></data>
+  <data name="Editor_PersonName.PlaceholderText" xml:space="preserve"><value>Name</value></data>
+  <data name="Editor_PersonJobTitle.PlaceholderText" xml:space="preserve"><value>Funktion</value></data>
+  <data name="Editor_PersonPhone.PlaceholderText" xml:space="preserve"><value>Telefon</value></data>
+  <data name="Editor_PersonEmail.PlaceholderText" xml:space="preserve"><value>E-Mail</value></data>
+  <data name="Editor_PersonNote.PlaceholderText" xml:space="preserve"><value>Bemerkung</value></data>
+  <data name="Editor_AddPerson.Content" xml:space="preserve"><value>Ansprechpartner hinzufügen</value></data>
+  <data name="Editor_SectionTags.Text" xml:space="preserve"><value>Schlagworte</value></data>
+  <data name="Editor_TagName.PlaceholderText" xml:space="preserve"><value>Schlagwort</value></data>
+  <data name="Editor_AddTag.Content" xml:space="preserve"><value>Schlagwort hinzufügen</value></data>
+  <data name="Editor_KnownTags.Content" xml:space="preserve"><value>Vorhandenes Schlagwort wählen</value></data>
+  <data name="Editor_SectionResult.Text" xml:space="preserve"><value>Letztes Ergebnis</value></data>
+  <data name="Editor_LastResult.PlaceholderText" xml:space="preserve"><value>Ergebnis des letzten Kontakts</value></data>
+  <data name="Editor.NewStatusItem" xml:space="preserve"><value>Neuer Status …</value></data>
+  <data name="Editor.NewStatusUnavailable" xml:space="preserve"><value>Neue Status können hier nicht angelegt werden.</value></data>
+  <data name="NewStatus_Title.Text" xml:space="preserve"><value>Neuer Status</value></data>
+  <data name="NewStatus_Label.Header" xml:space="preserve"><value>Bezeichnung</value></data>
+  <data name="NewStatus_Code.Header" xml:space="preserve"><value>Kürzel (höchstens 8 Zeichen)</value></data>
+  <data name="NewStatus_Color.Text" xml:space="preserve"><value>Farbe</value></data>
+  <data name="NewStatus_Create.Content" xml:space="preserve"><value>Anlegen</value></data>
+  <data name="NewStatus_Cancel.Content" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Editor_RemoveRow.ToolTipService.ToolTip" xml:space="preserve"><value>Zeile entfernen</value></data>
+  <data name="Editor_RemoveRow.AutomationProperties.Name" xml:space="preserve"><value>Zeile entfernen</value></data>
+  <data name="Contacts.Col.Company" xml:space="preserve"><value>Firma</value></data>
+  <data name="Contacts.Col.Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Contacts.Col.Zip" xml:space="preserve"><value>PLZ</value></data>
+  <data name="Contacts.Col.City" xml:space="preserve"><value>Ort</value></data>
+  <data name="Contacts.Col.Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Contacts.Col.Phone" xml:space="preserve"><value>Telefon</value></data>
+  <data name="Contacts.Col.LastReached" xml:space="preserve"><value>Zuletzt erreicht</value></data>
+  <data name="Contacts.Count" xml:space="preserve"><value>{0} Kontakte</value></data>
+  <data name="Contacts.CountFiltered" xml:space="preserve"><value>{0} von {1} Kontakten</value></data>
+
+  <!-- Overview tab -->
+  <data name="Overview.Company" xml:space="preserve"><value>Firma</value></data>
+  <data name="Overview.Person" xml:space="preserve"><value>Ansprechpartner</value></data>
+  <data name="Overview.JobTitle" xml:space="preserve"><value>Funktion</value></data>
+  <data name="Overview.Address" xml:space="preserve"><value>Adresse</value></data>
+  <data name="Overview.Phone" xml:space="preserve"><value>Telefon</value></data>
+  <data name="Overview.Email" xml:space="preserve"><value>E-Mail</value></data>
+  <data name="Overview.Persons" xml:space="preserve"><value>Weitere Personen</value></data>
+  <data name="Overview.Tags" xml:space="preserve"><value>Schlagworte</value></data>
+  <data name="Overview.ReferredBy" xml:space="preserve"><value>Vermittelt durch</value></data>
+  <data name="Overview.LastReached" xml:space="preserve"><value>Zuletzt erreicht</value></data>
+  <data name="Overview.LastResult" xml:space="preserve"><value>Letztes Ergebnis</value></data>
+
+  <!-- Calendar page -->
+  <data name="Calendar_Today.Content" xml:space="preserve"><value>Heute</value></data>
+  <data name="Calendar_Prev.AutomationProperties.Name" xml:space="preserve"><value>Zurück</value></data>
+  <data name="Calendar_Next.AutomationProperties.Name" xml:space="preserve"><value>Weiter</value></data>
+  <data name="Calendar_Day.Text" xml:space="preserve"><value>Tag</value></data>
+  <data name="Calendar_Week.Text" xml:space="preserve"><value>Woche</value></data>
+  <data name="Calendar_Month.Text" xml:space="preserve"><value>Monat</value></data>
+  <data name="Calendar.WeekTitle" xml:space="preserve"><value>KW {0}: {1} bis {2}</value></data>
+  <data name="Calendar.Holiday" xml:space="preserve"><value>Feiertag: {0}</value></data>
+  <data name="Calendar.Legend.Call" xml:space="preserve"><value>Anruf</value></data>
+  <data name="Calendar.Legend.Meeting" xml:space="preserve"><value>Besprechung</value></data>
+  <data name="Calendar.Legend.Task" xml:space="preserve"><value>Aufgabe</value></data>
+  <data name="Calendar.Legend.OffDay" xml:space="preserve"><value>Wochenende, Feiertag</value></data>
+  <data name="Calendar.LegendTip.Call" xml:space="preserve"><value>Anrufe haben eine grüne Kante.</value></data>
+  <data name="Calendar.LegendTip.Meeting" xml:space="preserve"><value>Besprechungen haben eine blaue Kante.</value></data>
+  <data name="Calendar.LegendTip.Task" xml:space="preserve"><value>Aufgaben haben eine orange Kante.</value></data>
+  <data name="Calendar.LegendTip.Overdue" xml:space="preserve"><value>Offene Termine in der Vergangenheit: rote Kante, Warnzeichen und das Wort „überfällig“. Rot ist nur dafür reserviert.</value></data>
+  <data name="Calendar.LegendTip.OffDay" xml:space="preserve"><value>Wochenenden und Feiertage sind hell hinterlegt. Das Bundesland für die Feiertage stellst du unter Einstellungen ein.</value></data>
+  <data name="Calendar.More" xml:space="preserve"><value>+{0} weitere</value></data>
+  <data name="Calendar.MoreName" xml:space="preserve"><value>{0} weitere Termine am {1}, Enter öffnet die Tagesansicht</value></data>
+  <data name="Calendar.DayName" xml:space="preserve"><value>{0}, {1} Termine, Enter öffnet die Tagesansicht</value></data>
+  <data name="Calendar.DayNameEmpty" xml:space="preserve"><value>{0}, keine Termine, Enter öffnet die Tagesansicht</value></data>
+  <data name="Ui.Done" xml:space="preserve"><value>erledigt</value></data>
+  <data name="Ui.Today" xml:space="preserve"><value>heute</value></data>
+  <data name="Activity.AllDay" xml:space="preserve"><value>ganztägig</value></data>
+  <data name="Ui.AllDay" xml:space="preserve"><value>Ganztägig</value></data>
+  <data name="Ui.Overdue" xml:space="preserve"><value>überfällig</value></data>
+
+  <!-- Tasks page -->
+  <data name="Tasks_Empty.Text" xml:space="preserve"><value>Keine offenen Aufgaben</value></data>
+  <data name="Tasks.Group.Overdue" xml:space="preserve"><value>Überfällig</value></data>
+  <data name="Tasks.Group.Today" xml:space="preserve"><value>Heute</value></data>
+  <data name="Tasks.Group.Next7Days" xml:space="preserve"><value>Nächste 7 Tage</value></data>
+  <data name="Tasks.Group.Later" xml:space="preserve"><value>Später</value></data>
+
+  <!-- Calendar, tasks, appointments (Activity.*, Calendar.*, Tasks.*) -->
+  <data name="Calendar_NewText.Text" xml:space="preserve"><value>Neuer Termin</value></data>
+  <data name="Tasks_NewText.Text" xml:space="preserve"><value>Neuer Eintrag</value></data>
+  <data name="Tasks_NewTask.Text" xml:space="preserve"><value>Aufgabe</value></data>
+  <data name="Tasks_NewMeeting.Text" xml:space="preserve"><value>Termin</value></data>
+  <data name="Tasks_NewCall.Text" xml:space="preserve"><value>Anruf</value></data>
+  <data name="Tasks_Complete.AutomationProperties.Name" xml:space="preserve"><value>Erledigen…</value></data>
+  <data name="Tasks.OpenCount" xml:space="preserve"><value>{0} offene Termine und Aufgaben</value></data>
+  <data name="Activity.Cancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Activity.Close" xml:space="preserve"><value>Schließen</value></data>
+  <data name="Activity.Editor.TitleNew" xml:space="preserve"><value>Neuer Termin</value></data>
+  <data name="Activity.Editor.TitleEdit" xml:space="preserve"><value>Termin bearbeiten</value></data>
+  <data name="Activity.Error.Subject" xml:space="preserve"><value>Bitte gib einen Betreff ein.</value></data>
+  <data name="Activity.Error.End" xml:space="preserve"><value>Das Ende liegt vor dem Beginn.</value></data>
+  <data name="Activity.Complete.Info" xml:space="preserve"><value>Beim Erledigen wird ein Verlaufseintrag vom Typ „{0}“ angelegt. Anhänge des Termins werden übernommen.</value></data>
+  <data name="Activity.Menu.Complete" xml:space="preserve"><value>Erledigen…</value></data>
+  <data name="Activity.Menu.Edit" xml:space="preserve"><value>Bearbeiten</value></data>
+  <data name="Activity.Menu.Delete" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Activity.Menu.GoToContact" xml:space="preserve"><value>Zum Kontakt wechseln</value></data>
+  <data name="Activity.Delete.Title" xml:space="preserve"><value>Termin löschen</value></data>
+  <data name="Activity.Delete.Text" xml:space="preserve"><value>„{0}“ wird mit allen Anhängen gelöscht.</value></data>
+  <data name="Activity.Delete.Confirm" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Activity.Gone" xml:space="preserve"><value>Der Termin existiert nicht mehr.</value></data>
+  <data name="ActivityEditor.PrimaryButtonText" xml:space="preserve"><value>Speichern</value></data>
+  <data name="ActivityEditor.CloseButtonText" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="ActivityEditor_Type.Header" xml:space="preserve"><value>Art</value></data>
+  <data name="ActivityEditor_Priority.Header" xml:space="preserve"><value>Priorität</value></data>
+  <data name="ActivityEditor_Subject.Header" xml:space="preserve"><value>Betreff</value></data>
+  <data name="ActivityEditor_AllDay.Content" xml:space="preserve"><value>Ganztägig</value></data>
+  <data name="ActivityEditor_Start.Header" xml:space="preserve"><value>Beginn</value></data>
+  <data name="ActivityEditor_End.Header" xml:space="preserve"><value>Ende</value></data>
+  <data name="ActivityEditor_Location.Header" xml:space="preserve"><value>Ort</value></data>
+  <data name="ActivityEditor_Details.Header" xml:space="preserve"><value>Details</value></data>
+  <data name="ActivityEditor_Contacts.Text" xml:space="preserve"><value>Kontakte</value></data>
+  <data name="ActivityEditor_RemoveContact.AutomationProperties.Name" xml:space="preserve"><value>Kontakt entfernen</value></data>
+  <data name="ActivityEditor_ContactSearch.PlaceholderText" xml:space="preserve"><value>Kontakt suchen und hinzufügen</value></data>
+  <data name="CompleteActivity.Title" xml:space="preserve"><value>Termin erledigen</value></data>
+  <data name="CompleteActivity.PrimaryButtonText" xml:space="preserve"><value>Erledigen</value></data>
+  <data name="CompleteActivity.CloseButtonText" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="CompleteActivity_Result.Header" xml:space="preserve"><value>Ergebnis</value></data>
+  <data name="CompleteActivity_Result.PlaceholderText" xml:space="preserve"><value>z. B. Angebot besprochen, Rückruf vereinbart</value></data>
+  <data name="ActivityTab_NewText.Text" xml:space="preserve"><value>Neuer Termin</value></data>
+  <data name="ActivityTab_Empty.Text" xml:space="preserve"><value>Keine Termine zu diesem Kontakt.</value></data>
+  <data name="ActivityTab_OpenHeader.Text" xml:space="preserve"><value>Offen</value></data>
+  <data name="ActivityTab_DoneHeader.Text" xml:space="preserve"><value>Erledigt</value></data>
+  <data name="ActivityTab_Complete.AutomationProperties.Name" xml:space="preserve"><value>Erledigen…</value></data>
+
+  <!-- History (History.*) -->
+  <data name="History.FilterAll" xml:space="preserve"><value>Alle Typen</value></data>
+  <data name="History.Editor.TitleNew" xml:space="preserve"><value>Eintrag hinzufügen</value></data>
+  <data name="History.Editor.TitleEdit" xml:space="preserve"><value>Eintrag bearbeiten</value></data>
+  <data name="History.Error.Subject" xml:space="preserve"><value>Bitte gib einen Betreff ein.</value></data>
+  <data name="History.Delete.Title" xml:space="preserve"><value>Eintrag löschen</value></data>
+  <data name="History.Delete.Text" xml:space="preserve"><value>„{0}“ wird mit allen Anhängen gelöscht.</value></data>
+  <data name="History_Filter.Header" xml:space="preserve"><value>Typ</value></data>
+  <data name="History_AddText.Text" xml:space="preserve"><value>Eintrag hinzufügen</value></data>
+  <data name="History_Empty.Text" xml:space="preserve"><value>Noch keine Einträge im Verlauf.</value></data>
+  <data name="History_More.AutomationProperties.Name" xml:space="preserve"><value>Weitere Aktionen</value></data>
+  <data name="HistoryEntry.PrimaryButtonText" xml:space="preserve"><value>Speichern</value></data>
+  <data name="HistoryEntry.CloseButtonText" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="HistoryEntry_Type.Header" xml:space="preserve"><value>Art</value></data>
+  <data name="HistoryEntry_Date.Header" xml:space="preserve"><value>Datum</value></data>
+  <data name="HistoryEntry_Subject.Header" xml:space="preserve"><value>Betreff</value></data>
+  <data name="HistoryEntry_Details.Header" xml:space="preserve"><value>Details</value></data>
+
+  <!-- Attachments and files (Attach.*, Files.*) -->
+  <data name="Attach_Header.Text" xml:space="preserve"><value>Anhänge</value></data>
+  <data name="Attach_AddText.Text" xml:space="preserve"><value>Datei hinzufügen…</value></data>
+  <data name="Attach_DropHint.Text" xml:space="preserve"><value>Dateien hierher ziehen oder über „Datei hinzufügen…“ auswählen</value></data>
+  <data name="Attach_Open.AutomationProperties.Name" xml:space="preserve"><value>Öffnen</value></data>
+  <data name="Attach_Remove.AutomationProperties.Name" xml:space="preserve"><value>Entfernen</value></data>
+  <data name="Attach.NotSavedYet" xml:space="preserve"><value>noch nicht gespeichert</value></data>
+  <data name="Attach.OpenFailed" xml:space="preserve"><value>Die Datei „{0}“ konnte nicht geöffnet werden.</value></data>
+  <data name="Attach.DropCaption" xml:space="preserve"><value>Als Anhang hinzufügen</value></data>
+  <data name="Files_AddText.Text" xml:space="preserve"><value>Datei hinzufügen…</value></data>
+  <data name="Files_Empty.Text" xml:space="preserve"><value>Noch keine Dateien. Dateien hierher ziehen oder über „Datei hinzufügen…“ ablegen.</value></data>
+  <data name="Files_Open.AutomationProperties.Name" xml:space="preserve"><value>Öffnen</value></data>
+  <data name="Files_Reveal.AutomationProperties.Name" xml:space="preserve"><value>Im Ordner anzeigen</value></data>
+  <data name="Files.FromHistory" xml:space="preserve"><value>Verlauf:</value></data>
+  <data name="Files.FromActivity" xml:space="preserve"><value>Termin:</value></data>
+
+  <!-- Data care (data quality, duplicates, merge) -->
+  <data name="Quality_Title.Text" xml:space="preserve"><value>Datenpflege</value></data>
+  <data name="Quality_Subtitle.Text" xml:space="preserve"><value>Regard prüft deine Kontakte auf Lücken und unplausible Angaben (Datenqualität), nennt Pflegehinweise und zeigt mögliche doppelte Kontakte. Es wird nichts verändert, bevor du es bestätigst.</value></data>
+  <data name="Quality_Explain.Content" xml:space="preserve"><value>So entsteht der Wert</value></data>
+  <data name="Quality_ExplainTitle.Text" xml:space="preserve"><value>So entsteht der Wert</value></data>
+  <data name="Quality.ScoreExplanation" xml:space="preserve"><value>Jeder Kontakt mit fehlenden oder falschen Angaben senkt den Wert; ein fehlendes Telefon zählt mehr als eine fehlende E-Mail. Aktuell haben {1} von {0} Kontakten solche Mängel. Pflegehinweise zählen nicht mit.</value></data>
+  <data name="Quality.CareSummary" xml:space="preserve"><value>{0} Kontakte haben Pflegehinweise. Diese fließen nicht in den Wert ein.</value></data>
+  <data name="Quality.CheckedAt" xml:space="preserve"><value>Zuletzt geprüft: {0}</value></data>
+  <data name="Quality_AllChip.Text" xml:space="preserve"><value>Alle</value></data>
+  <data name="Quality.Ignore" xml:space="preserve"><value>Ignorieren</value></data>
+  <data name="Quality.Unignore" xml:space="preserve"><value>Wieder anzeigen</value></data>
+  <data name="Quality.IgnoredSuffix" xml:space="preserve"><value>(ignoriert)</value></data>
+  <data name="Quality.IgnoredCount" xml:space="preserve"><value>Ignorierte anzeigen ({0})</value></data>
+  <data name="Quality.IgnoredMessage" xml:space="preserve"><value>„{0}“ bei {1} wird ignoriert und zählt nicht mehr für den Wert.</value></data>
+  <data name="Quality_Undo.Content" xml:space="preserve"><value>Rückgängig</value></data>
+  <data name="Quality_CareNote.Text" xml:space="preserve"><value>Pflegehinweise fließen nicht in den Wert ein. Diese erinnern dich an Kontakte, um die du dich kümmern könntest.</value></data>
+  <data name="Quality_NoCare.Text" xml:space="preserve"><value>Keine Pflegehinweise.</value></data>
+  <data name="Quality_TabCare.Text" xml:space="preserve"><value>Pflegehinweise</value></data>
+  <data name="Quality.TabCare" xml:space="preserve"><value>Pflegehinweise ({0})</value></data>
+  <data name="Quality.Severity.1" xml:space="preserve"><value>Schönheitsfehler</value></data>
+  <data name="Quality.Severity.2" xml:space="preserve"><value>unvollständig</value></data>
+  <data name="Quality.Severity.3" xml:space="preserve"><value>falsch</value></data>
+  <data name="Quality_Recheck.Content" xml:space="preserve"><value>Neu prüfen</value></data>
+  <data name="Quality_ScoreLabel.Text" xml:space="preserve"><value>Datenqualität</value></data>
+  <data name="Quality_KindsHeader.Text" xml:space="preserve"><value>Hinweise nach Art (anklicken zum Filtern)</value></data>
+  <data name="Quality_TabIssues.Text" xml:space="preserve"><value>Datenqualität</value></data>
+  <data name="Quality_TabDuplicates.Text" xml:space="preserve"><value>Doppelte Kontakte</value></data>
+  <data name="Quality.TabIssues" xml:space="preserve"><value>Datenqualität ({0})</value></data>
+  <data name="Quality.TabDuplicates" xml:space="preserve"><value>Doppelte Kontakte ({0})</value></data>
+  <data name="Quality.ScoreText" xml:space="preserve"><value>{0} von 100</value></data>
+  <data name="Quality.Score.VeryGood" xml:space="preserve"><value>Sehr gut</value></data>
+  <data name="Quality.Score.Good" xml:space="preserve"><value>Gut</value></data>
+  <data name="Quality.Score.Fair" xml:space="preserve"><value>Ausbaufähig</value></data>
+  <data name="Quality.Score.Poor" xml:space="preserve"><value>Hier gibt es viel zu tun</value></data>
+  <data name="Quality.Summary" xml:space="preserve"><value>{0} von {1} Kontakten haben Mängel bei der Datenqualität.</value></data>
+  <data name="Quality.NoContacts" xml:space="preserve"><value>Noch keine Kontakte – es gibt nichts zu prüfen.</value></data>
+  <data name="Quality.IssueLimit" xml:space="preserve"><value>Angezeigt werden die ersten {0} von {1} Hinweisen. Wähle oben eine Art aus, um die Liste einzugrenzen.</value></data>
+  <data name="Quality.ConfidenceLine" xml:space="preserve"><value>Doppelt: {0}</value></data>
+  <data name="Quality.Confidence.High" xml:space="preserve"><value>sehr wahrscheinlich</value></data>
+  <data name="Quality.Confidence.Medium" xml:space="preserve"><value>wahrscheinlich</value></data>
+  <data name="Quality.Confidence.Low" xml:space="preserve"><value>möglich</value></data>
+  <data name="Quality.DuplicateHeader" xml:space="preserve"><value>{0} bei {1}</value></data>
+  <data name="Quality.MoreContacts" xml:space="preserve"><value>und {0} weitere</value></data>
+  <data name="Quality.IgnoreTip" xml:space="preserve"><value>Diesen Hinweis für diesen Kontakt nicht mehr anzeigen</value></data>
+  <data name="Quality.UnignoreTip" xml:space="preserve"><value>Diesen Hinweis für diesen Kontakt wieder anzeigen</value></data>
+  <data name="Quality.GroupIgnore" xml:space="preserve"><value>Gruppe ignorieren</value></data>
+  <data name="Quality.GroupUnignore" xml:space="preserve"><value>Wieder anzeigen</value></data>
+  <data name="Quality.GroupIgnoreTip" xml:space="preserve"><value>Diese Kontakte nicht mehr als mögliche doppelte Kontakte anzeigen</value></data>
+  <data name="Quality.GroupUnignoreTip" xml:space="preserve"><value>Diese Gruppe wieder als mögliche doppelte Kontakte anzeigen</value></data>
+  <data name="Quality.GroupIgnoredMessage" xml:space="preserve"><value>{0} werden nicht mehr als mögliche doppelte Kontakte angezeigt.</value></data>
+  <data name="Quality.IgnoredGroupCount" xml:space="preserve"><value>Ignorierte Gruppen anzeigen ({0})</value></data>
+  <data name="Quality_NoIssues.Text" xml:space="preserve"><value>Keine Hinweise gefunden. Deine Kontaktdaten sind in gutem Zustand.</value></data>
+  <data name="Quality_NoDuplicates.Text" xml:space="preserve"><value>Keine doppelten Kontakte gefunden.</value></data>
+  <data name="Quality_OpenIssue.Content" xml:space="preserve"><value>Öffnen</value></data>
+  <data name="Quality_Merge.Content" xml:space="preserve"><value>Zusammenführen…</value></data>
+  <data name="Quality_OpenContact.AutomationProperties.Name" xml:space="preserve"><value>Kontakt öffnen</value></data>
+  <data name="Quality.OpenContact" xml:space="preserve"><value>Kontakt öffnen</value></data>
+  <data name="Quality.Merged" xml:space="preserve"><value>Die Kontakte wurden zusammengeführt. Die übrigen Kontakte liegen im Papierkorb.</value></data>
+  <data name="Quality.Kind.MissingFirstName" xml:space="preserve"><value>Vorname fehlt</value></data>
+  <data name="Quality.Kind.MissingLastNameAndCompany" xml:space="preserve"><value>Name und Firma fehlen</value></data>
+  <data name="Quality.Kind.MissingPhone" xml:space="preserve"><value>Telefon fehlt</value></data>
+  <data name="Quality.Kind.MissingEmail" xml:space="preserve"><value>E-Mail fehlt</value></data>
+  <data name="Quality.Kind.InvalidEmail" xml:space="preserve"><value>E-Mail ungültig</value></data>
+  <data name="Quality.Kind.InvalidPhone" xml:space="preserve"><value>Telefonnummer ungültig</value></data>
+  <data name="Quality.Kind.MissingAddress" xml:space="preserve"><value>Adresse fehlt</value></data>
+  <data name="Quality.Kind.MissingZipOrCity" xml:space="preserve"><value>PLZ oder Ort fehlt</value></data>
+  <data name="Quality.Kind.NoStatus" xml:space="preserve"><value>Kein Status</value></data>
+  <data name="Quality.Kind.NoHistoryForYears" xml:space="preserve"><value>Seit Jahren kein Verlauf</value></data>
+  <data name="Quality.Kind.OverdueOpenActivity" xml:space="preserve"><value>Überfälliger Termin</value></data>
+  <data name="Merge.Title" xml:space="preserve"><value>Kontakte zusammenführen</value></data>
+  <data name="Merge.PrimaryButtonText" xml:space="preserve"><value>Zusammenführen</value></data>
+  <data name="Merge.CloseButtonText" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Merge_Explain.Text" xml:space="preserve"><value>Wähle den Kontakt, der bleiben soll, und für jedes Feld den Wert, der gelten soll. Telefonnummern, E-Mail-Adressen, Adressen, Ansprechpartner, Schlagworte, Verlauf, Notizen, Termine und Dateien der anderen Kontakte wandern zum behaltenen Kontakt. Die anderen Kontakte kommen in den Papierkorb, du kannst sie dort wiederherstellen.</value></data>
+  <data name="Merge.KeepLabel" xml:space="preserve"><value>Behalten</value></data>
+  <data name="Merge.KeepName" xml:space="preserve"><value>{0} behalten</value></data>
+  <data name="Merge.ContactNumber" xml:space="preserve"><value>Kontakt-Nr. {0}</value></data>
+  <data name="Merge.Field" xml:space="preserve"><value>Feld</value></data>
+  <data name="Merge.CellName" xml:space="preserve"><value>{0}: Wert von {1}: {2}</value></data>
+  <data name="Merge.Failed" xml:space="preserve"><value>Das Zusammenführen ist fehlgeschlagen: {0}</value></data>
+
+  <!-- Settings page -->
+  <data name="Settings_Title.Text" xml:space="preserve"><value>Einstellungen</value></data>
+  <data name="Settings_DataHeader.Text" xml:space="preserve"><value>Daten</value></data>
+  <data name="Settings_DataFolder.Text" xml:space="preserve"><value>Datenordner</value></data>
+  <data name="Settings_DemoHint.Text" xml:space="preserve"><value>Demo-Modus: Es werden ausschließlich erfundene Beispieldaten verwendet.</value></data>
+  <data name="Settings_LanguageHeader.Text" xml:space="preserve"><value>Sprache</value></data>
+  <data name="Settings_Language.Header" xml:space="preserve"><value>Sprache der Oberfläche</value></data>
+  <data name="Settings_LangSystem.Content" xml:space="preserve"><value>Wie Windows</value></data>
+  <data name="Settings_LangEn.Content" xml:space="preserve"><value>English</value></data>
+  <data name="Settings_LangDe.Content" xml:space="preserve"><value>Deutsch</value></data>
+  <data name="Settings_LanguageHint.Text" xml:space="preserve"><value>Texte, Datum und Uhrzeit richten sich nach dieser Sprache. Die Änderung gilt, sobald Regard neu gestartet wird.</value></data>
+  <data name="Settings_LanguageRestart.Message" xml:space="preserve"><value>Starte Regard neu, damit die neue Sprache gilt.</value></data>
+  <data name="Settings_LanguageRestartButton.Content" xml:space="preserve"><value>Jetzt neu starten</value></data>
+  <data name="Settings_AutoHeader.Text" xml:space="preserve"><value>Automatische Sicherung</value></data>
+  <data name="Settings_AutoToggle.Header" xml:space="preserve"><value>Täglich automatisch sichern</value></data>
+  <data name="Settings_AutoToggle.OnContent" xml:space="preserve"><value>An</value></data>
+  <data name="Settings_AutoToggle.OffContent" xml:space="preserve"><value>Aus</value></data>
+  <data name="Settings_AutoTarget.Text" xml:space="preserve"><value>Zielordner</value></data>
+  <data name="Settings_AutoChange.Content" xml:space="preserve"><value>Ändern…</value></data>
+  <data name="Settings_AutoOpen.Content" xml:space="preserve"><value>Ordner öffnen</value></data>
+  <data name="Settings_AutoKeep.Header" xml:space="preserve"><value>Sicherungen behalten (1–100)</value></data>
+  <data name="Settings_AutoHint.Text" xml:space="preserve"><value>Lege das Ziel am besten auf einen USB-Stick, ein NAS oder ein Netzlaufwerk, damit eine Kopie auch einen Festplattendefekt überlebt.</value></data>
+  <data name="Settings.AutoResultOk" xml:space="preserve"><value>Letztes Ergebnis: Sicherung erstellt ({0})</value></data>
+  <data name="Settings.AutoResultError" xml:space="preserve"><value>Letztes Ergebnis: fehlgeschlagen – {0}</value></data>
+  <data name="Settings_CalendarHeader.Text" xml:space="preserve"><value>Kalender</value></data>
+  <data name="Settings_HolidayRegion.Header" xml:space="preserve"><value>Feiertage anzeigen für</value></data>
+  <data name="Settings_HolidayHint.Text" xml:space="preserve"><value>Wochenenden und die gesetzlichen Feiertage dieses Bundeslandes sind im Kalender hell hinterlegt. Voreingestellt ist Baden-Württemberg.</value></data>
+  <data name="Settings_BackupHeader.Text" xml:space="preserve"><value>Sicherung in eine Datei</value></data>
+  <data name="Settings_BackupCreate.Content" xml:space="preserve"><value>Sicherung erstellen…</value></data>
+  <data name="Settings_BackupRestore.Content" xml:space="preserve"><value>Sicherung wiederherstellen…</value></data>
+  <data name="Settings_BackupHint.Text" xml:space="preserve"><value>Die Sicherung kopiert Datenbank und Anhänge in eine ZIP-Datei. „Sicherung wiederherstellen…“ öffnet den Ordner der automatischen Sicherung; deine jetzigen Daten bleiben dabei 30 Tage als Kopie erhalten.</value></data>
+  <data name="Settings_OpenFolder.Content" xml:space="preserve"><value>Ordner öffnen</value></data>
+  <data name="Settings_OpenBackupFolder.Content" xml:space="preserve"><value>Ordner öffnen</value></data>
+  <data name="Settings.BackupFileType" xml:space="preserve"><value>Regard-Sicherung (ZIP)</value></data>
+  <data name="Settings.BackupCreated" xml:space="preserve"><value>Sicherung erstellt: {0}</value></data>
+  <data name="Settings.BackupFailed" xml:space="preserve"><value>Die Sicherung ist fehlgeschlagen: {0}</value></data>
+  <data name="Settings.RestoreDone" xml:space="preserve"><value>Die Sicherung wurde wiederhergestellt. Regard startet neu.</value></data>
+  <data name="Settings.RestoreFailed" xml:space="preserve"><value>Die Wiederherstellung ist fehlgeschlagen: {0}</value></data>
+  <data name="Settings.RestoreConfirmTitle" xml:space="preserve"><value>Sicherung vom {0} wiederherstellen?</value></data>
+  <data name="Settings.RestoreConfirmText" xml:space="preserve"><value>Regard ersetzt deine jetzigen Daten durch diese Sicherung. Deine jetzigen Daten bleiben 30 Tage lang als Kopie neben dem Ordner „{0}“ liegen. Danach startet Regard neu. Sicherung: {1}</value></data>
+  <data name="Settings.RestoreConfirmYes" xml:space="preserve"><value>Wiederherstellen</value></data>
+  <data name="Settings.RestoreConfirmNo" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Settings_AutoEncryptHint.Text" xml:space="preserve"><value>Die Sicherungen sind nicht verschlüsselt. Bewahre sie nur an einem Ort auf, zu dem nur du Zugang hast.</value></data>
+  <data name="Settings_BackupListHeader.Text" xml:space="preserve"><value>Vorhandene Sicherungen</value></data>
+  <data name="Settings_BackupListEmpty.Text" xml:space="preserve"><value>Im Zielordner liegt noch keine Sicherung. Mit „Jetzt sichern“ legst du die erste an.</value></data>
+  <data name="Settings_RestoreRow.Content" xml:space="preserve"><value>Wiederherstellen…</value></data>
+  <data name="Settings.BackupRowDate" xml:space="preserve"><value>{0}, {1} Uhr</value></data>
+  <data name="Settings.RestoreRowName" xml:space="preserve"><value>Sicherung vom {0} wiederherstellen</value></data>
+  <data name="Settings_BackupNow.Content" xml:space="preserve"><value>Jetzt sichern</value></data>
+  <data name="Settings_BackupNow.ToolTipService.ToolTip" xml:space="preserve"><value>Sichert sofort in den Zielordner der automatischen Sicherung und behält nur die neuesten</value></data>
+  <data name="Settings.LastBackup" xml:space="preserve"><value>Letzte Sicherung: {0} ({1})</value></data>
+  <data name="Settings.NoBackupYet" xml:space="preserve"><value>Noch keine Sicherung erstellt.</value></data>
+  <data name="Settings.Today" xml:space="preserve"><value>heute</value></data>
+  <data name="Settings.Yesterday" xml:space="preserve"><value>gestern</value></data>
+  <data name="Settings.DaysAgo" xml:space="preserve"><value>vor {0} Tagen</value></data>
+  <data name="Settings_ShortcutsHeader.Text" xml:space="preserve"><value>Tastenkürzel</value></data>
+  <data name="Settings_ShortcutsText.Text" xml:space="preserve"><value>Strg+N neuer Kontakt (im Kalender: neuer Termin) · Strg+F Suche · Strg+E Exportieren · Entf Kontakt in den Papierkorb · Strg+Umschalt+A Anruf notieren · Strg+Umschalt+T Termin planen · Strg+Umschalt+M E-Mail schreiben · Strg+S Speichern im Editor · Im Kalender: Pfeiltasten wechseln zwischen Terminen, Enter öffnet, N legt einen neuen Termin an.</value></data>
+  <data name="Settings_AboutHeader.Text" xml:space="preserve"><value>Info</value></data>
+  <data name="Settings_AboutText.Text" xml:space="preserve"><value>Einfache Kontaktverwaltung für Windows.</value></data>
+  <data name="Settings_AboutLicense.Text" xml:space="preserve"><value>Freie Software unter der MIT-Lizenz. Copyright © 2026 Hug Systems.</value></data>
+  <data name="Settings_AboutLicenseButton.Content" xml:space="preserve"><value>Lizenz ansehen</value></data>
+  <data name="Settings_AboutNotices.Content" xml:space="preserve"><value>Drittanbieter-Hinweise</value></data>
+  <data name="Settings_AboutRepo.Content" xml:space="preserve"><value>Quellcode auf GitHub</value></data>
+  <data name="Settings.OpenFileFailed" xml:space="preserve"><value>„{0}“ konnte nicht geöffnet werden.</value></data>
+  <data name="Settings.Version" xml:space="preserve"><value>Version {0}</value></data>
+  <!-- Updates (Settings) -->
+  <data name="Update_Header.Text" xml:space="preserve"><value>Updates</value></data>
+  <data name="Update_Check.Content" xml:space="preserve"><value>Nach Updates suchen</value></data>
+  <data name="Update_Download.Content" xml:space="preserve"><value>Update herunterladen</value></data>
+  <data name="Update_Restart.Content" xml:space="preserve"><value>Neu starten und aktualisieren</value></data>
+  <data name="Update_Notes.Header" xml:space="preserve"><value>Was ist neu?</value></data>
+  <data name="Update_AutoCheck.Header" xml:space="preserve"><value>Automatisch nach Updates suchen</value></data>
+  <data name="Update_AutoCheck.OnContent" xml:space="preserve"><value>An</value></data>
+  <data name="Update_AutoCheck.OffContent" xml:space="preserve"><value>Aus</value></data>
+  <data name="Update_PrivacyHint.Text" xml:space="preserve"><value>Regard fragt nur bei GitHub nach, ob es eine neuere Version gibt, höchstens einmal am Tag. Es werden keine Daten über dich oder deine Kontakte gesendet.</value></data>
+  <data name="Update_ReleasesLink.Content" xml:space="preserve"><value>Alle Versionen auf GitHub</value></data>
+  <data name="Update.NotInstalled" xml:space="preserve"><value>Updates gibt es nur in der installierten Version von Regard.</value></data>
+  <data name="Update.Idle" xml:space="preserve"><value>Version {0}. Noch nicht geprüft.</value></data>
+  <data name="Update.Checking" xml:space="preserve"><value>Suche nach Updates …</value></data>
+  <data name="Update.UpToDate" xml:space="preserve"><value>Version {0} ist aktuell.</value></data>
+  <data name="Update.Available" xml:space="preserve"><value>Version {0} ist verfügbar.</value></data>
+  <data name="Update.Downloading" xml:space="preserve"><value>Version {0} wird heruntergeladen: {1} %</value></data>
+  <data name="Update.Ready" xml:space="preserve"><value>Version {0} ist bereit. Das Update wird installiert, sobald du Regard neu startest.</value></data>
+  <data name="Update.Failed" xml:space="preserve"><value>Die Suche nach Updates ist fehlgeschlagen: {0}</value></data>
+  <data name="Update_AutoInstall.Header" xml:space="preserve"><value>Updates ohne Nachfrage installieren</value></data>
+  <data name="Update_AutoInstall.OnContent" xml:space="preserve"><value>An</value></data>
+  <data name="Update_AutoInstall.OffContent" xml:space="preserve"><value>Aus</value></data>
+  <data name="Update.AvailableCritical" xml:space="preserve"><value>Version {0} ist verfügbar. Es ist ein kritisches Update.</value></data>
+  <data name="Update.AvailableSkipped" xml:space="preserve"><value>Version {0} ist verfügbar. Du hast sie übersprungen, deshalb fragt Regard nicht von selbst danach.</value></data>
+  <data name="Update.Heading" xml:space="preserve"><value>Eine neue Version von Regard ist verfügbar</value></data>
+  <data name="Update.Versions" xml:space="preserve"><value>Version {0} steht bereit. Du hast Version {1}.</value></data>
+  <data name="Update.NotesTitle" xml:space="preserve"><value>Das ist neu</value></data>
+  <data name="Update.NotesVersion" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="Update.NoNotes" xml:space="preserve"><value>Keine Versionshinweise.</value></data>
+  <data name="Update.Install" xml:space="preserve"><value>Installieren</value></data>
+  <data name="Update.Later" xml:space="preserve"><value>Später erinnern</value></data>
+  <data name="Update.Skip" xml:space="preserve"><value>Diese Version überspringen</value></data>
+  <data name="Update.Critical" xml:space="preserve"><value>Das ist ein kritisches Update und kann nicht übersprungen werden.</value></data>
+  <data name="Update.DownloadingShort" xml:space="preserve"><value>Lade herunter …</value></data>
+  <data name="Update.Downloaded" xml:space="preserve"><value>Heruntergeladen. Regard schließt sich, installiert das Update und startet neu.</value></data>
+  <data name="Update.InstallRestart" xml:space="preserve"><value>Installieren und neu starten</value></data>
+  <data name="Update.DownloadFailed" xml:space="preserve"><value>Der Download ist fehlgeschlagen: {0}</value></data>
+  <data name="Update.InstalledTitle" xml:space="preserve"><value>Regard wurde auf Version {0} aktualisiert</value></data>
+  <data name="Update.InstalledText" xml:space="preserve"><value>Die neue Version läuft. Deine Daten wurden nicht verändert.</value></data>
+  <data name="Update.ReleaseNotes" xml:space="preserve"><value>Versionshinweise</value></data>
+  <data name="Quality.And" xml:space="preserve"><value> und </value></data>
+
+  <!-- Manage statuses (Settings page) -->
+  <data name="Status_Header.Text" xml:space="preserve"><value>Status verwalten</value></data>
+  <data name="Status_Hint.Text" xml:space="preserve"><value>Regard startet mit fünf Status: Kunde, Interessent, Lieferant, Partner und Sonstige. Benenne sie um, lösche sie oder lege unten eigene Status an. Die Status erscheinen als Filter über der Kontaktliste und im Kontakt-Editor. Ein Status kann nur gelöscht werden, wenn kein Kontakt ihn nutzt (auch nicht im Papierkorb).</value></data>
+  <data name="Status_NewHeader.Text" xml:space="preserve"><value>Neuer Status</value></data>
+  <data name="Status_NewCode.PlaceholderText" xml:space="preserve"><value>Kürzel</value></data>
+  <data name="Status.ContrastWarning" xml:space="preserve"><value>Die Schrift auf dieser Farbe ist schlecht lesbar (Kontrast {0}:1, nötig sind 4,5:1). Wähle eine hellere oder dunklere Farbe.</value></data>
+  <data name="Status.PickColor" xml:space="preserve"><value>Farbe wählen</value></data>
+  <data name="Status_Presets.Text" xml:space="preserve"><value>Vorschläge</value></data>
+  <data name="Status_NewLabel.PlaceholderText" xml:space="preserve"><value>Bezeichnung</value></data>
+  <data name="Status_NewColor.PlaceholderText" xml:space="preserve"><value>#RRGGBB</value></data>
+  <data name="Status_Add.Content" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="Status_Save.Content" xml:space="preserve"><value>Speichern</value></data>
+  <data name="Status_Delete.Content" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Status.Unused" xml:space="preserve"><value>nicht verwendet</value></data>
+  <data name="Status.Used" xml:space="preserve"><value>{0} Kontakte</value></data>
+  <data name="Status.DeleteTip" xml:space="preserve"><value>Status löschen</value></data>
+  <data name="Status.DeleteBlocked" xml:space="preserve"><value>Der Status wird noch von Kontakten benutzt und kann nicht gelöscht werden.</value></data>
+  <data name="Status.Exists" xml:space="preserve"><value>Den Status „{0}“ gibt es schon.</value></data>
+  <data name="Status.Added" xml:space="preserve"><value>Status „{0}“ angelegt.</value></data>
+  <data name="Status.Saved" xml:space="preserve"><value>Status „{0}“ gespeichert.</value></data>
+  <data name="Status.Deleted" xml:space="preserve"><value>Status „{0}“ gelöscht.</value></data>
+  <data name="Status.DeleteConfirmTitle" xml:space="preserve"><value>Status löschen?</value></data>
+  <data name="Status.DeleteConfirmText" xml:space="preserve"><value>Der Status „{0}“ ({1}) wird gelöscht. Das lässt sich nicht rückgängig machen.</value></data>
+  <data name="Status.DeleteConfirmYes" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Status.DeleteConfirmNo" xml:space="preserve"><value>Abbrechen</value></data>
+
+  <!-- Purge the recycle bin -->
+  <data name="Trash_Purge.Content" xml:space="preserve"><value>Endgültig löschen…</value></data>
+  <data name="Trash_Empty.Content" xml:space="preserve"><value>Papierkorb leeren…</value></data>
+  <data name="Trash.PurgeTitle" xml:space="preserve"><value>Kontakt endgültig löschen?</value></data>
+  <data name="Trash.PurgeText" xml:space="preserve"><value>„{0}“ wird mit Verlauf, Notizen, Terminen, die nur diesen Kontakt betreffen, und den zugehörigen Dateien endgültig gelöscht. Das lässt sich nicht rückgängig machen.</value></data>
+  <data name="Trash.BackupNoteOne" xml:space="preserve"><value>Ältere Sicherungen enthalten diesen Kontakt noch, bis sie durch neue ersetzt werden (bis zu {0} Tage).</value></data>
+  <data name="Trash.BackupNoteMany" xml:space="preserve"><value>Ältere Sicherungen enthalten diese Kontakte noch, bis sie durch neue ersetzt werden (bis zu {0} Tage).</value></data>
+  <data name="Trash.BackupNoteOneNoAuto" xml:space="preserve"><value>Bereits vorhandene Sicherungen enthalten diesen Kontakt noch, bis du sie selbst löschst.</value></data>
+  <data name="Trash.BackupNoteManyNoAuto" xml:space="preserve"><value>Bereits vorhandene Sicherungen enthalten diese Kontakte noch, bis du sie selbst löschst.</value></data>
+  <data name="Trash.PurgeYes" xml:space="preserve"><value>Endgültig löschen</value></data>
+  <data name="Trash.EmptyTitle" xml:space="preserve"><value>Papierkorb leeren?</value></data>
+  <data name="Trash.EmptyText" xml:space="preserve"><value>{0} Kontakte werden mit Verlauf, Notizen, Terminen, die nur diese Kontakte betreffen, und den zugehörigen Dateien endgültig gelöscht. Das lässt sich nicht rückgängig machen.</value></data>
+  <data name="Trash.EmptyYes" xml:space="preserve"><value>Papierkorb leeren</value></data>
+  <data name="Trash.Cancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Trash.Emptied" xml:space="preserve"><value>{0} Kontakte wurden endgültig gelöscht.</value></data>
+  <data name="Trash.NothingToEmpty" xml:space="preserve"><value>Der Papierkorb ist leer.</value></data>
+
+  <!-- Programs and scripts as attachments, start errors -->
+  <data name="Safety.UnsafeTitle" xml:space="preserve"><value>Programm oder Skript öffnen?</value></data>
+  <data name="Safety.UnsafeText" xml:space="preserve"><value>„{0}“ ist ein Programm oder Skript (Dateityp {1}). Beim Öffnen wird es ausgeführt und kann den Rechner verändern. Öffne es nur, wenn du der Quelle vertraust. „Im Ordner anzeigen“ öffnet die Datei nicht.</value></data>
+  <data name="Safety.Reveal" xml:space="preserve"><value>Im Ordner anzeigen</value></data>
+  <data name="Safety.OpenAnyway" xml:space="preserve"><value>Trotzdem öffnen</value></data>
+  <data name="Safety.Cancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Startup.CreateQuestion" xml:space="preserve"><value>Soll Regard dort einen neuen, leeren Datenordner anlegen? Deine vorhandenen Dateien dort bleiben unberührt. Wenn du dich vertippt hast, wähle „Beenden“ und korrigiere den Ordner.</value></data>
+  <data name="Startup.Create" xml:space="preserve"><value>Neu anlegen</value></data>
+  <data name="Startup.Quit" xml:space="preserve"><value>Beenden</value></data>
+  <data name="Startup.YesNoHint" xml:space="preserve"><value>Ja = Neu anlegen, Nein = Beenden.</value></data>
+  <data name="Safety.StartupTitle" xml:space="preserve"><value>Regard startet nicht</value></data>
+</root>

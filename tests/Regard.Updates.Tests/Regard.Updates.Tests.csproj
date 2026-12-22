@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <!-- Registry tests (HKCU\Software\RegardTest_*), Windows only. -->
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Regard.Updates\Regard.Updates.csproj" />
+    <!-- the update commands of the CLI (regard update check|apply|settings) are tested here: the CLI test project belongs to another package -->
+    <ProjectReference Include="..\..\src\Regard.Cli\Regard.Cli.csproj" />
+    <ProjectReference Include="..\..\src\Regard.Core\Regard.Core.csproj" />
+  </ItemGroup>
+
+</Project>

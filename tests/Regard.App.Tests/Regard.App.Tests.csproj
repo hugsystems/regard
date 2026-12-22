@@ -1,0 +1,77 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <!-- The WinUI app cannot be referenced from a plain net8.0 test project. Only UI-free source files are linked in. -->
+  <ItemGroup>
+    <Compile Include="..\..\src\Regard.App\Helpers\StartArguments.cs" Link="Linked\StartArguments.cs" />
+    <Compile Include="..\..\src\Regard.App\Helpers\L10n.cs" Link="Linked\L10n.cs" />
+    <Compile Include="..\..\src\Regard.App\Helpers\MailActions.cs" Link="Linked\MailActions.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\Choice.cs" Link="Linked\Choice.cs" />
+    <Compile Include="..\..\src\Regard.App\Helpers\GuiActions.cs" Link="Linked\GuiActions.cs" />
+    <Compile Include="..\..\src\Regard.App\Helpers\JsonFileDictionary.cs" Link="Linked\JsonFileDictionary.cs" />
+    <!-- P-A (contacts, settings) -->
+    <Compile Include="..\..\src\Regard.App\Helpers\ContactFormat.cs" Link="Linked\ContactFormat.cs" />
+    <Compile Include="..\..\src\Regard.App\Helpers\RestartArguments.cs" Link="Linked\RestartArguments.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\ContactsViewModel.cs" Link="Linked\ContactsViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\ContactEditorViewModel.cs" Link="Linked\ContactEditorViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\NotesViewModel.cs" Link="Linked\NotesViewModel.cs" />
+    <!-- P-B (calendar, tasks, history, attachments) -->
+    <Compile Include="..\..\src\Regard.App\ViewModels\TasksViewModel.cs" Link="Linked\TasksViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\CalendarViewModel.cs" Link="Linked\CalendarViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\ActivityText.cs" Link="Linked\ActivityText.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\ActivityChanges.cs" Link="Linked\ActivityChanges.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\ActivityRow.cs" Link="Linked\ActivityRow.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\AttachmentListEditor.cs" Link="Linked\AttachmentListEditor.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\ActivityEditorViewModel.cs" Link="Linked\ActivityEditorViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\ActivityCompleteViewModel.cs" Link="Linked\ActivityCompleteViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\ActivityTabViewModel.cs" Link="Linked\ActivityTabViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\HistoryTabViewModel.cs" Link="Linked\HistoryTabViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\HistoryEntryEditorViewModel.cs" Link="Linked\HistoryEntryEditorViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\ContactFilesViewModel.cs" Link="Linked\ContactFilesViewModel.cs" />
+    <!-- P-A (settings) -->
+    <Compile Include="..\..\src\Regard.App\ViewModels\SettingsViewModel.cs" Link="Linked\SettingsViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\BackupFileRow.cs" Link="Linked\BackupFileRow.cs" />
+    <Compile Include="..\..\src\Regard.App\Helpers\BackupWording.cs" Link="Linked\BackupWording.cs" />
+    <!-- W3 P-D (status management on the settings page) -->
+    <Compile Include="..\..\src\Regard.App\ViewModels\SettingsStatusViewModel.cs" Link="Linked\SettingsStatusViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\SettingsLabelsViewModel.cs" Link="Linked\SettingsLabelsViewModel.cs" />
+    <!-- W5 (everyday use, accessibility, data quality page) -->
+    <Compile Include="..\..\src\Regard.App\Helpers\ContrastMath.cs" Link="Linked\ContrastMath.cs" />
+    <Compile Include="..\..\src\Regard.App\Helpers\UiPrefs.cs" Link="Linked\UiPrefs.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\AppNoticesViewModel.cs" Link="Linked\AppNoticesViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\QuickCallViewModel.cs" Link="Linked\QuickCallViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\QualityViewModel.cs" Link="Linked\QualityViewModel.cs" />
+    <Compile Include="..\..\src\Regard.App\ViewModels\MergeViewModel.cs" Link="Linked\MergeViewModel.cs" />
+    <!-- W5b (automatic backup) -->
+    <Compile Include="..\..\src\Regard.App\Services\AutoBackupScheduler.cs" Link="Linked\AutoBackupScheduler.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Regard.Core\Regard.Core.csproj" />
+  </ItemGroup>
+
+  <!-- The same resw file the app uses: L10n reads it. -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\src\Regard.App\Strings\en-US\Resources.resw" LogicalName="Strings.en-US.Resources.resw" WithCulture="false" />
+    <EmbeddedResource Include="..\..\src\Regard.App\Strings\de-DE\Resources.resw" LogicalName="Strings.de-DE.Resources.resw" WithCulture="false" />
+  </ItemGroup>
+
+</Project>

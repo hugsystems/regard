@@ -1,0 +1,28 @@
+# Line endings. Text is normalised to LF in the repository; Windows project files and scripts are checked out with CRLF.
+* text=auto eol=lf
+
+*.cs      text eol=crlf
+*.csproj  text eol=crlf
+*.props   text eol=crlf
+*.targets text eol=crlf
+*.sln     text eol=crlf
+*.xaml    text eol=crlf
+*.resw    text eol=crlf
+*.resx    text eol=crlf
+*.ps1     text eol=crlf
+*.cmd     text eol=crlf
+*.bat     text eol=crlf
+
+# Always LF (read by GitHub Actions, Linux tools and the localisation tests)
+*.md      text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.json    text eol=lf
+
+# Binary files: never touch the bytes (the .db files are golden fixtures of the migration tests)
+*.png  binary
+*.ico  binary
+*.db   binary
+*.zip  binary
+*.xlsx binary
+*.pdf  binary

@@ -1,0 +1,16 @@
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+artifacts/
+# never commit customer data or local databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.bak
+*.BAK
+*.zip
+# ... except the golden database fixtures of the migration tests (generated, fictional data)
+!tests/**/Fixtures/*.db

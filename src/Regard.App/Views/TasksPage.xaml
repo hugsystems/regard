@@ -1,0 +1,96 @@
+<Page
+    x:Class="Regard.App.Views.TasksPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:Regard.App.Helpers"
+    xmlns:vm="using:Regard.App.ViewModels"
+    NavigationCacheMode="Enabled">
+
+  <Page.KeyboardAccelerators>
+    <KeyboardAccelerator Key="N" Modifiers="Control" Invoked="New_Invoked" />
+  </Page.KeyboardAccelerators>
+
+  <Grid Padding="16,4,16,16" RowSpacing="10">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+
+    <Grid ColumnSpacing="8">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*" />
+        <ColumnDefinition Width="Auto" />
+      </Grid.ColumnDefinitions>
+      <TextBlock Text="{x:Bind ViewModel.OpenText, Mode=OneWay}" VerticalAlignment="Center"
+                 Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+      <!-- "Neuer Eintrag": the page holds tasks, appointments and calls, so the button says which one is meant -->
+      <DropDownButton Grid.Column="1" x:Name="NewEntryButton">
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <FontIcon Glyph="&#xE710;" FontSize="14" />
+          <TextBlock x:Uid="Tasks_NewText" />
+        </StackPanel>
+        <DropDownButton.Flyout>
+          <MenuFlyout Placement="BottomEdgeAlignedRight">
+            <MenuFlyoutItem x:Uid="Tasks_NewTask" Tag="Aufgabe" Click="NewEntry_Click">
+              <MenuFlyoutItem.Icon><FontIcon Glyph="&#xE73A;" /></MenuFlyoutItem.Icon>
+            </MenuFlyoutItem>
+            <MenuFlyoutItem x:Uid="Tasks_NewMeeting" Tag="Besprechung" Click="NewEntry_Click">
+              <MenuFlyoutItem.Icon><FontIcon Glyph="&#xE787;" /></MenuFlyoutItem.Icon>
+            </MenuFlyoutItem>
+            <MenuFlyoutItem x:Uid="Tasks_NewCall" Tag="Anruf" Click="NewEntry_Click">
+              <MenuFlyoutItem.Icon><FontIcon Glyph="&#xE717;" /></MenuFlyoutItem.Icon>
+            </MenuFlyoutItem>
+          </MenuFlyout>
+        </DropDownButton.Flyout>
+      </DropDownButton>
+    </Grid>
+
+    <Grid Grid.Row="1">
+      <TextBlock x:Uid="Tasks_Empty" HorizontalAlignment="Center" VerticalAlignment="Center"
+                 Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                 Visibility="{x:Bind helpers:Ui.Show(ViewModel.IsEmpty), Mode=OneWay}" />
+      <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <ItemsControl ItemsSource="{x:Bind ViewModel.Groups}" MaxWidth="1040" HorizontalAlignment="Stretch">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="vm:TaskGroup">
+              <StackPanel Margin="0,0,0,18" Spacing="6">
+                <TextBlock Text="{x:Bind Header}" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                <ItemsControl ItemsSource="{x:Bind Items}">
+                  <ItemsControl.ItemTemplate>
+                    <DataTemplate x:DataType="vm:ActivityRow">
+                      <Border CornerRadius="6" BorderThickness="1" Padding="8,6,12,6" Margin="0,0,0,4" Background="Transparent"
+                              BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" Tapped="Row_Tapped" Loaded="Row_Loaded">
+                        <Grid ColumnSpacing="10">
+                          <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="170" />
+                            <ColumnDefinition Width="110" />
+                            <ColumnDefinition Width="64" />
+                          </Grid.ColumnDefinitions>
+                          <CheckBox x:Uid="Tasks_Complete" MinWidth="0" Padding="0" VerticalAlignment="Center" Click="Complete_Click" />
+                          <FontIcon Grid.Column="1" Glyph="{x:Bind Glyph}" FontSize="16" VerticalAlignment="Center"
+                                    Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+                          <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                            <TextBlock Text="{x:Bind Subject}" TextTrimming="CharacterEllipsis" />
+                            <TextBlock Text="{x:Bind SubtitleText}" TextTrimming="CharacterEllipsis" Style="{StaticResource CaptionTextBlockStyle}"
+                                       Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                       Visibility="{x:Bind helpers:Ui.Show(HasSubtitle)}" />
+                          </StackPanel>
+                          <TextBlock Grid.Column="3" Text="{x:Bind DateTimeText}" VerticalAlignment="Center" />
+                          <TextBlock Grid.Column="4" Text="{x:Bind TypeText}" VerticalAlignment="Center" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                          <TextBlock Grid.Column="5" Text="{x:Bind PriorityText}" VerticalAlignment="Center" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                        </Grid>
+                      </Border>
+                    </DataTemplate>
+                  </ItemsControl.ItemTemplate>
+                </ItemsControl>
+              </StackPanel>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </ScrollViewer>
+    </Grid>
+  </Grid>
+</Page>

@@ -1,0 +1,22 @@
+<ContentDialog
+    x:Class="Regard.App.Views.QuickCallDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Uid="QuickCall"
+    Title="{x:Bind ViewModel.DialogTitle, Mode=OneWay}"
+    DefaultButton="Primary"
+    PrimaryButtonStyle="{StaticResource AccentButtonStyle}"
+    PrimaryButtonClick="Save_Click">
+
+  <ContentDialog.Resources>
+    <x:Double x:Key="ContentDialogMaxWidth">520</x:Double>
+  </ContentDialog.Resources>
+
+  <!-- Compact: only the result is typed. Enter in the field saves (default button), Esc cancels. -->
+  <StackPanel Spacing="10" MinWidth="440">
+    <InfoBar Severity="Error" IsClosable="False" IsOpen="{x:Bind ViewModel.HasError, Mode=OneWay}" Message="{x:Bind ViewModel.Error, Mode=OneWay}" />
+    <TextBlock Text="{x:Bind ViewModel.TimeText, Mode=OneWay}" Style="{StaticResource MetaTextStyle}" />
+    <TextBox x:Name="ResultBox" x:Uid="QuickCall_Result" Text="{x:Bind ViewModel.Result, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+             AcceptsReturn="False" />
+  </StackPanel>
+</ContentDialog>

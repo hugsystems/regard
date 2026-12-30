@@ -1,21 +1,47 @@
-MIT License
+Regard License
 
-Copyright (c) 2026 Hug Systems
+Copyright (c) 2026 hug.systems GbR. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license applies to Regard 1.1.0 and later. Version 1.0.0 was released
+under the MIT License, which stays valid for that version.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. You may install and use Regard free of charge, privately and in your
+   company, and make backup copies for your own use.
+2. Without written permission from hug.systems GbR you may not pass on, sell,
+   rent or publish Regard, change it, or offer it under another name. Rights
+   that the law gives you and that cannot be excluded stay unaffected.
+3. The data you enter in Regard belongs to you.
+4. Regard contains components of other authors. Their own licenses apply to
+   them, see THIRD-PARTY-NOTICES.md.
+5. Regard is provided free of charge and "as is", without warranty. Liability
+   is excluded as far as the law allows. Liability for intent, for gross
+   negligence and for injury to life, body or health is not excluded.
+6. Later versions may come under different terms. The terms of a version you
+   already have do not change.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+If the two language versions differ, the German one applies.
+
+------------------------------------------------------------------------------
+
+Regard-Lizenz
+
+Copyright (c) 2026 hug.systems GbR. Alle Rechte vorbehalten.
+
+Diese Lizenz gilt für Regard ab Version 1.1.0. Version 1.0.0 wurde unter der
+MIT-Lizenz veröffentlicht, die für diese Version weiter gilt.
+
+1. Du darfst Regard kostenlos installieren und nutzen, privat und in deiner
+   Firma, und Sicherungskopien für dich selbst anlegen.
+2. Ohne schriftliche Erlaubnis der hug.systems GbR darfst du Regard nicht
+   weitergeben, verkaufen, vermieten oder veröffentlichen, nicht verändern und
+   nicht unter anderem Namen anbieten. Rechte, die dir das Gesetz zwingend
+   gibt, bleiben unberührt.
+3. Die Daten, die du in Regard eingibst, gehören dir.
+4. Regard enthält Bestandteile anderer Urheber. Für sie gelten deren eigene
+   Lizenzen, siehe THIRD-PARTY-NOTICES.md.
+5. Regard wird kostenlos und ohne Gewährleistung bereitgestellt. Die Haftung
+   ist ausgeschlossen, soweit das Gesetz es erlaubt. Nicht ausgeschlossen ist
+   die Haftung für Vorsatz, grobe Fahrlässigkeit und für Schäden an Leben,
+   Körper oder Gesundheit.
+6. Spätere Versionen können andere Bedingungen haben. Für eine Version, die du
+   schon hast, ändern sich die Bedingungen nicht.
